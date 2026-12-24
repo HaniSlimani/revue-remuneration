@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# fichiers temporaires d'Excel et cache Power BI
+~$*
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

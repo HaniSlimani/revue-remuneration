@@ -1,0 +1,22 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DossierExports", "fait_salaries", "fait_anomalies", "dim_pays", "dim_poste", "augmentation_testee"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fait_salaries
+ref table fait_anomalies
+ref table dim_pays
+ref table dim_poste
+ref table augmentation_testee
+
+ref cultureInfo fr-FR
+

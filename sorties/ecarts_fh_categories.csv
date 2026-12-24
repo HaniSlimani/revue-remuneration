@@ -1,0 +1,68 @@
+﻿pays;categorie;nb_femmes;nb_hommes;ecart_fixe_avant;ecart_fixe_apres;ecart_variable_apres;a_justifier;cout_correction_eur
+France;Analyste - Financements;22;37;-0,00666;-0,0013;0,08747;False;0,0
+France;Analyste - Fonctions support;29;22;0,03576;0,03292;-0,02781;False;0,0
+France;Analyste - Marchés;13;40;0,02458;0,01932;-0,07079;False;0,0
+France;Analyste - Risques et conformité;34;27;0,02648;0,03096;0,12878;False;0,0
+France;Associé - Financements;37;43;0,01018;0,01266;0,0181;False;0,0
+France;Associé - Fonctions support;45;41;0,01708;0,01869;0,18393;False;0,0
+France;Associé - Marchés;19;36;0,02891;0,02957;0,11215;False;0,0
+France;Associé - Risques et conformité;30;47;-0,00782;-0,00444;0,02012;False;0,0
+France;Directeur - Financements;13;21;0,04795;0,04828;0,2366;False;0,0
+France;Directeur - Fonctions support;12;28;0,00249;0,00823;0,07277;False;0,0
+France;Directeur - Marchés;4;15;0,04347;0,04442;0,16292;False;0,0
+France;Directeur - Risques et conformité;13;18;0,03173;0,02621;0,05267;False;0,0
+France;MD - Fonctions support;7;7;0,01563;0,01545;0,3963;False;0,0
+France;MD - Risques et conformité;5;11;0,05422;0,05037;-0,01204;True;1381,33409
+France;VP - Financements;39;31;0,02614;0,03125;0,17331;False;0,0
+France;VP - Fonctions support;50;31;-0,00648;-0,00151;0,07449;False;0,0
+France;VP - Marchés;12;34;0,07524;0,07535;0,19002;True;35112,38992
+France;VP - Risques et conformité;27;40;0,00851;0,01517;0,20896;False;0,0
+Japon;Analyste - Financements;8;6;0,0597;0,07464;0,487;True;10400,33462
+Japon;Analyste - Fonctions support;7;3;0,05994;0,06709;0,38993;True;5633,7096
+Japon;Associé - Financements;6;5;0,0042;0,0066;0,23334;False;0,0
+Japon;Associé - Fonctions support;5;8;-0,03464;-0,02214;0,1814;False;0,0
+Japon;Associé - Marchés;6;10;0,03523;0,04209;0,09887;False;0,0
+Japon;Directeur - Risques et conformité;3;3;0,09265;0,08634;-0,07384;True;13976,6861
+Royaume-Uni;Analyste - Financements;9;13;0,02464;0,02302;0,00529;False;0,0
+Royaume-Uni;Analyste - Fonctions support;12;6;0,06222;0,06157;0,22544;True;8357,76297
+Royaume-Uni;Analyste - Marchés;8;15;0,01807;0,01692;-0,0481;False;0,0
+Royaume-Uni;Analyste - Risques et conformité;14;6;0,06652;0,06266;0,05965;True;11280,55721
+Royaume-Uni;Associé - Financements;9;14;0,0023;0,00747;0,13082;False;0,0
+Royaume-Uni;Associé - Fonctions support;19;11;-0,06097;-0,05383;0,11431;False;0,0
+Royaume-Uni;Associé - Marchés;6;19;0,00884;0,01496;0,1932;False;0,0
+Royaume-Uni;Associé - Risques et conformité;8;8;-0,03319;-0,02275;0,00607;False;0,0
+Royaume-Uni;Directeur - Financements;6;11;0,04211;0,03931;-0,24724;False;0,0
+Royaume-Uni;Directeur - Fonctions support;7;8;0,03165;0,03089;0,22138;False;0,0
+Royaume-Uni;Directeur - Risques et conformité;3;7;0,00939;0,02678;0,2001;False;0,0
+Royaume-Uni;VP - Financements;12;17;0,0622;0,06366;0,1249;True;24068,98609
+Royaume-Uni;VP - Fonctions support;18;8;0,02022;0,02255;0,17968;False;0,0
+Royaume-Uni;VP - Marchés;6;21;0,00756;0,00786;-0,01742;False;0,0
+Royaume-Uni;VP - Risques et conformité;5;14;-0,021;-0,0282;-0,1543;False;0,0
+Singapour;Analyste - Financements;8;10;0,00442;-0,00447;-0,08245;False;0,0
+Singapour;Analyste - Fonctions support;6;6;-0,003;-0,0181;-0,54745;False;0,0
+Singapour;Analyste - Risques et conformité;6;5;-0,01354;0,00101;0,16307;False;0,0
+Singapour;Associé - Financements;10;8;0,08523;0,09105;0,15952;True;40630,49833
+Singapour;Associé - Fonctions support;12;5;-0,07163;-0,0669;0,03455;False;0,0
+Singapour;Associé - Marchés;3;13;0,00484;0,01007;0,10319;False;0,0
+Singapour;Associé - Risques et conformité;6;3;0,1131;0,10597;0,21875;True;31126,21851
+Singapour;Directeur - Financements;3;8;0,06159;0,05767;0,06746;True;4992,02378
+Singapour;VP - Financements;3;10;-0,01605;0,00363;0,43697;False;0,0
+Singapour;VP - Fonctions support;9;11;0,01879;0,01801;0,0436;False;0,0
+Singapour;VP - Marchés;3;6;0,01309;0,03039;0,44955;False;0,0
+Singapour;VP - Risques et conformité;4;5;-0,08985;-0,08513;-0,00294;False;0,0
+États-Unis;Analyste - Financements;6;13;0,03245;0,03642;0,00643;False;0,0
+États-Unis;Analyste - Fonctions support;12;5;0,0455;0,04295;0,13833;False;0,0
+États-Unis;Analyste - Marchés;6;6;0,03833;0,02621;-0,03424;False;0,0
+États-Unis;Analyste - Risques et conformité;8;6;0,02532;0,02679;0,21381;False;0,0
+États-Unis;Associé - Financements;7;13;0,03359;0,03513;0,039;False;0,0
+États-Unis;Associé - Fonctions support;11;10;0,03211;0,03741;-0,017;False;0,0
+États-Unis;Associé - Marchés;7;11;0,0477;0,05366;0,07658;True;4408,94257
+États-Unis;Associé - Risques et conformité;5;11;0,02494;0,03107;0,15646;False;0,0
+États-Unis;Directeur - Financements;7;11;0,09636;0,09876;0,23173;True;84906,87781
+États-Unis;Directeur - Fonctions support;9;3;0,00488;0,00596;-0,16036;False;0,0
+États-Unis;Directeur - Marchés;4;10;0,04375;0,04801;0,25412;False;0,0
+États-Unis;Directeur - Risques et conformité;5;3;0,06621;0,06625;0,32946;True;18276,37681
+États-Unis;VP - Financements;6;9;0,00596;-0,00241;-0,19254;False;0,0
+États-Unis;VP - Fonctions support;9;11;0,0367;0,02958;-0,22368;False;0,0
+États-Unis;VP - Marchés;4;11;0,05289;0,04124;-0,07202;False;0,0
+États-Unis;VP - Risques et conformité;7;6;0,06326;0,05928;-0,03162;True;11953,85414

@@ -1,0 +1,46 @@
+table dim_poste
+	lineageTag: 805ec7ad-d0cf-5fff-bc71-191837df7e59
+
+	column id_poste
+		dataType: int64
+		lineageTag: 33a8b57a-1216-5efc-817c-e2349ffec4f9
+		summarizeBy: none
+		sourceColumn: id_poste
+
+	column metier
+		dataType: string
+		lineageTag: 248017e2-1cdb-52ca-a056-e3d32342bbbb
+		summarizeBy: none
+		sourceColumn: metier
+
+	column grade
+		dataType: string
+		lineageTag: a74fe0d7-d82c-5ec3-90e0-9fe44d03e9e7
+		summarizeBy: none
+		sourceColumn: grade
+		sortByColumn: ordre_grade
+
+	column ordre_grade
+		dataType: int64
+		lineageTag: 53244e53-9f07-5618-8168-c80d78ea8f0d
+		summarizeBy: none
+		sourceColumn: ordre_grade
+
+	column poste
+		dataType: string
+		lineageTag: e0e5b2c4-98ce-59a1-8118-04539d1cabc6
+		summarizeBy: none
+		sourceColumn: poste
+
+	partition dim_poste = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierExports & "\dim_poste.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"id_poste", Int64.Type}, {"metier", type text}, {"grade", type text}, {"ordre_grade", Int64.Type}, {"poste", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table
+

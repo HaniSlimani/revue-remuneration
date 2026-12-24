@@ -1,0 +1,62 @@
+Fusion des trois extractions avec Power Query (Excel : Données > Obtenir des données > Lancer l'éditeur Power Query)
+
+Pour chaque requête : Accueil > Nouvelle source > Autres sources > Requête vide, puis Affichage > Éditeur avancé,
+coller le code et donner à la requête le nom indiqué. Garder l'ordre : Fusion et Inconnus utilisent les trois premières.
+
+D'abord le paramètre : Accueil > Gérer les paramètres > Nouveau, nom Dossier, type Texte,
+valeur = le chemin complet du dossier donnees\extractions, sans barre à la fin.
+
+
+=== RH ===  (2 045 lignes : 2 057 reçues, 12 doublons retirés)
+let
+    Source = Csv.Document(File.Contents(Dossier & "\extraction_rh.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Types = Table.TransformColumnTypes(Entetes, {{"matricule", type text}, {"salaire_fixe", type number}, {"taux_activite", type number}, {"date_effet", type date}}, "fr-FR"),
+    // la ligne la plus récente d'abord ; Table.Buffer fige ce tri avant de retirer les doublons
+    Trie = Table.Buffer(Table.Sort(Types, {{"matricule", Order.Ascending}, {"date_effet", Order.Descending}})),
+    SansDoublons = Table.Distinct(Trie, {"matricule"})
+in
+    SansDoublons
+
+
+=== Variable ===  (2 036 lignes)
+let
+    Source = Csv.Document(File.Contents(Dossier & "\extraction_variable.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    // "en-US" parce que ce fichier écrit les décimales avec un point
+    Types = Table.TransformColumnTypes(Entetes, {{"employee_id", type text}, {"last_year_bonus", type number}, {"performance_rating", Int64.Type}}, "en-US"),
+    Noms = Table.RenameColumns(Types, {{"employee_id", "matricule"}, {"currency", "devise_outil"}, {"last_year_bonus", "variable_precedent"}, {"performance_rating", "note"}})
+in
+    Noms
+
+
+=== Propositions ===  (2 003 lignes)
+let
+    Source = Csv.Document(File.Contents(Dossier & "\propositions_managers.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Noms = Table.RenameColumns(Entetes, {{"Matricule", "matricule"}, {"Augmentation proposée", "augmentation"}, {"Variable proposé", "variable_propose"}}),
+    // 1234 redevient 001234
+    Matricule = Table.TransformColumns(Noms, {{"matricule", each Text.PadStart(Text.Trim(_), 6, "0"), type text}}),
+    // "3,5 %" devient 0,035
+    Augmentation = Table.TransformColumns(Matricule, {{"augmentation", each Number.FromText(Text.Trim(Text.Remove(_, "%")), "fr-FR") / 100, type number}}),
+    Types = Table.TransformColumnTypes(Augmentation, {{"variable_propose", type number}}, "fr-FR")
+in
+    Types
+
+
+=== Fusion ===  (2 045 lignes : autant que RH, sinon une clé est en double)
+let
+    AvecVariable = Table.NestedJoin(RH, {"matricule"}, Variable, {"matricule"}, "Variable", JoinKind.LeftOuter),
+    Etape1 = Table.ExpandTableColumn(AvecVariable, "Variable", {"variable_precedent", "note"}),
+    AvecPropositions = Table.NestedJoin(Etape1, {"matricule"}, Propositions, {"matricule"}, "Propositions", JoinKind.LeftOuter),
+    Etape2 = Table.ExpandTableColumn(AvecPropositions, "Propositions", {"augmentation", "variable_propose"})
+in
+    Etape2
+
+
+=== Inconnus ===  (6 lignes : les propositions sans salarié dans RH)
+let
+    SansSalarie = Table.NestedJoin(Propositions, {"matricule"}, RH, {"matricule"}, "RH", JoinKind.LeftAnti),
+    Resultat = Table.RemoveColumns(SansSalarie, {"RH"})
+in
+    Resultat

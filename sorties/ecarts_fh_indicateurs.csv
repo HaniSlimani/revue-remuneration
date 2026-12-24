@@ -1,0 +1,101 @@
+﻿pays;moment;indicateur;valeur
+France;avant;1. écart moyen;0,23883
+France;avant;2. écart moyen sur le variable;0,49079
+France;avant;3. écart médian;0,07141
+France;avant;4. écart médian sur le variable;0,25
+France;avant;5. femmes avec un variable;0,98309
+France;avant;5. hommes avec un variable;0,9839
+France;avant;6. part de femmes, quart 1;0,47951
+France;avant;6. part de femmes, quart 2;0,44033
+France;avant;6. part de femmes, quart 3;0,48148
+France;avant;6. part de femmes, quart 4;0,30041
+Royaume-Uni;avant;1. écart moyen;0,23977
+Royaume-Uni;avant;2. écart moyen sur le variable;0,42268
+Royaume-Uni;avant;3. écart médian;0,22592
+Royaume-Uni;avant;4. écart médian sur le variable;0,55714
+Royaume-Uni;avant;5. femmes avec un variable;0,9932
+Royaume-Uni;avant;5. hommes avec un variable;0,96939
+Royaume-Uni;avant;6. part de femmes, quart 1;0,53488
+Royaume-Uni;avant;6. part de femmes, quart 2;0,52326
+Royaume-Uni;avant;6. part de femmes, quart 3;0,38824
+Royaume-Uni;avant;6. part de femmes, quart 4;0,26744
+États-Unis;avant;1. écart moyen;0,21253
+États-Unis;avant;2. écart moyen sur le variable;0,3989
+États-Unis;avant;3. écart médian;0,11702
+États-Unis;avant;4. écart médian sur le variable;0,34046
+États-Unis;avant;5. femmes avec un variable;0,98305
+États-Unis;avant;5. hommes avec un variable;0,97368
+États-Unis;avant;6. part de femmes, quart 1;0,55882
+États-Unis;avant;6. part de femmes, quart 2;0,41791
+États-Unis;avant;6. part de femmes, quart 3;0,43284
+États-Unis;avant;6. part de femmes, quart 4;0,33824
+Singapour;avant;1. écart moyen;0,28622
+Singapour;avant;2. écart moyen sur le variable;0,51157
+Singapour;avant;3. écart médian;0,27562
+Singapour;avant;4. écart médian sur le variable;0,55781
+Singapour;avant;5. femmes avec un variable;0,97561
+Singapour;avant;5. hommes avec un variable;0,97436
+Singapour;avant;6. part de femmes, quart 1;0,46
+Singapour;avant;6. part de femmes, quart 2;0,6
+Singapour;avant;6. part de femmes, quart 3;0,34694
+Singapour;avant;6. part de femmes, quart 4;0,24
+Japon;avant;1. écart moyen;0,24232
+Japon;avant;2. écart moyen sur le variable;0,36076
+Japon;avant;3. écart médian;0,25836
+Japon;avant;4. écart médian sur le variable;0,57221
+Japon;avant;5. femmes avec un variable;0,97917
+Japon;avant;5. hommes avec un variable;1,0
+Japon;avant;6. part de femmes, quart 1;0,47368
+Japon;avant;6. part de femmes, quart 2;0,39474
+Japon;avant;6. part de femmes, quart 3;0,21053
+Japon;avant;6. part de femmes, quart 4;0,18421
+France;après;1. écart moyen;0,2426
+France;après;2. écart moyen sur le variable;0,49951
+France;après;3. écart médian;0,07322
+France;après;4. écart médian sur le variable;0,2815
+France;après;5. femmes avec un variable;0,98309
+France;après;5. hommes avec un variable;0,9839
+France;après;6. part de femmes, quart 1;0,47951
+France;après;6. part de femmes, quart 2;0,43621
+France;après;6. part de femmes, quart 3;0,48971
+France;après;6. part de femmes, quart 4;0,2963
+Royaume-Uni;après;1. écart moyen;0,23623
+Royaume-Uni;après;2. écart moyen sur le variable;0,41117
+Royaume-Uni;après;3. écart médian;0,23406
+Royaume-Uni;après;4. écart médian sur le variable;0,55916
+Royaume-Uni;après;5. femmes avec un variable;0,9932
+Royaume-Uni;après;5. hommes avec un variable;0,96939
+Royaume-Uni;après;6. part de femmes, quart 1;0,52326
+Royaume-Uni;après;6. part de femmes, quart 2;0,52326
+Royaume-Uni;après;6. part de femmes, quart 3;0,38824
+Royaume-Uni;après;6. part de femmes, quart 4;0,27907
+États-Unis;après;1. écart moyen;0,21745
+États-Unis;après;2. écart moyen sur le variable;0,40685
+États-Unis;après;3. écart médian;0,09978
+États-Unis;après;4. écart médian sur le variable;0,1991
+États-Unis;après;5. femmes avec un variable;0,98305
+États-Unis;après;5. hommes avec un variable;0,97368
+États-Unis;après;6. part de femmes, quart 1;0,54412
+États-Unis;après;6. part de femmes, quart 2;0,40299
+États-Unis;après;6. part de femmes, quart 3;0,44776
+États-Unis;après;6. part de femmes, quart 4;0,35294
+Singapour;après;1. écart moyen;0,29209
+Singapour;après;2. écart moyen sur le variable;0,52451
+Singapour;après;3. écart médian;0,26925
+Singapour;après;4. écart médian sur le variable;0,6481
+Singapour;après;5. femmes avec un variable;0,97561
+Singapour;après;5. hommes avec un variable;0,97436
+Singapour;après;6. part de femmes, quart 1;0,46
+Singapour;après;6. part de femmes, quart 2;0,62
+Singapour;après;6. part de femmes, quart 3;0,34694
+Singapour;après;6. part de femmes, quart 4;0,22
+Japon;après;1. écart moyen;0,25403
+Japon;après;2. écart moyen sur le variable;0,39515
+Japon;après;3. écart médian;0,2485
+Japon;après;4. écart médian sur le variable;0,61919
+Japon;après;5. femmes avec un variable;0,97917
+Japon;après;5. hommes avec un variable;1,0
+Japon;après;6. part de femmes, quart 1;0,52632
+Japon;après;6. part de femmes, quart 2;0,28947
+Japon;après;6. part de femmes, quart 3;0,23684
+Japon;après;6. part de femmes, quart 4;0,21053

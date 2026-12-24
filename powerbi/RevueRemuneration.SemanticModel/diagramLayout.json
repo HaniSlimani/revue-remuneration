@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1136.5768771657797,
+            "y": 276.04354838274139
+          },
+          "nodeIndex": "augmentation_testee",
+          "nodeLineageTag": "ade57197-138d-57b8-8908-2706b97f619c",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.17941566988617,
+            "y": 176.76878482941177
+          },
+          "nodeIndex": "dim_pays",
+          "nodeLineageTag": "e0a6eba5-c55f-5f6f-903e-9f8902df7e1e",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 902.57687716577971,
+            "y": -50
+          },
+          "nodeIndex": "dim_poste",
+          "nodeLineageTag": "805ec7ad-d0cf-5fff-bc71-191837df7e59",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 310.0870967654829
+          },
+          "nodeIndex": "fait_anomalies",
+          "nodeLineageTag": "8f718c8f-ec0c-541e-a44f-cae01d043c55",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 618.37645520037063,
+            "y": 14.871234307182135
+          },
+          "nodeIndex": "fait_salaries",
+          "nodeLineageTag": "0adb5b4f-ca1a-5ad0-87cb-ba0e58f91507",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Toutes les tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Toutes les tables",
+  "defaultDiagram": "Toutes les tables"
+}

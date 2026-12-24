@@ -1,0 +1,111 @@
+matricule,pays,manager,anomalie,gravite,a_traiter_par,detail
+009057,Singapour,M136,doublon,corrigée,RH du pays,"ligne du 06/09/2025 écartée, la plus récente est gardée"
+009712,France,M038,doublon,corrigée,RH du pays,"ligne du 10/06/2025 écartée, la plus récente est gardée"
+011153,France,M024,doublon,corrigée,RH du pays,"ligne du 29/06/2025 écartée, la plus récente est gardée"
+031673,France,M045,doublon,corrigée,RH du pays,"ligne du 15/04/2025 écartée, la plus récente est gardée"
+043215,France,M085,doublon,corrigée,RH du pays,"ligne du 30/07/2025 écartée, la plus récente est gardée"
+045948,Royaume-Uni,M114,doublon,corrigée,RH du pays,"ligne du 25/05/2025 écartée, la plus récente est gardée"
+059091,France,M073,doublon,corrigée,RH du pays,"ligne du 12/01/2025 écartée, la plus récente est gardée"
+067477,France,M053,doublon,corrigée,RH du pays,"ligne du 10/09/2025 écartée, la plus récente est gardée"
+080159,France,M010,doublon,corrigée,RH du pays,"ligne du 15/08/2025 écartée, la plus récente est gardée"
+085619,États-Unis,M156,doublon,corrigée,RH du pays,"ligne du 10/12/2024 écartée, la plus récente est gardée"
+090677,France,M075,doublon,corrigée,RH du pays,"ligne du 15/12/2024 écartée, la plus récente est gardée"
+096067,France,M078,doublon,corrigée,RH du pays,"ligne du 17/05/2025 écartée, la plus récente est gardée"
+100747,Inconnu,,matricule inconnu,bloquante,Équipe rémunération,absent des données RH
+107617,Inconnu,,matricule inconnu,bloquante,Équipe rémunération,absent des données RH
+106736,Inconnu,,matricule inconnu,bloquante,Équipe rémunération,absent des données RH
+109112,Inconnu,,matricule inconnu,bloquante,Équipe rémunération,absent des données RH
+105033,Inconnu,,matricule inconnu,bloquante,Équipe rémunération,absent des données RH
+109937,Inconnu,,matricule inconnu,bloquante,Équipe rémunération,absent des données RH
+016475,Royaume-Uni,M133,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+017236,États-Unis,M159,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+029223,France,M064,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+057255,France,M047,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+064755,France,M023,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+066665,France,M064,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+069517,France,M047,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+073761,France,M064,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+086950,Japon,M097,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+089098,France,M023,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+094675,États-Unis,M172,salarié sorti,bloquante,Manager,proposition reçue pour un salarié qui a quitté la banque
+006525,Singapour,M147,devise incohérente,bloquante,RH du pays,EUR au lieu de SGD
+015652,Japon,M092,devise incohérente,bloquante,RH du pays,EUR au lieu de JPY
+024114,Singapour,M149,devise incohérente,bloquante,RH du pays,EUR au lieu de SGD
+029843,Royaume-Uni,M121,devise incohérente,bloquante,RH du pays,EUR au lieu de GBP
+042767,Singapour,M148,devise incohérente,bloquante,RH du pays,EUR au lieu de SGD
+060315,États-Unis,M174,devise incohérente,bloquante,RH du pays,EUR au lieu de USD
+082469,Royaume-Uni,M129,devise incohérente,bloquante,RH du pays,EUR au lieu de GBP
+090539,États-Unis,M163,devise incohérente,bloquante,RH du pays,EUR au lieu de USD
+009117,France,M022,montant anormal,bloquante,RH du pays,salaire de 10 570 pour une fourchette de 82 320 à 123 480
+032324,France,M059,montant anormal,bloquante,RH du pays,salaire de 22 950 pour une fourchette de 184 800 à 277 200
+038313,Singapour,M137,montant anormal,bloquante,RH du pays,salaire de 8 830 pour une fourchette de 67 200 à 100 800
+045213,États-Unis,M170,montant anormal,bloquante,RH du pays,salaire de 912 000 pour une fourchette de 83 600 à 125 400
+046574,Royaume-Uni,M105,montant anormal,bloquante,RH du pays,salaire de 795 000 pour une fourchette de 60 480 à 90 720
+047247,France,M058,montant anormal,bloquante,RH du pays,salaire de 7 890 pour une fourchette de 61 600 à 92 400
+050291,France,M024,montant anormal,bloquante,RH du pays,salaire de 1 200 000 pour une fourchette de 98 560 à 147 840
+050423,France,M053,montant anormal,bloquante,RH du pays,salaire de 730 000 pour une fourchette de 61 600 à 92 400
+074688,France,M058,montant anormal,bloquante,RH du pays,salaire de 11 610 pour une fourchette de 86 240 à 129 360
+079166,Japon,M095,montant anormal,bloquante,RH du pays,salaire de 180 600 000 pour une fourchette de 14 520 000 à 21 780 000
+009802,Japon,M087,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+018487,France,M011,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+024727,Singapour,M145,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+030717,Singapour,M147,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+036933,Japon,M099,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+053647,France,M022,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+059936,États-Unis,M175,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+065357,France,M032,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+090507,France,M061,absent de l'extraction variable,bloquante,Équipe rémunération,ni variable de l'an dernier ni note
+011999,États-Unis,M174,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+018962,France,M048,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+021195,Singapour,M139,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+021305,Japon,M099,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+039703,France,M062,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+048352,France,M041,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+058139,France,M040,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+058358,Japon,M098,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+061187,États-Unis,M171,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+064154,Singapour,M135,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+064969,France,M052,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+070819,France,M051,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+079201,Royaume-Uni,M110,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+084451,France,M042,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+094151,Royaume-Uni,M128,note manquante,bloquante,Manager,"pas de note, donc pas de repère dans la matrice"
+004714,Singapour,M135,proposition manquante,bloquante,Manager,aucune proposition reçue
+008522,Royaume-Uni,M112,proposition manquante,bloquante,Manager,aucune proposition reçue
+022493,France,M025,proposition manquante,bloquante,Manager,aucune proposition reçue
+030007,Japon,M097,proposition manquante,bloquante,Manager,aucune proposition reçue
+034571,Japon,M100,proposition manquante,bloquante,Manager,aucune proposition reçue
+040468,Singapour,M151,proposition manquante,bloquante,Manager,aucune proposition reçue
+041771,France,M009,proposition manquante,bloquante,Manager,aucune proposition reçue
+053372,France,M042,proposition manquante,bloquante,Manager,aucune proposition reçue
+060962,France,M021,proposition manquante,bloquante,Manager,aucune proposition reçue
+079531,États-Unis,M170,proposition manquante,bloquante,Manager,aucune proposition reçue
+080683,France,M004,proposition manquante,bloquante,Manager,aucune proposition reçue
+089024,France,M006,proposition manquante,bloquante,Manager,aucune proposition reçue
+090404,États-Unis,M162,proposition manquante,bloquante,Manager,aucune proposition reçue
+090619,France,M012,proposition manquante,bloquante,Manager,aucune proposition reçue
+006286,Royaume-Uni,M130,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,3 fois le fixe"
+061340,Singapour,M144,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,5 fois le fixe"
+068264,États-Unis,M158,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,8 fois le fixe"
+069072,France,M078,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,4 fois le fixe"
+075366,France,M049,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,1 fois le fixe"
+081687,États-Unis,M163,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,5 fois le fixe"
+086015,France,M045,variable au-dessus du plafond,bloquante,Manager,"variable égal à 2,4 fois le fixe"
+010491,France,M033,hors matrice,à justifier,Manager,"7,7 % proposé, repère de 2,5 %"
+016585,Royaume-Uni,M130,hors matrice,à justifier,Manager,"6,8 % proposé, repère de 4,0 %"
+022918,Japon,M093,hors matrice,à justifier,Manager,"7,7 % proposé, repère de 2,5 %"
+026760,France,M072,hors matrice,à justifier,Manager,"4,8 % proposé, repère de 2,0 %"
+028148,France,M046,hors matrice,à justifier,Manager,"7,8 % proposé, repère de 2,5 %"
+033100,Royaume-Uni,M111,hors matrice,à justifier,Manager,"8,7 % proposé, repère de 4,0 %"
+036114,France,M083,hors matrice,à justifier,Manager,"7,9 % proposé, repère de 4,0 %"
+040416,France,M030,hors matrice,à justifier,Manager,"8,4 % proposé, repère de 5,5 %"
+041684,France,M050,hors matrice,à justifier,Manager,"10,0 % proposé, repère de 5,5 %"
+046711,France,M028,hors matrice,à justifier,Manager,"6,6 % proposé, repère de 2,5 %"
+048030,France,M067,hors matrice,à justifier,Manager,"6,6 % proposé, repère de 2,5 %"
+051884,États-Unis,M164,hors matrice,à justifier,Manager,"4,1 % proposé, repère de 0,5 %"
+053112,France,M071,hors matrice,à justifier,Manager,"6,7 % proposé, repère de 2,5 %"
+056035,France,M072,hors matrice,à justifier,Manager,"6,6 % proposé, repère de 4,0 %"
+060804,Singapour,M134,hors matrice,à justifier,Manager,"3,4 % proposé, repère de 0,5 %"
+062027,Singapour,M134,hors matrice,à justifier,Manager,"5,4 % proposé, repère de 2,5 %"
+068156,Japon,M099,hors matrice,à justifier,Manager,"7,9 % proposé, repère de 5,0 %"
+090902,France,M032,hors matrice,à justifier,Manager,"7,3 % proposé, repère de 4,0 %"

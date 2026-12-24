@@ -1,0 +1,12 @@
+relationship 5e782b94-e12b-552b-9bd6-1366e1208a3a
+	fromColumn: fait_salaries.pays
+	toColumn: dim_pays.pays
+
+relationship 6693b622-3d7b-5a2e-b47a-937d3cb5f20c
+	fromColumn: fait_salaries.id_poste
+	toColumn: dim_poste.id_poste
+
+relationship a17fabde-ae0f-5821-a6dc-e1d94aeac23a
+	fromColumn: fait_anomalies.pays
+	toColumn: dim_pays.pays
+

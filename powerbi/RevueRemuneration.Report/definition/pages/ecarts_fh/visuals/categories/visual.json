@@ -1,0 +1,288 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ecarts_fh_categories",
+  "position": {
+    "x": 520,
+    "y": 190,
+    "z": 36000,
+    "height": 518,
+    "width": 736,
+    "tabOrder": 36000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_pays"
+                    }
+                  },
+                  "Property": "pays"
+                }
+              },
+              "queryRef": "dim_pays.pays",
+              "nativeQueryRef": "pays",
+              "displayName": "Pays"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_poste"
+                    }
+                  },
+                  "Property": "poste"
+                }
+              },
+              "queryRef": "dim_poste.poste",
+              "nativeQueryRef": "poste",
+              "displayName": "Catégorie"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_salaries"
+                    }
+                  },
+                  "Property": "Femmes comparées"
+                }
+              },
+              "queryRef": "fait_salaries.Femmes comparées",
+              "nativeQueryRef": "Femmes comparées",
+              "displayName": "Femmes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_salaries"
+                    }
+                  },
+                  "Property": "Hommes comparés"
+                }
+              },
+              "queryRef": "fait_salaries.Hommes comparés",
+              "nativeQueryRef": "Hommes comparés",
+              "displayName": "Hommes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_salaries"
+                    }
+                  },
+                  "Property": "Écart avant la campagne"
+                }
+              },
+              "queryRef": "fait_salaries.Écart avant la campagne",
+              "nativeQueryRef": "Écart avant la campagne",
+              "displayName": "Écart avant"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_salaries"
+                    }
+                  },
+                  "Property": "Écart avec les propositions"
+                }
+              },
+              "queryRef": "fait_salaries.Écart avec les propositions",
+              "nativeQueryRef": "Écart avec les propositions",
+              "displayName": "Écart après"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fait_salaries"
+                    }
+                  },
+                  "Property": "Coût pour repasser sous 5 %"
+                }
+              },
+              "queryRef": "fait_salaries.Coût pour repasser sous 5 %",
+              "nativeQueryRef": "Coût pour repasser sous 5 %",
+              "displayName": "Coût de correction"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fait_salaries"
+                  }
+                },
+                "Property": "Écart avec les propositions"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Écart par catégorie (positif : les femmes gagnent moins)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2937'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

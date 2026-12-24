@@ -1,0 +1,72 @@
+table dim_pays
+	lineageTag: e0a6eba5-c55f-5f6f-903e-9f8902df7e1e
+
+	column pays
+		dataType: string
+		lineageTag: 678dbeb2-ca77-5bf7-a140-71293ed4230e
+		summarizeBy: none
+		sourceColumn: pays
+		sortByColumn: ordre_pays
+
+	column ordre_pays
+		dataType: int64
+		lineageTag: 6e04ae95-7022-5388-88c2-d2a1f617a538
+		summarizeBy: none
+		sourceColumn: ordre_pays
+
+	column ville
+		dataType: string
+		lineageTag: 1d6fe370-95a1-5518-b50d-4b64bdd49efd
+		summarizeBy: none
+		sourceColumn: ville
+
+	column devise
+		dataType: string
+		lineageTag: 55f681df-0e15-5686-a9ab-07d3604634a1
+		summarizeBy: none
+		sourceColumn: devise
+
+	column taux_precedent
+		dataType: double
+		lineageTag: d9228354-b132-57c8-bc36-e48f72490d59
+		summarizeBy: none
+		sourceColumn: taux_precedent
+
+	column taux_campagne
+		dataType: double
+		lineageTag: bffc76f7-c5d4-5896-b3fb-6b3eb28559c0
+		summarizeBy: none
+		sourceColumn: taux_campagne
+
+	column inflation
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a4aa26e6-9581-5bf0-8971-326e24e3d76c
+		summarizeBy: none
+		sourceColumn: inflation
+
+	column budget_marche
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 40d1939c-8b3b-556f-8901-77d89c16fd63
+		summarizeBy: none
+		sourceColumn: budget_marche
+
+	column ppa
+		dataType: double
+		lineageTag: 8fe7c2d2-615d-5be4-834c-44aefc5e6fb8
+		summarizeBy: none
+		sourceColumn: ppa
+
+	partition dim_pays = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierExports & "\dim_pays.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"pays", type text}, {"ordre_pays", Int64.Type}, {"ville", type text}, {"devise", type text}, {"taux_precedent", type number}, {"taux_campagne", type number}, {"inflation", type number}, {"budget_marche", type number}, {"ppa", type number}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table
+

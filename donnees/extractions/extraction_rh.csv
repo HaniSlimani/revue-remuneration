@@ -1,0 +1,2058 @@
+﻿matricule;pays;metier;grade;sexe;tranche_age;manager;devise;salaire_fixe;taux_activite;statut;date_effet
+072971;France;Risques et conformité;Associé;F;Moins de 30 ans;M079;EUR;56790,0;0,9;Actif;19/07/2026
+079471;France;Fonctions support;VP;F;Moins de 30 ans;M045;EUR;86000,0;1,0;Actif;04/10/2026
+091240;France;Fonctions support;Associé;F;50 ans et plus;M030;EUR;55710,0;0,9;Actif;25/01/2026
+055707;France;Fonctions support;Associé;F;40 à 49 ans;M039;EUR;59220,0;0,9;Actif;05/06/2026
+052175;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M093;JPY;6450000,0;1,0;Actif;24/05/2026
+058842;France;Financements;Associé;F;30 à 39 ans;M011;EUR;72400,0;1,0;Actif;09/09/2026
+070977;France;Financements;Associé;F;30 à 39 ans;M020;EUR;76300,0;1,0;Actif;27/06/2026
+015233;France;Financements;Associé;H;50 ans et plus;M016;EUR;61400,0;1,0;Actif;03/03/2026
+019417;Royaume-Uni;Financements;Analyste;F;Moins de 30 ans;M102;GBP;46400,0;1,0;Actif;13/03/2026
+050710;France;Financements;MD;H;30 à 39 ans;M009;EUR;216200,0;1,0;Actif;05/05/2026
+093038;France;Risques et conformité;MD;F;50 ans et plus;M077;EUR;148320,0;0,9;Actif;11/03/2026
+037259;Singapour;Risques et conformité;VP;H;40 à 49 ans;M150;SGD;158000,0;1,0;Actif;13/06/2026
+024901;France;Financements;Associé;F;Moins de 30 ans;M022;EUR;81200,0;1,0;Actif;14/04/2026
+017236;États-Unis;Financements;Analyste;H;Moins de 30 ans;M159;USD;107300,0;1,0;Sorti;12/09/2026
+025941;France;Fonctions support;VP;H;30 à 39 ans;M036;EUR;92400,0;1,0;Actif;24/04/2026
+039583;France;Marchés;Associé;F;Moins de 30 ans;M048;EUR;71900,0;1,0;Actif;07/06/2026
+060748;France;Marchés;VP;F;30 à 39 ans;M050;EUR;108900,0;1,0;Actif;29/08/2026
+095457;Royaume-Uni;Risques et conformité;VP;H;30 à 39 ans;M130;GBP;100000,0;1,0;Actif;27/05/2026
+052475;France;Fonctions support;Directeur;H;40 à 49 ans;M038;EUR;104600,0;1,0;Actif;28/09/2026
+086256;États-Unis;Fonctions support;Associé;F;Moins de 30 ans;M161;USD;110200,0;1,0;Actif;23/10/2026
+048534;France;Fonctions support;VP;F;30 à 39 ans;M033;EUR;84300,0;1,0;Actif;17/03/2026
+082631;États-Unis;Risques et conformité;Analyste;H;Moins de 30 ans;M174;USD;86300,0;1,0;Actif;11/04/2026
+054405;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M102;GBP;59300,0;1,0;Actif;07/05/2026
+079832;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M113;GBP;68600,0;1,0;Actif;17/05/2026
+052800;France;Marchés;Directeur;H;40 à 49 ans;M049;EUR;133400,0;1,0;Actif;23/02/2026
+071249;Japon;Marchés;Directeur;H;30 à 39 ans;M096;JPY;25710000,0;1,0;Actif;31/08/2026
+029649;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M101;GBP;50200,0;1,0;Actif;26/11/2026
+096067;France;Risques et conformité;Associé;H;Moins de 30 ans;M078;EUR;60855,0;1,0;Actif;17/05/2025
+069960;France;Risques et conformité;MD;H;40 à 49 ans;M083;EUR;211100,0;1,0;Actif;05/10/2026
+036587;Singapour;Financements;Directeur;F;40 à 49 ans;M136;SGD;230580,0;0,9;Actif;12/08/2026
+055245;Japon;Financements;Associé;H;30 à 39 ans;M089;JPY;10880000,0;1,0;Actif;10/03/2026
+014358;France;Risques et conformité;Associé;F;30 à 39 ans;M081;EUR;58140,0;0,9;Actif;22/05/2026
+043850;France;Risques et conformité;Analyste;F;Moins de 30 ans;M081;EUR;44500,0;1,0;Actif;28/01/2026
+061673;États-Unis;Marchés;Associé;F;Moins de 30 ans;M168;USD;132500,0;1,0;Actif;15/04/2026
+073235;Singapour;Risques et conformité;Associé;H;Moins de 30 ans;M150;SGD;130700,0;1,0;Actif;05/06/2026
+029752;France;Financements;Analyste;F;Moins de 30 ans;M019;EUR;51200,0;1,0;Actif;25/09/2026
+014781;France;Financements;VP;F;40 à 49 ans;M010;EUR;72080,0;0,8;Actif;07/09/2026
+026467;France;Financements;Analyste;F;Moins de 30 ans;M007;EUR;52400,0;1,0;Actif;29/10/2026
+084547;France;Marchés;VP;F;30 à 39 ans;M057;EUR;94700,0;1,0;Actif;21/10/2026
+040690;France;Marchés;Analyste;H;30 à 39 ans;M059;EUR;64900,0;1,0;Actif;20/01/2026
+001356;France;Marchés;Analyste;F;Moins de 30 ans;M055;EUR;54200,0;1,0;Actif;24/10/2026
+057255;France;Fonctions support;Directeur;F;40 à 49 ans;M047;EUR;107190,0;0,9;Sorti;12/09/2026
+046009;France;Risques et conformité;Analyste;F;Moins de 30 ans;M082;EUR;38240,0;0,8;Actif;24/11/2026
+019625;France;Risques et conformité;VP;H;30 à 39 ans;M086;EUR;87700,0;1,0;Sorti;23/10/2026
+052160;Singapour;Marchés;VP;F;30 à 39 ans;M146;SGD;183000,0;1,0;Actif;13/08/2026
+098818;Royaume-Uni;Marchés;Associé;F;50 ans et plus;M123;GBP;75400,0;1,0;Actif;02/04/2026
+009802;Japon;Financements;VP;H;30 à 39 ans;M087;JPY;18770000,0;1,0;Actif;28/03/2026
+040502;France;Fonctions support;VP;F;40 à 49 ans;M025;EUR;93700,0;1,0;Actif;25/04/2026
+077490;Singapour;Financements;Associé;H;30 à 39 ans;M136;SGD;134500,0;1,0;Actif;21/04/2026
+069664;France;Fonctions support;Associé;F;30 à 39 ans;M035;EUR;50900,0;1,0;Actif;27/04/2026
+064112;Royaume-Uni;Fonctions support;Analyste;F;30 à 39 ans;M112;GBP;46300,0;1,0;Actif;01/01/2026
+057414;France;Fonctions support;Directeur;H;40 à 49 ans;M032;EUR;130600,0;1,0;Actif;12/09/2026
+096987;Japon;Financements;VP;H;30 à 39 ans;M089;JPY;15200000,0;1,0;Actif;25/08/2026
+039509;France;Fonctions support;Associé;H;30 à 39 ans;M033;EUR;69100,0;1,0;Actif;26/11/2026
+095014;France;Risques et conformité;VP;H;30 à 39 ans;M078;EUR;89800,0;1,0;Actif;18/02/2026
+023427;France;Marchés;Associé;H;Moins de 30 ans;M054;EUR;79600,0;1,0;Actif;23/10/2026
+009920;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M102;GBP;77000,0;1,0;Actif;19/07/2026
+084661;France;Marchés;Associé;H;30 à 39 ans;M053;EUR;71200,0;1,0;Actif;29/08/2026
+029500;France;Marchés;Associé;F;30 à 39 ans;M051;EUR;72500,0;1,0;Actif;04/05/2026
+046987;États-Unis;Financements;VP;H;30 à 39 ans;M154;USD;160700,0;1,0;Actif;26/08/2026
+060042;Singapour;Marchés;Directeur;F;40 à 49 ans;M147;SGD;219300,0;1,0;Actif;22/09/2026
+079656;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M117;GBP;46800,0;1,0;Actif;23/09/2026
+009673;États-Unis;Fonctions support;Associé;F;30 à 39 ans;M160;USD;95310,0;0,9;Actif;15/02/2026
+093976;États-Unis;Financements;Analyste;H;Moins de 30 ans;M158;USD;94500,0;1,0;Actif;26/01/2026
+089065;France;Risques et conformité;Directeur;H;40 à 49 ans;M077;EUR;122900,0;1,0;Actif;12/01/2026
+020098;Japon;Marchés;Analyste;H;Moins de 30 ans;M095;JPY;8510000,0;1,0;Actif;31/08/2026
+050757;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M124;GBP;71600,0;1,0;Actif;02/01/2026
+056657;France;Marchés;Analyste;H;30 à 39 ans;M050;EUR;58100,0;1,0;Actif;06/09/2026
+017645;France;Financements;Analyste;H;30 à 39 ans;M005;EUR;50700,0;1,0;Actif;20/05/2026
+019519;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M124;GBP;61500,0;1,0;Actif;07/03/2026
+052411;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M123;GBP;85300,0;1,0;Actif;29/05/2026
+046159;France;Financements;Directeur;H;40 à 49 ans;M006;EUR;132930,0;0,9;Actif;21/08/2026
+014189;Japon;Risques et conformité;Associé;H;30 à 39 ans;M098;JPY;9080000,0;1,0;Actif;22/11/2026
+067773;Japon;Marchés;VP;H;30 à 39 ans;M097;JPY;16350000,0;1,0;Actif;17/03/2026
+067822;Royaume-Uni;Marchés;Analyste;H;30 à 39 ans;M121;GBP;59100,0;1,0;Actif;18/05/2026
+085785;France;Financements;Associé;H;40 à 49 ans;M013;EUR;83700,0;1,0;Actif;17/11/2026
+041549;France;Risques et conformité;VP;F;30 à 39 ans;M075;EUR;81900,0;1,0;Actif;24/03/2026
+060527;France;Marchés;VP;H;40 à 49 ans;M058;EUR;102100,0;1,0;Actif;14/07/2026
+059269;France;Marchés;Associé;H;30 à 39 ans;M060;EUR;68400,0;1,0;Actif;08/10/2026
+064087;France;Financements;Associé;F;30 à 39 ans;M003;EUR;68200,0;1,0;Actif;03/07/2026
+050437;France;Risques et conformité;Associé;H;40 à 49 ans;M085;EUR;71800,0;1,0;Actif;16/03/2026
+007592;France;Risques et conformité;Associé;H;Moins de 30 ans;M076;EUR;64600,0;1,0;Actif;06/11/2026
+094880;France;Financements;Analyste;H;Moins de 30 ans;M014;EUR;49200,0;1,0;Actif;31/07/2026
+080159;France;Financements;Associé;H;30 à 39 ans;M010;EUR;64100,0;1,0;Actif;19/09/2026
+013406;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M115;GBP;95700,0;1,0;Actif;11/01/2026
+041264;France;Marchés;Analyste;F;Moins de 30 ans;M057;EUR;52200,0;1,0;Actif;17/11/2026
+011400;Singapour;Fonctions support;Directeur;H;50 ans et plus;M140;SGD;207300,0;1,0;Actif;08/02/2026
+035327;Royaume-Uni;Risques et conformité;Associé;F;30 à 39 ans;M131;GBP;60030,0;0,9;Actif;05/01/2026
+039410;France;Risques et conformité;Analyste;F;Moins de 30 ans;M068;EUR;46400,0;1,0;Actif;21/03/2026
+079217;France;Risques et conformité;Analyste;H;30 à 39 ans;M067;EUR;49900,0;1,0;Actif;08/01/2026
+091719;France;Financements;VP;F;30 à 39 ans;M004;EUR;99000,0;1,0;Actif;02/05/2026
+083918;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M131;GBP;102900,0;1,0;Actif;25/04/2026
+024036;États-Unis;Risques et conformité;Associé;H;30 à 39 ans;M175;USD;112200,0;1,0;Actif;15/05/2026
+003504;France;Marchés;Directeur;H;40 à 49 ans;M048;EUR;143200,0;1,0;Actif;03/02/2026
+076304;France;Fonctions support;Directeur;H;30 à 39 ans;M046;EUR;124300,0;1,0;Actif;16/05/2026
+053825;France;Fonctions support;VP;F;30 à 39 ans;M029;EUR;98200,0;1,0;Actif;06/03/2026
+034490;France;Financements;Associé;F;30 à 39 ans;M017;EUR;64720,0;0,8;Actif;09/03/2026
+059951;Japon;Fonctions support;Directeur;H;40 à 49 ans;M093;JPY;17340000,0;1,0;Actif;24/02/2026
+063957;France;Financements;VP;F;30 à 39 ans;M001;EUR;93900,0;1,0;Actif;30/10/2026
+059546;France;Financements;VP;F;30 à 39 ans;M022;EUR;96400,0;1,0;Actif;11/07/2026
+091783;France;Risques et conformité;Associé;H;Moins de 30 ans;M079;EUR;69000,0;1,0;Actif;12/11/2026
+009649;États-Unis;Fonctions support;Associé;H;40 à 49 ans;M164;USD;102100,0;1,0;Actif;11/10/2026
+040468;Singapour;Risques et conformité;Associé;H;Moins de 30 ans;M151;SGD;121100,0;1,0;Actif;02/07/2026
+042323;Japon;Financements;Analyste;F;Moins de 30 ans;M089;JPY;7390000,0;1,0;Actif;07/05/2026
+026630;Japon;Financements;VP;H;30 à 39 ans;M090;JPY;16250000,0;1,0;Actif;05/11/2026
+097661;Japon;Marchés;Associé;H;30 à 39 ans;M097;JPY;12100000,0;1,0;Actif;02/11/2026
+069829;France;Marchés;Analyste;H;Moins de 30 ans;M063;EUR;61400,0;1,0;Actif;09/05/2026
+026560;Japon;Marchés;Associé;F;30 à 39 ans;M094;JPY;13470000,0;1,0;Actif;28/03/2026
+075350;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M113;GBP;62300,0;1,0;Actif;06/10/2026
+027120;États-Unis;Risques et conformité;Analyste;F;Moins de 30 ans;M176;USD;83610,0;0,9;Actif;23/07/2026
+090677;France;Risques et conformité;Analyste;F;Moins de 30 ans;M075;EUR;43900,0;1,0;Actif;19/01/2026
+024775;France;Financements;Analyste;H;Moins de 30 ans;M006;EUR;61900,0;1,0;Actif;20/03/2026
+051540;France;Financements;Associé;H;30 à 39 ans;M004;EUR;76200,0;1,0;Actif;21/11/2026
+015603;France;Risques et conformité;Analyste;H;40 à 49 ans;M065;EUR;53800,0;1,0;Actif;16/06/2026
+060890;France;Marchés;Analyste;F;Moins de 30 ans;M061;EUR;53100,0;1,0;Actif;08/10/2026
+084207;États-Unis;Fonctions support;Associé;F;40 à 49 ans;M162;USD;103600,0;1,0;Actif;24/04/2026
+006623;Singapour;Fonctions support;VP;F;30 à 39 ans;M142;SGD;157800,0;1,0;Actif;06/06/2026
+071023;Royaume-Uni;Marchés;Analyste;H;40 à 49 ans;M121;GBP;54300,0;1,0;Actif;12/02/2026
+010162;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M114;GBP;57600,0;1,0;Actif;17/09/2026
+055235;France;Risques et conformité;VP;H;30 à 39 ans;M067;EUR;87300,0;1,0;Actif;19/01/2026
+026963;France;Financements;VP;F;40 à 49 ans;M009;EUR;95400,0;1,0;Actif;18/07/2026
+002512;France;Fonctions support;Associé;F;30 à 39 ans;M043;EUR;54800,0;1,0;Actif;25/10/2026
+068545;États-Unis;Fonctions support;MD;H;40 à 49 ans;M162;USD;282000,0;1,0;Actif;28/07/2026
+050036;Singapour;Financements;Analyste;H;40 à 49 ans;M139;SGD;80700,0;1,0;Actif;08/06/2026
+028131;France;Marchés;Analyste;H;30 à 39 ans;M048;EUR;55400,0;1,0;Actif;21/11/2026
+004402;Royaume-Uni;Fonctions support;Associé;F;40 à 49 ans;M111;GBP;59000,0;1,0;Actif;05/07/2026
+004937;France;Fonctions support;Associé;H;30 à 39 ans;M029;EUR;60600,0;1,0;Actif;09/01/2026
+032466;France;Fonctions support;Directeur;H;40 à 49 ans;M028;EUR;117300,0;1,0;Actif;19/03/2026
+096899;France;Marchés;Associé;F;Moins de 30 ans;M057;EUR;60800,0;1,0;Actif;05/01/2026
+024609;États-Unis;Fonctions support;Directeur;F;50 ans et plus;M162;USD;198300,0;1,0;Actif;13/02/2026
+013461;France;Risques et conformité;VP;F;40 à 49 ans;M079;EUR;92000,0;1,0;Actif;01/10/2026
+026061;France;Marchés;Directeur;H;50 ans et plus;M050;EUR;150400,0;1,0;Actif;19/09/2026
+028041;France;Marchés;VP;H;Moins de 30 ans;M055;EUR;108800,0;1,0;Actif;11/01/2026
+088111;France;Fonctions support;VP;F;40 à 49 ans;M027;EUR;79400,0;1,0;Actif;25/01/2026
+033685;France;Financements;Directeur;H;50 ans et plus;M015;EUR;133200,0;1,0;Actif;01/07/2026
+012425;France;Marchés;Analyste;F;Moins de 30 ans;M054;EUR;54600,0;1,0;Actif;29/09/2026
+089280;France;Marchés;VP;H;30 à 39 ans;M057;EUR;115600,0;1,0;Actif;03/01/2026
+054595;France;Risques et conformité;Directeur;H;30 à 39 ans;M078;EUR;126300,0;1,0;Actif;07/03/2026
+029013;France;Risques et conformité;Analyste;F;Moins de 30 ans;M069;EUR;48000,0;1,0;Actif;16/07/2026
+030504;France;Fonctions support;Associé;F;Moins de 30 ans;M045;EUR;58200,0;1,0;Actif;03/06/2026
+071001;Royaume-Uni;Financements;VP;F;30 à 39 ans;M108;GBP;94800,0;1,0;Actif;26/04/2026
+063000;États-Unis;Fonctions support;VP;H;30 à 39 ans;M160;USD;136700,0;1,0;Actif;03/05/2026
+007326;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M092;JPY;6870000,0;1,0;Actif;10/01/2026
+090635;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M127;GBP;105500,0;1,0;Actif;12/02/2026
+047982;France;Financements;Associé;F;Moins de 30 ans;M001;EUR;73900,0;1,0;Actif;28/02/2026
+006514;Japon;Financements;Analyste;F;40 à 49 ans;M088;JPY;9490000,0;1,0;Actif;14/02/2026
+027357;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M114;GBP;68000,0;1,0;Actif;23/05/2026
+085616;États-Unis;Financements;Associé;H;30 à 39 ans;M159;USD;133600,0;1,0;Sorti;23/02/2026
+004444;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M098;JPY;7210000,0;1,0;Actif;17/05/2026
+086950;Japon;Marchés;Analyste;H;Moins de 30 ans;M097;JPY;8280000,0;1,0;Sorti;07/03/2026
+012500;Royaume-Uni;Risques et conformité;VP;F;30 à 39 ans;M130;GBP;97400,0;1,0;Actif;27/01/2026
+012750;France;Marchés;VP;H;40 à 49 ans;M061;EUR;107600,0;1,0;Actif;07/03/2026
+083633;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M125;GBP;83400,0;1,0;Actif;21/09/2026
+085619;États-Unis;Financements;Associé;H;30 à 39 ans;M156;USD;144400,0;1,0;Actif;14/01/2026
+090539;États-Unis;Fonctions support;Directeur;F;40 à 49 ans;M163;EUR;191300,0;1,0;Actif;30/07/2026
+093600;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M107;GBP;52700,0;1,0;Actif;16/05/2026
+020874;États-Unis;Marchés;Analyste;F;Moins de 30 ans;M167;USD;98700,0;1,0;Actif;03/06/2026
+046812;France;Fonctions support;Analyste;F;Moins de 30 ans;M024;EUR;46100,0;1,0;Actif;18/10/2026
+064573;France;Marchés;VP;H;50 ans et plus;M064;EUR;102100,0;1,0;Actif;24/05/2026
+012959;France;Fonctions support;VP;H;30 à 39 ans;M026;EUR;87400,0;1,0;Actif;13/11/2026
+037179;États-Unis;Fonctions support;Associé;F;30 à 39 ans;M165;USD;111200,0;1,0;Actif;17/07/2026
+061920;États-Unis;Fonctions support;VP;H;40 à 49 ans;M162;USD;159100,0;1,0;Actif;28/02/2026
+011261;France;Risques et conformité;Associé;F;30 à 39 ans;M079;EUR;62800,0;1,0;Actif;10/01/2026
+072047;France;Financements;Associé;F;Moins de 30 ans;M016;EUR;65800,0;1,0;Actif;04/05/2026
+096474;France;Fonctions support;VP;F;30 à 39 ans;M037;EUR;91500,0;1,0;Actif;26/01/2026
+043378;Japon;Marchés;Analyste;H;Moins de 30 ans;M096;JPY;8580000,0;1,0;Actif;11/11/2026
+074813;Royaume-Uni;Marchés;Directeur;H;30 à 39 ans;M123;GBP;177200,0;1,0;Actif;23/02/2026
+015505;France;Financements;VP;H;30 à 39 ans;M003;EUR;105600,0;1,0;Actif;06/06/2026
+052707;France;Financements;MD;H;40 à 49 ans;M002;EUR;194100,0;1,0;Actif;19/03/2026
+039279;États-Unis;Financements;Analyste;H;40 à 49 ans;M155;USD;104000,0;1,0;Actif;30/03/2026
+067973;France;Fonctions support;VP;H;40 à 49 ans;M026;EUR;77700,0;1,0;Actif;14/03/2026
+061327;États-Unis;Fonctions support;VP;H;Moins de 30 ans;M165;USD;162900,0;1,0;Actif;25/09/2026
+001224;France;Fonctions support;VP;F;30 à 39 ans;M043;EUR;81300,0;1,0;Actif;23/05/2026
+011516;Singapour;Marchés;MD;H;40 à 49 ans;M146;SGD;360700,0;1,0;Actif;03/07/2026
+066839;Singapour;Marchés;VP;H;50 ans et plus;M149;SGD;191400,0;1,0;Actif;23/11/2026
+073931;France;Marchés;Associé;F;30 à 39 ans;M054;EUR;69200,0;1,0;Actif;31/07/2026
+026760;France;Risques et conformité;VP;H;30 à 39 ans;M072;EUR;106100,0;1,0;Actif;07/03/2026
+067186;États-Unis;Fonctions support;VP;H;40 à 49 ans;M163;USD;182200,0;1,0;Actif;03/08/2026
+038572;Royaume-Uni;Financements;Analyste;F;Moins de 30 ans;M101;GBP;46500,0;1,0;Actif;20/03/2026
+066612;France;Fonctions support;Analyste;F;Moins de 30 ans;M025;EUR;38000,0;1,0;Actif;11/06/2026
+019331;États-Unis;Financements;Associé;H;30 à 39 ans;M159;USD;142100,0;1,0;Actif;27/05/2026
+046508;France;Fonctions support;Analyste;H;Moins de 30 ans;M028;EUR;42900,0;1,0;Actif;09/11/2026
+070138;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M124;GBP;81000,0;1,0;Actif;07/08/2026
+031367;France;Risques et conformité;Associé;H;30 à 39 ans;M073;EUR;61800,0;1,0;Actif;03/04/2026
+060839;France;Fonctions support;VP;F;30 à 39 ans;M042;EUR;84600,0;1,0;Actif;19/09/2026
+088221;France;Fonctions support;Associé;H;30 à 39 ans;M028;EUR;64700,0;1,0;Actif;26/06/2026
+057025;France;Marchés;Directeur;H;40 à 49 ans;M055;EUR;157400,0;1,0;Actif;19/08/2026
+056784;Royaume-Uni;Financements;Analyste;F;Moins de 30 ans;M106;GBP;53100,0;1,0;Actif;12/09/2026
+031505;France;Risques et conformité;Analyste;F;Moins de 30 ans;M066;EUR;46700,0;1,0;Actif;07/03/2026
+076479;États-Unis;Fonctions support;Associé;F;50 ans et plus;M161;USD;119300,0;1,0;Actif;17/02/2026
+045421;États-Unis;Financements;MD;H;50 ans et plus;M154;USD;350700,0;1,0;Actif;19/06/2026
+053731;États-Unis;Fonctions support;Associé;F;30 à 39 ans;M160;USD;92700,0;1,0;Actif;08/11/2026
+015434;France;Fonctions support;Associé;H;40 à 49 ans;M032;EUR;59900,0;1,0;Actif;08/10/2026
+058742;France;Fonctions support;Associé;F;Moins de 30 ans;M038;EUR;66200,0;1,0;Actif;05/10/2026
+098408;France;Marchés;Associé;H;Moins de 30 ans;M062;EUR;65900,0;1,0;Actif;09/10/2026
+013900;France;Marchés;VP;H;30 à 39 ans;M062;EUR;96200,0;1,0;Actif;27/04/2026
+093929;Japon;Financements;VP;H;30 à 39 ans;M087;JPY;17670000,0;1,0;Actif;23/10/2026
+082364;France;Financements;VP;H;30 à 39 ans;M010;EUR;110500,0;1,0;Actif;24/04/2026
+069706;France;Risques et conformité;Associé;F;40 à 49 ans;M086;EUR;72200,0;1,0;Sorti;11/01/2026
+026255;Japon;Financements;Directeur;H;30 à 39 ans;M089;JPY;22230000,0;1,0;Actif;10/03/2026
+046387;États-Unis;Financements;VP;H;50 ans et plus;M156;USD;170300,0;1,0;Actif;26/10/2026
+082002;Japon;Financements;MD;H;40 à 49 ans;M090;JPY;34290000,0;1,0;Actif;29/10/2026
+063263;Royaume-Uni;Financements;Associé;H;50 ans et plus;M101;GBP;73900,0;1,0;Actif;12/04/2026
+086932;États-Unis;Fonctions support;Associé;H;40 à 49 ans;M163;USD;110700,0;1,0;Actif;26/04/2026
+067915;France;Fonctions support;Associé;H;30 à 39 ans;M027;EUR;57500,0;1,0;Actif;15/04/2026
+026232;États-Unis;Marchés;MD;H;50 ans et plus;M171;USD;340400,0;1,0;Actif;05/11/2026
+060814;Singapour;Financements;Associé;F;30 à 39 ans;M137;SGD;102100,0;1,0;Actif;01/04/2026
+029214;Royaume-Uni;Risques et conformité;Associé;F;Moins de 30 ans;M127;GBP;69900,0;1,0;Actif;03/09/2026
+004531;France;Fonctions support;VP;F;30 à 39 ans;M043;EUR;79700,0;1,0;Actif;23/11/2026
+079494;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M119;GBP;76000,0;1,0;Actif;26/06/2026
+090558;Singapour;Risques et conformité;VP;F;30 à 39 ans;M150;SGD;169100,0;1,0;Actif;02/03/2026
+032557;Royaume-Uni;Financements;Analyste;F;30 à 39 ans;M106;GBP;49800,0;1,0;Actif;06/10/2026
+062829;France;Financements;Analyste;H;Moins de 30 ans;M002;EUR;55600,0;1,0;Actif;25/09/2026
+077477;États-Unis;Financements;Analyste;H;Moins de 30 ans;M159;USD;90400,0;1,0;Sorti;18/04/2026
+075488;France;Fonctions support;MD;F;40 à 49 ans;M031;EUR;180000,0;1,0;Actif;02/03/2026
+080273;Singapour;Risques et conformité;Associé;F;Moins de 30 ans;M151;SGD;109100,0;1,0;Actif;09/05/2026
+049190;France;Financements;Associé;H;Moins de 30 ans;M002;EUR;69900,0;1,0;Actif;30/10/2026
+008194;Royaume-Uni;Fonctions support;Directeur;H;50 ans et plus;M117;GBP;123900,0;1,0;Actif;25/11/2026
+033649;France;Fonctions support;Directeur;H;40 à 49 ans;M031;EUR;115200,0;0,9;Actif;03/08/2026
+016969;Singapour;Risques et conformité;Associé;F;30 à 39 ans;M151;SGD;110600,0;1,0;Actif;12/10/2026
+097185;Japon;Fonctions support;VP;F;50 ans et plus;M093;JPY;10872000,0;0,8;Actif;21/05/2026
+070585;France;Fonctions support;Directeur;H;40 à 49 ans;M040;EUR;115300,0;1,0;Actif;04/04/2026
+057405;États-Unis;Risques et conformité;Associé;H;30 à 39 ans;M173;USD;121050,0;0,9;Actif;07/08/2026
+095482;Royaume-Uni;Fonctions support;Analyste;H;Moins de 30 ans;M113;GBP;40200,0;1,0;Actif;08/11/2026
+079621;Singapour;Financements;Associé;F;30 à 39 ans;M139;SGD;126200,0;1,0;Actif;26/05/2026
+055864;France;Financements;Associé;F;30 à 39 ans;M003;EUR;67900,0;1,0;Actif;26/11/2026
+047515;France;Fonctions support;Associé;H;40 à 49 ans;M032;EUR;68400,0;1,0;Actif;21/04/2026
+050760;France;Financements;Associé;F;40 à 49 ans;M006;EUR;63800,0;1,0;Actif;31/10/2026
+013314;Royaume-Uni;Marchés;VP;F;50 ans et plus;M125;GBP;110900,0;1,0;Actif;18/05/2026
+075096;Royaume-Uni;Risques et conformité;Associé;F;Moins de 30 ans;M128;GBP;68100,0;1,0;Actif;03/09/2026
+061770;États-Unis;Fonctions support;Directeur;F;30 à 39 ans;M160;USD;184000,0;0,8;Actif;03/03/2026
+093797;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M101;GBP;52500,0;1,0;Actif;09/08/2026
+032874;France;Financements;Associé;H;30 à 39 ans;M007;EUR;75000,0;1,0;Actif;28/09/2026
+047365;France;Risques et conformité;Analyste;H;Moins de 30 ans;M079;EUR;47200,0;1,0;Actif;28/10/2026
+087902;France;Fonctions support;Associé;F;30 à 39 ans;M027;EUR;52400,0;1,0;Actif;27/04/2026
+044219;États-Unis;Fonctions support;VP;F;40 à 49 ans;M161;USD;164000,0;1,0;Actif;12/02/2026
+026935;Japon;Fonctions support;Associé;H;30 à 39 ans;M092;JPY;9920000,0;1,0;Actif;19/01/2026
+091119;France;Fonctions support;VP;H;30 à 39 ans;M038;EUR;87000,0;1,0;Actif;16/06/2026
+096937;France;Risques et conformité;Analyste;H;30 à 39 ans;M069;EUR;50500,0;1,0;Actif;15/11/2026
+010794;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M165;USD;77700,0;1,0;Actif;12/07/2026
+026130;France;Financements;Directeur;H;40 à 49 ans;M023;EUR;156300,0;1,0;Sorti;26/04/2026
+024508;France;Risques et conformité;VP;F;50 ans et plus;M084;EUR;81100,0;1,0;Actif;26/03/2026
+088113;France;Financements;Associé;H;40 à 49 ans;M010;EUR;60300,0;1,0;Actif;04/03/2026
+013962;France;Risques et conformité;Directeur;H;40 à 49 ans;M083;EUR;120000,0;1,0;Actif;24/07/2026
+056035;France;Risques et conformité;VP;H;30 à 39 ans;M072;EUR;87200,0;1,0;Actif;29/03/2026
+046870;France;Risques et conformité;Associé;F;Moins de 30 ans;M084;EUR;75600,0;1,0;Actif;09/04/2026
+037579;Royaume-Uni;Risques et conformité;Associé;H;30 à 39 ans;M132;GBP;73800,0;1,0;Actif;23/11/2026
+075528;États-Unis;Marchés;Analyste;H;Moins de 30 ans;M172;USD;117600,0;1,0;Actif;29/04/2026
+025115;Singapour;Fonctions support;MD;H;40 à 49 ans;M142;SGD;259800,0;1,0;Actif;23/09/2026
+012365;Singapour;Financements;VP;F;50 ans et plus;M138;SGD;164520,0;0,9;Actif;16/04/2026
+001506;Singapour;Fonctions support;Directeur;F;40 à 49 ans;M143;SGD;210100,0;1,0;Actif;26/10/2026
+063404;Singapour;Risques et conformité;Directeur;H;30 à 39 ans;M151;SGD;221700,0;1,0;Actif;07/09/2026
+073205;Singapour;Marchés;Analyste;F;30 à 39 ans;M149;SGD;65680,0;0,8;Actif;18/01/2026
+060191;États-Unis;Marchés;MD;H;40 à 49 ans;M172;USD;405500,0;1,0;Actif;22/10/2026
+010936;Singapour;Financements;Analyste;F;40 à 49 ans;M134;SGD;77500,0;1,0;Actif;03/02/2026
+032990;France;Risques et conformité;MD;H;50 ans et plus;M075;EUR;182800,0;1,0;Actif;27/05/2026
+021294;Japon;Fonctions support;VP;H;40 à 49 ans;M093;JPY;14790000,0;1,0;Sorti;17/06/2026
+062760;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M160;USD;82000,0;1,0;Actif;23/07/2026
+029685;Singapour;Financements;Associé;H;Moins de 30 ans;M137;SGD;113000,0;1,0;Actif;10/07/2026
+083358;France;Risques et conformité;Analyste;F;Moins de 30 ans;M084;EUR;54500,0;1,0;Actif;17/11/2026
+025145;France;Fonctions support;VP;H;40 à 49 ans;M025;EUR;90700,0;1,0;Actif;27/06/2026
+065475;Royaume-Uni;Marchés;Associé;H;40 à 49 ans;M126;GBP;77900,0;1,0;Actif;04/03/2026
+013199;France;Financements;Analyste;H;30 à 39 ans;M015;EUR;51400,0;1,0;Actif;29/07/2026
+084659;Royaume-Uni;Risques et conformité;Associé;F;Moins de 30 ans;M127;GBP;76300,0;1,0;Actif;01/11/2026
+097866;France;Financements;Associé;H;30 à 39 ans;M019;EUR;72200,0;1,0;Actif;13/07/2026
+077879;France;Financements;MD;H;50 ans et plus;M018;EUR;209100,0;1,0;Actif;01/03/2026
+096067;France;Risques et conformité;Associé;H;Moins de 30 ans;M078;EUR;68500,0;1,0;Actif;21/06/2026
+038666;Japon;Marchés;Associé;H;40 à 49 ans;M095;JPY;12180000,0;1,0;Actif;02/08/2026
+099243;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M111;GBP;64160,0;0,8;Actif;24/06/2026
+015635;France;Financements;Analyste;H;40 à 49 ans;M008;EUR;54800,0;1,0;Actif;22/04/2026
+082117;États-Unis;Financements;Directeur;H;50 ans et plus;M154;USD;279600,0;1,0;Actif;16/10/2026
+060430;France;Fonctions support;VP;F;40 à 49 ans;M030;EUR;86300,0;1,0;Actif;21/09/2026
+045425;Singapour;Risques et conformité;VP;H;30 à 39 ans;M152;SGD;167400,0;1,0;Actif;05/03/2026
+035271;États-Unis;Fonctions support;Associé;H;Moins de 30 ans;M163;USD;114000,0;1,0;Actif;10/09/2026
+001008;France;Fonctions support;MD;H;40 à 49 ans;M044;EUR;175600,0;1,0;Actif;15/07/2026
+035766;Royaume-Uni;Risques et conformité;Associé;F;30 à 39 ans;M129;GBP;72600,0;1,0;Actif;17/04/2026
+008336;Singapour;Risques et conformité;Analyste;H;Moins de 30 ans;M151;SGD;76700,0;1,0;Actif;03/05/2026
+092666;Japon;Risques et conformité;Directeur;H;50 ans et plus;M098;JPY;18410000,0;1,0;Actif;14/05/2026
+003971;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M115;GBP;41900,0;1,0;Actif;09/10/2026
+052692;France;Marchés;VP;H;30 à 39 ans;M060;EUR;117800,0;1,0;Actif;20/11/2026
+032973;États-Unis;Risques et conformité;Analyste;F;Moins de 30 ans;M176;USD;88200,0;1,0;Actif;08/03/2026
+080839;France;Financements;Directeur;F;50 ans et plus;M005;EUR;127400,0;1,0;Actif;14/11/2026
+018894;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M119;GBP;74700,0;1,0;Actif;01/03/2026
+045948;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M114;GBP;61871,0;1,0;Actif;25/05/2025
+067446;Japon;Financements;VP;H;40 à 49 ans;M088;JPY;14590000,0;1,0;Actif;30/09/2026
+026637;France;Financements;Associé;H;30 à 39 ans;M008;EUR;76100,0;1,0;Actif;03/09/2026
+076471;Singapour;Financements;MD;H;40 à 49 ans;M139;SGD;378800,0;1,0;Actif;04/02/2026
+076973;France;Financements;MD;H;50 ans et plus;M013;EUR;207500,0;1,0;Actif;23/01/2026
+060962;France;Financements;VP;H;40 à 49 ans;M021;EUR;91000,0;1,0;Actif;15/10/2026
+019686;Japon;Marchés;MD;H;40 à 49 ans;M095;JPY;34960000,0;1,0;Actif;25/10/2026
+009849;France;Fonctions support;Directeur;H;50 ans et plus;M046;EUR;112700,0;1,0;Actif;02/09/2026
+007159;Japon;Financements;Directeur;H;30 à 39 ans;M087;JPY;24070000,0;1,0;Actif;27/09/2026
+059524;France;Financements;Associé;H;30 à 39 ans;M010;EUR;62300,0;1,0;Actif;16/02/2026
+093289;France;Financements;VP;F;40 à 49 ans;M011;EUR;83300,0;1,0;Actif;29/06/2026
+068751;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M129;GBP;98200,0;1,0;Actif;30/10/2026
+083769;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M120;GBP;48100,0;1,0;Actif;10/07/2026
+060596;Royaume-Uni;Marchés;VP;H;50 ans et plus;M123;GBP;121700,0;1,0;Actif;06/11/2026
+013569;Japon;Fonctions support;VP;H;30 à 39 ans;M091;JPY;14600000,0;1,0;Actif;26/03/2026
+018754;États-Unis;Financements;Analyste;H;30 à 39 ans;M153;USD;103900,0;1,0;Actif;11/04/2026
+023674;France;Fonctions support;VP;F;30 à 39 ans;M046;EUR;87600,0;1,0;Actif;27/09/2026
+015056;France;Marchés;Analyste;H;Moins de 30 ans;M064;EUR;58100,0;1,0;Actif;11/08/2026
+083375;Royaume-Uni;Risques et conformité;Analyste;F;40 à 49 ans;M129;GBP;42000,0;1,0;Actif;16/07/2026
+042767;Singapour;Marchés;Associé;H;30 à 39 ans;M148;EUR;141000,0;1,0;Actif;29/07/2026
+032705;France;Risques et conformité;Analyste;H;30 à 39 ans;M065;EUR;50800,0;1,0;Actif;22/04/2026
+023168;France;Fonctions support;VP;F;40 à 49 ans;M039;EUR;80400,0;1,0;Actif;24/05/2026
+081849;Royaume-Uni;Fonctions support;Associé;H;Moins de 30 ans;M110;GBP;62300,0;1,0;Actif;07/01/2026
+091590;France;Risques et conformité;Analyste;H;30 à 39 ans;M072;EUR;45700,0;1,0;Actif;09/10/2026
+071154;France;Financements;VP;F;50 ans et plus;M004;EUR;110400,0;1,0;Actif;21/07/2026
+002003;France;Financements;VP;F;40 à 49 ans;M016;EUR;98000,0;1,0;Actif;16/02/2026
+079078;Singapour;Risques et conformité;Associé;F;30 à 39 ans;M152;SGD;102900,0;1,0;Actif;07/07/2026
+073154;États-Unis;Fonctions support;VP;H;30 à 39 ans;M162;USD;166800,0;1,0;Actif;21/05/2026
+064816;Singapour;Marchés;Associé;H;Moins de 30 ans;M146;SGD;120330,0;0,9;Actif;24/08/2026
+022304;France;Fonctions support;Directeur;F;50 ans et plus;M028;EUR;87680,0;0,8;Actif;27/06/2026
+062027;Singapour;Financements;Analyste;H;40 à 49 ans;M134;SGD;76000,0;1,0;Actif;15/01/2026
+003873;Singapour;Fonctions support;Associé;H;Moins de 30 ans;M141;SGD;94500,0;1,0;Actif;02/04/2026
+006901;États-Unis;Fonctions support;Directeur;F;30 à 39 ans;M164;USD;187800,0;1,0;Actif;01/01/2026
+065783;Singapour;Financements;Directeur;H;40 à 49 ans;M136;SGD;243000,0;1,0;Actif;10/11/2026
+042480;France;Fonctions support;VP;F;50 ans et plus;M034;EUR;80300,0;1,0;Actif;02/08/2026
+047695;Royaume-Uni;Risques et conformité;VP;H;30 à 39 ans;M132;GBP;94300,0;1,0;Actif;16/06/2026
+004772;France;Fonctions support;Associé;F;30 à 39 ans;M026;EUR;53900,0;1,0;Actif;17/07/2026
+050338;France;Risques et conformité;MD;F;50 ans et plus;M075;EUR;186500,0;1,0;Actif;15/09/2026
+042949;France;Risques et conformité;Associé;F;50 ans et plus;M080;EUR;63000,0;1,0;Actif;25/06/2026
+040212;États-Unis;Risques et conformité;Associé;F;40 à 49 ans;M177;USD;113000,0;1,0;Actif;30/06/2026
+043406;États-Unis;Fonctions support;Associé;H;40 à 49 ans;M160;USD;121900,0;1,0;Actif;21/04/2026
+060907;France;Fonctions support;VP;H;30 à 39 ans;M034;EUR;95400,0;1,0;Actif;07/02/2026
+075122;Japon;Financements;Associé;F;40 à 49 ans;M090;JPY;10900000,0;1,0;Actif;30/04/2026
+060346;France;Financements;Analyste;H;Moins de 30 ans;M011;EUR;52000,0;1,0;Actif;10/01/2026
+098813;France;Marchés;Associé;H;30 à 39 ans;M052;EUR;68900,0;1,0;Actif;29/06/2026
+015652;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M092;EUR;6870000,0;1,0;Actif;12/11/2026
+043351;États-Unis;Financements;Analyste;H;Moins de 30 ans;M155;USD;103700,0;1,0;Actif;18/01/2026
+036472;France;Financements;VP;F;40 à 49 ans;M017;EUR;91600,0;1,0;Actif;09/03/2026
+087178;France;Financements;Associé;F;Moins de 30 ans;M012;EUR;70700,0;1,0;Actif;23/10/2026
+021931;France;Financements;Associé;F;Moins de 30 ans;M010;EUR;69200,0;1,0;Actif;05/03/2026
+065928;Japon;Fonctions support;Associé;F;40 à 49 ans;M093;JPY;11540000,0;1,0;Actif;16/07/2026
+030964;Japon;Fonctions support;Associé;H;40 à 49 ans;M093;JPY;10310000,0;1,0;Actif;01/10/2026
+004571;France;Financements;Associé;H;Moins de 30 ans;M012;EUR;69400,0;1,0;Actif;28/03/2026
+086794;France;Risques et conformité;VP;H;30 à 39 ans;M079;EUR;83900,0;1,0;Actif;16/04/2026
+066665;France;Marchés;Associé;F;30 à 39 ans;M064;EUR;68300,0;1,0;Sorti;13/11/2026
+043567;États-Unis;Marchés;VP;H;40 à 49 ans;M169;USD;162400,0;1,0;Actif;28/06/2026
+023250;Royaume-Uni;Risques et conformité;Directeur;H;40 à 49 ans;M128;GBP;133800,0;1,0;Actif;17/03/2026
+007152;États-Unis;Financements;Associé;H;50 ans et plus;M157;USD;127600,0;1,0;Actif;19/09/2026
+052066;Japon;Financements;Analyste;F;Moins de 30 ans;M088;JPY;7620000,0;1,0;Actif;11/10/2026
+059936;États-Unis;Risques et conformité;Associé;F;Moins de 30 ans;M175;USD;101100,0;1,0;Actif;23/10/2026
+019105;Japon;Marchés;VP;H;30 à 39 ans;M096;JPY;20420000,0;1,0;Actif;23/03/2026
+075620;Royaume-Uni;Fonctions support;Directeur;H;30 à 39 ans;M116;GBP;124900,0;1,0;Actif;28/07/2026
+015672;États-Unis;Fonctions support;Associé;F;40 à 49 ans;M160;USD;103100,0;1,0;Actif;24/10/2026
+067686;États-Unis;Fonctions support;Analyste;H;Moins de 30 ans;M162;USD;76900,0;1,0;Actif;30/03/2026
+060383;France;Risques et conformité;VP;H;30 à 39 ans;M074;EUR;87100,0;1,0;Actif;04/07/2026
+093214;France;Financements;Directeur;H;50 ans et plus;M009;EUR;137500,0;1,0;Actif;14/10/2026
+019961;Royaume-Uni;Financements;Analyste;F;30 à 39 ans;M102;GBP;48800,0;1,0;Actif;03/02/2026
+026254;France;Financements;MD;H;50 ans et plus;M006;EUR;213200,0;1,0;Actif;03/07/2026
+074376;Japon;Marchés;Associé;H;Moins de 30 ans;M094;JPY;12620000,0;1,0;Actif;20/01/2026
+056235;France;Fonctions support;VP;F;40 à 49 ans;M041;EUR;77800,0;1,0;Actif;18/08/2026
+081766;Royaume-Uni;Financements;Associé;F;Moins de 30 ans;M104;GBP;75000,0;1,0;Actif;10/09/2026
+032177;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M116;GBP;52200,0;1,0;Actif;13/08/2026
+003944;France;Marchés;Analyste;H;Moins de 30 ans;M050;EUR;53800,0;1,0;Actif;04/02/2026
+092214;Singapour;Marchés;Analyste;H;50 ans et plus;M148;SGD;88000,0;1,0;Actif;08/03/2026
+044917;États-Unis;Risques et conformité;Analyste;H;Moins de 30 ans;M173;USD;83800,0;1,0;Actif;05/07/2026
+096476;France;Risques et conformité;MD;H;40 à 49 ans;M083;EUR;175800,0;1,0;Actif;27/03/2026
+065317;France;Financements;VP;F;40 à 49 ans;M004;EUR;107000,0;1,0;Actif;09/08/2026
+051067;Singapour;Risques et conformité;Analyste;F;Moins de 30 ans;M152;SGD;64500,0;1,0;Actif;01/03/2026
+062546;France;Financements;Analyste;H;Moins de 30 ans;M008;EUR;59800,0;1,0;Actif;08/01/2026
+067569;France;Marchés;Analyste;H;Moins de 30 ans;M056;EUR;56000,0;1,0;Actif;03/03/2026
+072553;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M129;GBP;97900,0;1,0;Actif;14/03/2026
+032227;France;Fonctions support;Analyste;H;Moins de 30 ans;M042;EUR;45200,0;1,0;Actif;28/01/2026
+024816;France;Risques et conformité;Associé;F;40 à 49 ans;M080;EUR;61100,0;1,0;Actif;24/05/2026
+059499;Royaume-Uni;Risques et conformité;Analyste;H;Moins de 30 ans;M127;GBP;44100,0;0,9;Actif;21/11/2026
+056050;Royaume-Uni;Fonctions support;VP;F;40 à 49 ans;M117;GBP;77600,0;1,0;Actif;27/08/2026
+027575;Royaume-Uni;Fonctions support;MD;H;50 ans et plus;M116;GBP;177100,0;1,0;Actif;08/09/2026
+037348;France;Fonctions support;Directeur;H;40 à 49 ans;M032;EUR;123100,0;1,0;Actif;28/04/2026
+099943;États-Unis;Marchés;VP;F;40 à 49 ans;M167;USD;161500,0;1,0;Actif;05/05/2026
+097333;France;Marchés;Directeur;F;30 à 39 ans;M064;EUR;147700,0;1,0;Sorti;05/07/2026
+003589;France;Financements;MD;F;40 à 49 ans;M011;EUR;207600,0;1,0;Actif;24/10/2026
+066302;Singapour;Financements;VP;H;30 à 39 ans;M139;SGD;188000,0;1,0;Actif;15/07/2026
+031900;Singapour;Financements;Analyste;F;Moins de 30 ans;M136;SGD;85400,0;1,0;Actif;13/03/2026
+053209;France;Fonctions support;VP;F;40 à 49 ans;M030;EUR;81600,0;1,0;Actif;08/10/2026
+095458;États-Unis;Risques et conformité;Analyste;H;Moins de 30 ans;M174;USD;91200,0;1,0;Actif;16/08/2026
+085719;Singapour;Financements;Directeur;H;50 ans et plus;M137;SGD;275800,0;1,0;Actif;02/01/2026
+067286;France;Risques et conformité;Associé;F;30 à 39 ans;M086;EUR;71600,0;1,0;Sorti;26/02/2026
+091095;Singapour;Marchés;Associé;H;Moins de 30 ans;M146;SGD;119100,0;1,0;Actif;22/08/2026
+067897;France;Fonctions support;MD;H;40 à 49 ans;M029;EUR;169500,0;1,0;Actif;18/09/2026
+015422;États-Unis;Risques et conformité;Associé;H;40 à 49 ans;M175;USD;120000,0;1,0;Actif;29/03/2026
+044575;Royaume-Uni;Financements;VP;F;30 à 39 ans;M108;GBP;81360,0;0,8;Actif;22/08/2026
+046414;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M144;SGD;104400,0;1,0;Actif;09/11/2026
+029223;France;Marchés;Directeur;H;40 à 49 ans;M064;EUR;155600,0;1,0;Sorti;17/03/2026
+046837;France;Risques et conformité;VP;H;40 à 49 ans;M072;EUR;79700,0;1,0;Actif;30/10/2026
+088542;États-Unis;Marchés;Associé;F;30 à 39 ans;M169;USD;124400,0;1,0;Actif;04/06/2026
+069757;Royaume-Uni;Financements;VP;F;30 à 39 ans;M106;GBP;97470,0;0,9;Actif;10/09/2026
+049390;États-Unis;Marchés;Analyste;F;Moins de 30 ans;M168;USD;98600,0;1,0;Actif;20/06/2026
+048222;Singapour;Financements;Associé;F;40 à 49 ans;M134;SGD;128200,0;1,0;Actif;01/07/2026
+071926;États-Unis;Risques et conformité;Associé;H;Moins de 30 ans;M177;USD;122300,0;1,0;Actif;02/03/2026
+055494;États-Unis;Financements;Associé;F;40 à 49 ans;M154;USD;110900,0;1,0;Actif;27/10/2026
+078104;France;Risques et conformité;Analyste;F;Moins de 30 ans;M075;EUR;48900,0;1,0;Actif;09/08/2026
+064417;France;Risques et conformité;Analyste;H;Moins de 30 ans;M078;EUR;54300,0;1,0;Actif;09/10/2026
+085619;États-Unis;Financements;Associé;H;30 à 39 ans;M156;USD;133484,0;1,0;Actif;10/12/2024
+077594;France;Fonctions support;VP;F;30 à 39 ans;M043;EUR;79800,0;1,0;Actif;25/06/2026
+062421;États-Unis;Risques et conformité;MD;H;50 ans et plus;M173;USD;338300,0;1,0;Actif;18/06/2026
+014253;Royaume-Uni;Marchés;Associé;F;Moins de 30 ans;M123;GBP;69030,0;0,9;Actif;11/09/2026
+011327;États-Unis;Marchés;Associé;H;30 à 39 ans;M168;USD;161100,0;1,0;Actif;28/04/2026
+029541;France;Marchés;Analyste;H;Moins de 30 ans;M063;EUR;51600,0;1,0;Actif;11/10/2026
+096601;Singapour;Marchés;Associé;H;50 ans et plus;M148;SGD;137900,0;1,0;Actif;21/10/2026
+056931;France;Financements;Associé;H;40 à 49 ans;M020;EUR;70700,0;1,0;Actif;23/09/2026
+030085;France;Marchés;Associé;F;Moins de 30 ans;M059;EUR;84000,0;1,0;Actif;19/10/2026
+060406;France;Financements;Associé;F;Moins de 30 ans;M019;EUR;68000,0;1,0;Actif;17/06/2026
+079243;États-Unis;Risques et conformité;VP;H;30 à 39 ans;M177;USD;154400,0;1,0;Actif;04/10/2026
+062458;France;Risques et conformité;VP;H;40 à 49 ans;M071;EUR;94600,0;1,0;Actif;23/09/2026
+093823;Japon;Fonctions support;Associé;H;30 à 39 ans;M091;JPY;9000000,0;1,0;Actif;19/03/2026
+021304;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M123;GBP;51700,0;1,0;Actif;24/05/2026
+099239;France;Financements;Analyste;H;Moins de 30 ans;M020;EUR;56000,0;1,0;Actif;28/02/2026
+090703;États-Unis;Risques et conformité;Directeur;F;50 ans et plus;M174;USD;193200,0;1,0;Actif;17/07/2026
+049749;Royaume-Uni;Financements;VP;H;30 à 39 ans;M108;GBP;118100,0;1,0;Actif;23/08/2026
+045961;France;Financements;Analyste;F;30 à 39 ans;M007;EUR;51500,0;1,0;Actif;02/09/2026
+026464;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M119;GBP;51200,0;1,0;Actif;30/10/2026
+089769;Royaume-Uni;Financements;Associé;H;40 à 49 ans;M105;GBP;71000,0;1,0;Actif;15/02/2026
+023928;France;Marchés;Analyste;H;Moins de 30 ans;M053;EUR;48800,0;1,0;Actif;31/03/2026
+081625;États-Unis;Marchés;MD;F;40 à 49 ans;M169;USD;313700,0;1,0;Actif;02/06/2026
+050754;Royaume-Uni;Financements;Directeur;H;50 ans et plus;M108;GBP;151600,0;1,0;Actif;05/07/2026
+069299;France;Risques et conformité;Associé;H;40 à 49 ans;M066;EUR;61000,0;1,0;Actif;01/02/2026
+021515;Japon;Fonctions support;Analyste;H;Moins de 30 ans;M091;JPY;7600000,0;1,0;Actif;26/08/2026
+052319;France;Risques et conformité;Analyste;F;Moins de 30 ans;M080;EUR;52300,0;1,0;Actif;12/03/2026
+065547;France;Financements;Associé;H;30 à 39 ans;M019;EUR;67800,0;1,0;Actif;13/04/2026
+033452;États-Unis;Fonctions support;VP;F;30 à 39 ans;M165;USD;151500,0;1,0;Actif;28/03/2026
+079531;États-Unis;Marchés;VP;H;30 à 39 ans;M170;USD;186800,0;1,0;Actif;05/04/2026
+054443;France;Marchés;Analyste;H;Moins de 30 ans;M054;EUR;61400,0;1,0;Actif;03/08/2026
+026962;France;Risques et conformité;Associé;H;40 à 49 ans;M069;EUR;68300,0;1,0;Actif;31/08/2026
+087012;Singapour;Risques et conformité;Analyste;F;Moins de 30 ans;M151;SGD;75600,0;1,0;Actif;13/02/2026
+033048;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M113;GBP;61200,0;1,0;Actif;04/09/2026
+064967;France;Marchés;Analyste;H;Moins de 30 ans;M056;EUR;55700,0;1,0;Actif;06/02/2026
+078594;France;Fonctions support;Associé;H;Moins de 30 ans;M030;EUR;63300,0;1,0;Actif;15/04/2026
+054187;Japon;Marchés;VP;H;30 à 39 ans;M096;JPY;18880000,0;1,0;Actif;27/06/2026
+079118;France;Marchés;Associé;F;30 à 39 ans;M061;EUR;57360,0;0,8;Actif;20/08/2026
+079819;France;Fonctions support;Associé;H;Moins de 30 ans;M027;EUR;55800,0;1,0;Actif;29/05/2026
+043354;États-Unis;Fonctions support;Directeur;H;40 à 49 ans;M163;USD;201600,0;1,0;Actif;26/10/2026
+067206;Japon;Fonctions support;Associé;H;Moins de 30 ans;M092;JPY;9850000,0;1,0;Actif;14/03/2026
+080614;Japon;Financements;VP;H;30 à 39 ans;M088;JPY;16440000,0;1,0;Actif;12/08/2026
+055275;États-Unis;Fonctions support;Directeur;H;40 à 49 ans;M166;USD;191300,0;1,0;Actif;08/05/2026
+038558;États-Unis;Fonctions support;Associé;F;40 à 49 ans;M164;USD;116800,0;1,0;Actif;08/11/2026
+051085;Japon;Financements;Associé;F;50 ans et plus;M088;JPY;8480000,0;0,8;Actif;10/02/2026
+021429;France;Risques et conformité;Associé;F;Moins de 30 ans;M083;EUR;65700,0;1,0;Actif;21/11/2026
+038976;France;Fonctions support;Associé;H;Moins de 30 ans;M045;EUR;56600,0;1,0;Actif;18/06/2026
+053372;France;Fonctions support;Associé;F;Moins de 30 ans;M042;EUR;55000,0;1,0;Actif;04/01/2026
+094359;Royaume-Uni;Financements;Associé;F;30 à 39 ans;M101;GBP;72800,0;1,0;Actif;05/04/2026
+078143;États-Unis;Financements;Analyste;H;Moins de 30 ans;M159;USD;95800,0;1,0;Actif;06/06/2026
+099664;États-Unis;Marchés;VP;H;40 à 49 ans;M169;USD;195900,0;1,0;Actif;17/11/2026
+022324;France;Fonctions support;VP;H;30 à 39 ans;M033;EUR;74500,0;1,0;Actif;18/03/2026
+027492;France;Marchés;Associé;H;40 à 49 ans;M062;EUR;77900,0;1,0;Actif;23/03/2026
+041650;France;Financements;Analyste;F;Moins de 30 ans;M001;EUR;52600,0;1,0;Actif;02/05/2026
+041919;France;Risques et conformité;Analyste;F;Moins de 30 ans;M077;EUR;34240,0;0,8;Actif;15/03/2026
+057137;France;Marchés;Analyste;H;Moins de 30 ans;M048;EUR;58200,0;1,0;Actif;20/06/2026
+006360;Royaume-Uni;Risques et conformité;MD;H;40 à 49 ans;M132;GBP;210200,0;1,0;Actif;07/05/2026
+022094;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M113;GBP;42200,0;1,0;Actif;03/01/2026
+073519;France;Financements;Associé;H;Moins de 30 ans;M018;EUR;77300,0;1,0;Actif;04/09/2026
+080683;France;Financements;Directeur;H;30 à 39 ans;M004;EUR;142800,0;1,0;Actif;12/03/2026
+003181;États-Unis;Fonctions support;VP;H;40 à 49 ans;M160;USD;161200,0;1,0;Actif;13/07/2026
+040247;États-Unis;Financements;Analyste;F;Moins de 30 ans;M156;USD;90100,0;1,0;Actif;18/02/2026
+047183;France;Fonctions support;VP;F;40 à 49 ans;M037;EUR;67840,0;0,8;Actif;11/08/2026
+042289;France;Fonctions support;VP;F;40 à 49 ans;M034;EUR;81400,0;1,0;Actif;31/05/2026
+002296;France;Risques et conformité;Analyste;F;Moins de 30 ans;M085;EUR;47800,0;1,0;Actif;24/09/2026
+097292;France;Risques et conformité;Analyste;F;Moins de 30 ans;M066;EUR;46800,0;1,0;Actif;01/07/2026
+064732;États-Unis;Fonctions support;Associé;H;Moins de 30 ans;M165;USD;115800,0;1,0;Actif;02/01/2026
+059136;France;Risques et conformité;Associé;H;30 à 39 ans;M067;EUR;64100,0;1,0;Actif;06/11/2026
+003638;Royaume-Uni;Risques et conformité;Associé;H;30 à 39 ans;M130;GBP;67300,0;1,0;Actif;09/08/2026
+036279;Royaume-Uni;Financements;Directeur;H;50 ans et plus;M106;GBP;154700,0;1,0;Actif;10/11/2026
+007194;Royaume-Uni;Marchés;Directeur;H;30 à 39 ans;M124;GBP;177500,0;1,0;Actif;18/03/2026
+065063;France;Marchés;Analyste;H;Moins de 30 ans;M059;EUR;51300,0;1,0;Actif;27/01/2026
+099759;France;Risques et conformité;Associé;F;Moins de 30 ans;M069;EUR;68500,0;1,0;Actif;13/11/2026
+066404;États-Unis;Financements;Directeur;F;40 à 49 ans;M159;USD;216400,0;1,0;Actif;15/10/2026
+041288;France;Risques et conformité;Analyste;H;30 à 39 ans;M066;EUR;51700,0;1,0;Actif;13/05/2026
+007552;France;Financements;VP;F;30 à 39 ans;M009;EUR;87760,0;0,8;Actif;06/04/2026
+021038;Singapour;Financements;VP;H;50 ans et plus;M135;SGD;187800,0;1,0;Actif;04/01/2026
+053734;États-Unis;Financements;VP;F;40 à 49 ans;M157;USD;194200,0;1,0;Actif;23/11/2026
+057844;États-Unis;Marchés;Analyste;F;Moins de 30 ans;M172;USD;104100,0;1,0;Actif;13/07/2026
+064575;France;Financements;Analyste;H;Moins de 30 ans;M008;EUR;57300,0;1,0;Actif;09/04/2026
+065551;France;Risques et conformité;Directeur;F;50 ans et plus;M067;EUR;100800,0;0,8;Actif;19/02/2026
+096953;France;Financements;Analyste;H;Moins de 30 ans;M001;EUR;47300,0;1,0;Actif;17/08/2026
+010819;Royaume-Uni;Marchés;VP;H;50 ans et plus;M120;GBP;98800,0;1,0;Actif;11/06/2026
+023940;France;Fonctions support;Analyste;H;40 à 49 ans;M033;EUR;51500,0;1,0;Actif;14/02/2026
+071962;France;Risques et conformité;Associé;H;40 à 49 ans;M066;EUR;66000,0;1,0;Actif;16/01/2026
+095921;Royaume-Uni;Financements;Directeur;H;40 à 49 ans;M102;GBP;135840,0;0,8;Actif;15/02/2026
+025845;Royaume-Uni;Financements;VP;H;50 ans et plus;M101;GBP;108700,0;1,0;Actif;26/10/2026
+096604;Royaume-Uni;Fonctions support;Associé;F;40 à 49 ans;M116;GBP;56600,0;1,0;Actif;28/04/2026
+055635;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M121;GBP;53300,0;1,0;Actif;15/08/2026
+031058;France;Risques et conformité;Associé;F;30 à 39 ans;M067;EUR;72700,0;1,0;Actif;19/06/2026
+088301;France;Fonctions support;Associé;H;30 à 39 ans;M034;EUR;59000,0;1,0;Actif;09/08/2026
+047953;France;Marchés;Directeur;F;40 à 49 ans;M049;EUR;137900,0;1,0;Actif;07/01/2026
+022762;France;Financements;Directeur;H;30 à 39 ans;M014;EUR;126880,0;0,8;Actif;20/08/2026
+049355;États-Unis;Financements;Directeur;H;40 à 49 ans;M153;USD;251600,0;1,0;Actif;27/09/2026
+073679;France;Risques et conformité;VP;H;30 à 39 ans;M077;EUR;89000,0;1,0;Actif;12/08/2026
+057436;Singapour;Risques et conformité;VP;F;40 à 49 ans;M151;SGD;165700,0;1,0;Actif;10/02/2026
+064154;Singapour;Financements;Associé;H;Moins de 30 ans;M135;SGD;139800,0;1,0;Actif;26/10/2026
+016924;France;Fonctions support;Associé;F;30 à 39 ans;M026;EUR;60700,0;1,0;Actif;03/09/2026
+001399;France;Financements;VP;F;50 ans et plus;M021;EUR;96900,0;1,0;Actif;09/06/2026
+070317;France;Marchés;MD;H;50 ans et plus;M050;EUR;221300,0;1,0;Actif;03/05/2026
+009054;France;Fonctions support;Analyste;F;Moins de 30 ans;M043;EUR;32800,0;0,8;Actif;31/03/2026
+084609;France;Risques et conformité;Associé;F;30 à 39 ans;M082;EUR;65700,0;1,0;Actif;25/09/2026
+098418;France;Risques et conformité;Directeur;F;40 à 49 ans;M065;EUR;96400,0;0,8;Actif;03/07/2026
+028211;France;Fonctions support;Analyste;H;30 à 39 ans;M025;EUR;46400,0;1,0;Actif;07/09/2026
+077114;Japon;Marchés;VP;H;40 à 49 ans;M097;JPY;16180000,0;1,0;Actif;20/11/2026
+076532;France;Financements;Analyste;H;Moins de 30 ans;M003;EUR;54800,0;1,0;Actif;05/04/2026
+047809;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M127;GBP;87900,0;1,0;Actif;13/11/2026
+089566;France;Fonctions support;Associé;H;30 à 39 ans;M047;EUR;58400,0;1,0;Actif;21/09/2026
+093801;Japon;Financements;Analyste;H;Moins de 30 ans;M090;JPY;7740000,0;1,0;Actif;02/07/2026
+044080;France;Financements;VP;F;40 à 49 ans;M012;EUR;115100,0;1,0;Actif;05/10/2026
+069716;France;Financements;Directeur;H;40 à 49 ans;M004;EUR;152900,0;1,0;Actif;13/09/2026
+012102;Royaume-Uni;Financements;Analyste;F;Moins de 30 ans;M106;GBP;55000,0;1,0;Actif;10/09/2026
+004516;France;Risques et conformité;VP;H;30 à 39 ans;M074;EUR;103000,0;1,0;Actif;28/07/2026
+031544;Singapour;Financements;VP;H;30 à 39 ans;M138;SGD;163100,0;1,0;Actif;04/05/2026
+003831;France;Fonctions support;Analyste;F;Moins de 30 ans;M027;EUR;40800,0;1,0;Actif;13/07/2026
+017496;Singapour;Fonctions support;Analyste;F;Moins de 30 ans;M140;SGD;72100,0;1,0;Actif;06/09/2026
+025279;France;Marchés;Analyste;H;Moins de 30 ans;M054;EUR;52200,0;1,0;Actif;28/04/2026
+013495;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M122;GBP;49700,0;1,0;Actif;29/10/2026
+078326;Japon;Financements;VP;H;40 à 49 ans;M090;JPY;16050000,0;1,0;Actif;28/07/2026
+047316;Royaume-Uni;Fonctions support;Associé;F;Moins de 30 ans;M113;GBP;59900,0;1,0;Actif;02/04/2026
+094084;France;Risques et conformité;Analyste;H;Moins de 30 ans;M086;EUR;49900,0;1,0;Sorti;14/11/2026
+030717;Singapour;Marchés;Associé;H;30 à 39 ans;M147;SGD;135700,0;1,0;Actif;10/07/2026
+054457;France;Risques et conformité;Associé;H;40 à 49 ans;M069;EUR;67400,0;1,0;Actif;06/06/2026
+094852;Japon;Fonctions support;Analyste;H;Moins de 30 ans;M091;JPY;7960000,0;1,0;Actif;03/07/2026
+015745;Singapour;Financements;Directeur;F;40 à 49 ans;M139;SGD;239800,0;1,0;Actif;05/06/2026
+060577;États-Unis;Risques et conformité;Associé;F;Moins de 30 ans;M177;USD;132300,0;1,0;Actif;09/05/2026
+013652;Singapour;Financements;Analyste;F;Moins de 30 ans;M138;SGD;85200,0;1,0;Actif;01/11/2026
+032427;Royaume-Uni;Marchés;VP;F;40 à 49 ans;M125;GBP;121500,0;1,0;Actif;20/06/2026
+013653;Singapour;Financements;VP;H;30 à 39 ans;M136;SGD;182700,0;1,0;Actif;05/10/2026
+057779;Singapour;Risques et conformité;Analyste;F;30 à 39 ans;M150;SGD;72700,0;1,0;Actif;26/08/2026
+097837;Japon;Marchés;MD;F;50 ans et plus;M094;JPY;38000000,0;1,0;Actif;11/04/2026
+017551;France;Financements;Analyste;F;Moins de 30 ans;M021;EUR;58400,0;1,0;Actif;26/04/2026
+075692;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M125;GBP;73300,0;1,0;Actif;16/09/2026
+009400;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M106;GBP;73700,0;1,0;Actif;03/05/2026
+059319;Japon;Marchés;Associé;F;Moins de 30 ans;M097;JPY;11420000,0;1,0;Actif;31/10/2026
+008224;Royaume-Uni;Risques et conformité;Directeur;H;40 à 49 ans;M127;GBP;128700,0;1,0;Actif;21/07/2026
+089474;France;Financements;Analyste;H;Moins de 30 ans;M014;EUR;57500,0;1,0;Actif;10/01/2026
+045484;États-Unis;Fonctions support;Directeur;F;40 à 49 ans;M166;USD;176700,0;1,0;Actif;24/02/2026
+058367;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M124;GBP;85700,0;1,0;Actif;15/11/2026
+083054;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M119;GBP;73900,0;1,0;Actif;16/01/2026
+059053;États-Unis;Fonctions support;VP;F;30 à 39 ans;M164;USD;141400,0;1,0;Actif;20/02/2026
+078579;France;Risques et conformité;Analyste;F;Moins de 30 ans;M083;EUR;50200,0;1,0;Actif;01/05/2026
+063430;États-Unis;Financements;VP;H;30 à 39 ans;M157;USD;186900,0;1,0;Actif;26/11/2026
+049595;France;Financements;Analyste;F;50 ans et plus;M014;EUR;51900,0;1,0;Actif;29/07/2026
+058728;France;Financements;Analyste;H;Moins de 30 ans;M017;EUR;53800,0;1,0;Actif;09/03/2026
+074241;États-Unis;Marchés;Directeur;H;30 à 39 ans;M169;USD;254700,0;1,0;Actif;14/09/2026
+075252;France;Risques et conformité;Analyste;H;Moins de 30 ans;M067;EUR;41300,0;1,0;Actif;05/01/2026
+006967;Royaume-Uni;Financements;VP;F;50 ans et plus;M104;GBP;107400,0;1,0;Actif;14/10/2026
+059264;États-Unis;Risques et conformité;Analyste;F;30 à 39 ans;M176;USD;81000,0;1,0;Actif;27/06/2026
+010944;France;Risques et conformité;Analyste;F;Moins de 30 ans;M068;EUR;54200,0;1,0;Actif;24/01/2026
+034057;France;Fonctions support;VP;H;40 à 49 ans;M039;EUR;66000,0;0,8;Actif;08/01/2026
+018258;Japon;Marchés;Directeur;H;40 à 49 ans;M096;JPY;21192000,0;0,8;Actif;07/05/2026
+090896;France;Fonctions support;Analyste;H;Moins de 30 ans;M029;EUR;38900,0;1,0;Actif;27/07/2026
+008664;États-Unis;Marchés;MD;H;40 à 49 ans;M171;USD;307400,0;1,0;Actif;16/02/2026
+070089;Royaume-Uni;Fonctions support;VP;F;50 ans et plus;M116;GBP;92400,0;1,0;Actif;24/09/2026
+048586;Japon;Financements;Analyste;F;Moins de 30 ans;M087;JPY;8880000,0;1,0;Actif;24/08/2026
+062472;États-Unis;Marchés;VP;H;40 à 49 ans;M168;USD;180700,0;1,0;Actif;16/05/2026
+028148;France;Fonctions support;MD;F;40 à 49 ans;M046;EUR;186300,0;1,0;Actif;12/09/2026
+029417;France;Marchés;Associé;H;30 à 39 ans;M048;EUR;77400,0;1,0;Actif;01/04/2026
+034571;Japon;Risques et conformité;Associé;F;40 à 49 ans;M100;JPY;10330000,0;1,0;Actif;26/02/2026
+018369;France;Fonctions support;Directeur;H;50 ans et plus;M024;EUR;136300,0;1,0;Actif;12/10/2026
+084572;France;Risques et conformité;Associé;F;30 à 39 ans;M082;EUR;58700,0;1,0;Actif;11/02/2026
+050622;France;Fonctions support;VP;F;30 à 39 ans;M025;EUR;93800,0;1,0;Actif;20/05/2026
+059756;Japon;Financements;Analyste;H;Moins de 30 ans;M088;JPY;7110000,0;1,0;Actif;01/04/2026
+035189;Royaume-Uni;Marchés;VP;F;30 à 39 ans;M120;GBP;96500,0;1,0;Actif;25/10/2026
+096757;France;Risques et conformité;Associé;F;30 à 39 ans;M068;EUR;63700,0;1,0;Actif;18/06/2026
+081687;États-Unis;Fonctions support;Associé;F;30 à 39 ans;M163;USD;105300,0;1,0;Actif;06/03/2026
+030565;France;Marchés;Analyste;H;Moins de 30 ans;M053;EUR;52400,0;1,0;Actif;20/02/2026
+078412;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M123;GBP;97400,0;1,0;Actif;13/08/2026
+092256;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M106;GBP;49700,0;1,0;Actif;22/04/2026
+014364;France;Risques et conformité;MD;F;40 à 49 ans;M081;EUR;164700,0;1,0;Actif;21/11/2026
+004093;France;Financements;Analyste;F;Moins de 30 ans;M008;EUR;52200,0;1,0;Actif;04/07/2026
+035257;Singapour;Risques et conformité;Analyste;H;Moins de 30 ans;M152;SGD;72100,0;1,0;Actif;18/02/2026
+044524;France;Risques et conformité;Associé;F;30 à 39 ans;M073;EUR;63600,0;1,0;Actif;08/11/2026
+048290;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M114;GBP;89700,0;1,0;Actif;05/07/2026
+046452;France;Risques et conformité;Associé;H;30 à 39 ans;M065;EUR;67400,0;1,0;Actif;05/05/2026
+091351;France;Financements;Directeur;H;40 à 49 ans;M011;EUR;140300,0;1,0;Actif;30/09/2026
+001558;Royaume-Uni;Financements;Directeur;H;30 à 39 ans;M101;GBP;167300,0;1,0;Actif;12/01/2026
+063860;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M141;SGD;103700,0;1,0;Actif;12/04/2026
+090729;Royaume-Uni;Financements;Associé;F;Moins de 30 ans;M104;GBP;81200,0;1,0;Actif;14/06/2026
+015293;Singapour;Fonctions support;Directeur;H;40 à 49 ans;M142;SGD;213000,0;1,0;Actif;03/06/2026
+069517;France;Fonctions support;VP;F;40 à 49 ans;M047;EUR;78600,0;1,0;Sorti;14/05/2026
+045222;France;Risques et conformité;Directeur;H;40 à 49 ans;M080;EUR;109100,0;1,0;Actif;22/10/2026
+089697;France;Fonctions support;Associé;F;Moins de 30 ans;M038;EUR;62300,0;1,0;Actif;08/08/2026
+067688;États-Unis;Fonctions support;Analyste;H;30 à 39 ans;M161;USD;93000,0;1,0;Actif;27/09/2026
+045320;France;Fonctions support;MD;H;40 à 49 ans;M040;EUR;164300,0;1,0;Actif;15/11/2026
+038990;États-Unis;Financements;Directeur;H;40 à 49 ans;M157;USD;273100,0;1,0;Actif;23/05/2026
+085342;France;Fonctions support;Analyste;F;30 à 39 ans;M024;EUR;34000,0;0,8;Actif;13/01/2026
+073688;États-Unis;Financements;Associé;H;Moins de 30 ans;M154;USD;133900,0;1,0;Actif;17/02/2026
+090254;France;Risques et conformité;Directeur;H;50 ans et plus;M080;EUR;150100,0;1,0;Actif;21/10/2026
+012094;France;Risques et conformité;VP;F;40 à 49 ans;M086;EUR;85800,0;1,0;Sorti;28/04/2026
+017262;États-Unis;Marchés;Associé;H;Moins de 30 ans;M167;USD;124600,0;1,0;Actif;20/01/2026
+021589;France;Fonctions support;MD;H;40 à 49 ans;M034;EUR;165400,0;1,0;Actif;14/09/2026
+037698;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M161;USD;85700,0;1,0;Actif;01/02/2026
+060016;Royaume-Uni;Fonctions support;Analyste;F;30 à 39 ans;M114;GBP;45500,0;1,0;Actif;10/10/2026
+058544;Japon;Financements;VP;H;30 à 39 ans;M089;JPY;16680000,0;1,0;Actif;10/04/2026
+028383;France;Fonctions support;Associé;F;30 à 39 ans;M025;EUR;49120,0;0,8;Actif;02/07/2026
+006954;États-Unis;Risques et conformité;Directeur;H;40 à 49 ans;M174;USD;217100,0;1,0;Actif;27/02/2026
+070501;Royaume-Uni;Risques et conformité;MD;F;40 à 49 ans;M131;GBP;216000,0;1,0;Actif;22/08/2026
+023635;Royaume-Uni;Fonctions support;VP;F;40 à 49 ans;M112;GBP;83070,0;0,9;Actif;03/01/2026
+013497;Japon;Financements;VP;H;50 ans et plus;M087;JPY;16710000,0;1,0;Actif;20/06/2026
+009712;France;Fonctions support;Analyste;H;Moins de 30 ans;M038;EUR;45623,0;1,0;Actif;10/06/2025
+017336;Royaume-Uni;Financements;VP;F;30 à 39 ans;M103;GBP;102300,0;1,0;Actif;20/10/2026
+032636;États-Unis;Fonctions support;Associé;H;Moins de 30 ans;M161;USD;100100,0;1,0;Actif;23/11/2026
+098269;France;Financements;Analyste;H;Moins de 30 ans;M020;EUR;52400,0;1,0;Actif;05/10/2026
+025006;France;Financements;Associé;H;Moins de 30 ans;M011;EUR;76500,0;1,0;Actif;06/04/2026
+036532;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M100;JPY;8430000,0;1,0;Actif;19/08/2026
+024862;Royaume-Uni;Risques et conformité;Associé;H;30 à 39 ans;M132;GBP;58300,0;1,0;Actif;15/04/2026
+053300;Japon;Financements;Directeur;H;40 à 49 ans;M088;JPY;25320000,0;1,0;Actif;09/08/2026
+048741;France;Marchés;Associé;F;30 à 39 ans;M053;EUR;72400,0;1,0;Actif;14/03/2026
+091075;États-Unis;Risques et conformité;VP;F;40 à 49 ans;M177;USD;167400,0;1,0;Actif;14/03/2026
+015804;États-Unis;Marchés;Associé;H;Moins de 30 ans;M167;USD;142200,0;1,0;Actif;07/08/2026
+048956;France;Risques et conformité;Analyste;F;Moins de 30 ans;M082;EUR;48700,0;1,0;Actif;20/09/2026
+075309;France;Marchés;Associé;H;Moins de 30 ans;M058;EUR;78700,0;1,0;Actif;17/07/2026
+036110;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M121;GBP;113100,0;1,0;Actif;14/08/2026
+022499;France;Risques et conformité;Associé;H;40 à 49 ans;M072;EUR;65600,0;1,0;Actif;13/10/2026
+025260;États-Unis;Risques et conformité;VP;F;30 à 39 ans;M175;USD;163000,0;1,0;Actif;01/06/2026
+050448;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M110;GBP;44100,0;1,0;Actif;20/07/2026
+055231;États-Unis;Financements;MD;H;50 ans et plus;M157;USD;375000,0;1,0;Actif;03/02/2026
+045292;Singapour;Fonctions support;VP;H;30 à 39 ans;M144;SGD;158200,0;1,0;Actif;20/02/2026
+040286;Singapour;Financements;Analyste;F;Moins de 30 ans;M138;SGD;74900,0;1,0;Actif;02/02/2026
+083635;France;Fonctions support;Associé;H;30 à 39 ans;M029;EUR;61400,0;1,0;Actif;20/04/2026
+026243;France;Marchés;VP;H;30 à 39 ans;M055;EUR;122000,0;1,0;Actif;14/07/2026
+014547;France;Financements;Associé;H;30 à 39 ans;M023;EUR;66700,0;1,0;Sorti;17/11/2026
+082755;Singapour;Financements;Analyste;H;30 à 39 ans;M134;SGD;68900,0;1,0;Actif;18/01/2026
+023688;France;Financements;VP;H;30 à 39 ans;M011;EUR;106000,0;1,0;Actif;20/01/2026
+024920;France;Fonctions support;Associé;H;30 à 39 ans;M026;EUR;62700,0;1,0;Actif;21/10/2026
+045948;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M114;GBP;66300,0;1,0;Actif;29/06/2026
+027844;France;Fonctions support;VP;F;30 à 39 ans;M030;EUR;64640,0;0,8;Actif;01/07/2026
+035213;France;Financements;Associé;F;30 à 39 ans;M010;EUR;68100,0;1,0;Actif;11/08/2026
+076998;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M105;GBP;48800,0;1,0;Actif;19/10/2026
+024114;Singapour;Marchés;Directeur;H;30 à 39 ans;M149;EUR;250500,0;1,0;Actif;10/07/2026
+002616;Japon;Fonctions support;Associé;H;Moins de 30 ans;M092;JPY;10590000,0;1,0;Actif;09/10/2026
+044177;États-Unis;Financements;Associé;H;Moins de 30 ans;M156;USD;140100,0;1,0;Actif;27/07/2026
+024262;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M113;GBP;39100,0;1,0;Actif;05/04/2026
+038019;Royaume-Uni;Fonctions support;Analyste;H;Moins de 30 ans;M110;GBP;48400,0;1,0;Actif;23/08/2026
+094441;France;Marchés;Analyste;H;Moins de 30 ans;M056;EUR;53200,0;1,0;Actif;29/01/2026
+069527;États-Unis;Financements;VP;F;30 à 39 ans;M156;USD;153700,0;1,0;Actif;15/04/2026
+064451;Singapour;Financements;VP;H;40 à 49 ans;M138;SGD;173000,0;1,0;Actif;11/08/2026
+082358;États-Unis;Marchés;Directeur;H;40 à 49 ans;M169;USD;251200,0;1,0;Actif;11/10/2026
+067536;France;Financements;Analyste;F;30 à 39 ans;M008;EUR;55400,0;1,0;Actif;27/01/2026
+022649;États-Unis;Financements;Analyste;H;Moins de 30 ans;M153;USD;85800,0;1,0;Actif;01/07/2026
+073956;Royaume-Uni;Risques et conformité;Associé;H;30 à 39 ans;M127;GBP;67200,0;1,0;Actif;17/06/2026
+007811;France;Financements;VP;F;30 à 39 ans;M001;EUR;101500,0;1,0;Actif;21/08/2026
+010738;France;Fonctions support;Directeur;H;50 ans et plus;M038;EUR;111300,0;1,0;Actif;04/10/2026
+027344;Royaume-Uni;Financements;Directeur;F;30 à 39 ans;M104;GBP;124400,0;1,0;Actif;17/06/2026
+083968;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M105;GBP;72600,0;1,0;Actif;12/11/2026
+009024;France;Risques et conformité;VP;F;30 à 39 ans;M070;EUR;95200,0;1,0;Actif;18/11/2026
+005743;France;Financements;VP;H;40 à 49 ans;M011;EUR;112500,0;1,0;Actif;17/03/2026
+011319;États-Unis;Marchés;Associé;H;Moins de 30 ans;M172;USD;120700,0;1,0;Actif;13/02/2026
+074688;France;Marchés;VP;H;40 à 49 ans;M058;EUR;11610,0;1,0;Actif;27/10/2026
+058672;Singapour;Fonctions support;VP;H;30 à 39 ans;M140;SGD;128300,0;1,0;Actif;16/07/2026
+061718;États-Unis;Marchés;Associé;H;Moins de 30 ans;M169;USD;125300,0;1,0;Actif;25/10/2026
+087260;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M121;GBP;56300,0;1,0;Actif;24/09/2026
+065355;Royaume-Uni;Marchés;VP;H;Moins de 30 ans;M120;GBP;114900,0;1,0;Actif;17/08/2026
+088115;France;Fonctions support;VP;H;30 à 39 ans;M030;EUR;87400,0;1,0;Actif;31/08/2026
+084117;France;Fonctions support;Associé;H;30 à 39 ans;M035;EUR;59200,0;1,0;Actif;19/09/2026
+054154;Royaume-Uni;Fonctions support;Directeur;H;30 à 39 ans;M111;GBP;129700,0;1,0;Actif;22/01/2026
+007743;États-Unis;Risques et conformité;Associé;F;Moins de 30 ans;M177;USD;111500,0;1,0;Actif;05/04/2026
+044508;Singapour;Fonctions support;VP;H;40 à 49 ans;M143;SGD;175900,0;1,0;Actif;25/11/2026
+076896;France;Financements;VP;H;30 à 39 ans;M020;EUR;98000,0;1,0;Actif;04/10/2026
+082727;États-Unis;Risques et conformité;VP;H;30 à 39 ans;M174;USD;180900,0;1,0;Actif;01/04/2026
+086015;France;Fonctions support;Analyste;F;Moins de 30 ans;M045;EUR;42200,0;1,0;Actif;30/10/2026
+010861;France;Fonctions support;VP;H;30 à 39 ans;M044;EUR;77600,0;1,0;Actif;22/07/2026
+061636;Singapour;Fonctions support;Analyste;F;Moins de 30 ans;M142;SGD;67800,0;1,0;Actif;13/10/2026
+099211;France;Fonctions support;VP;F;30 à 39 ans;M024;EUR;78400,0;1,0;Actif;26/08/2026
+024068;France;Fonctions support;Analyste;H;Moins de 30 ans;M035;EUR;45200,0;1,0;Actif;31/03/2026
+081914;Royaume-Uni;Marchés;VP;H;50 ans et plus;M120;GBP;109700,0;1,0;Actif;22/01/2026
+052384;France;Marchés;Analyste;H;Moins de 30 ans;M050;EUR;51400,0;1,0;Actif;03/08/2026
+093868;France;Fonctions support;Associé;H;40 à 49 ans;M037;EUR;61200,0;1,0;Actif;02/01/2026
+080675;Singapour;Risques et conformité;Analyste;H;Moins de 30 ans;M152;SGD;80900,0;1,0;Actif;20/02/2026
+052415;France;Fonctions support;VP;F;30 à 39 ans;M040;EUR;87200,0;1,0;Actif;15/09/2026
+095165;France;Financements;Analyste;H;Moins de 30 ans;M013;EUR;54800,0;1,0;Actif;08/05/2026
+054757;France;Risques et conformité;VP;F;50 ans et plus;M080;EUR;88200,0;0,9;Actif;30/06/2026
+015790;Royaume-Uni;Financements;Associé;F;30 à 39 ans;M105;GBP;67400,0;1,0;Actif;02/04/2026
+046438;France;Financements;Analyste;F;Moins de 30 ans;M003;EUR;53700,0;1,0;Actif;28/04/2026
+022235;Royaume-Uni;Financements;VP;H;30 à 39 ans;M101;GBP;124400,0;1,0;Actif;13/07/2026
+059078;Royaume-Uni;Fonctions support;Directeur;F;30 à 39 ans;M113;GBP;140100,0;1,0;Actif;17/05/2026
+041725;France;Fonctions support;Directeur;F;40 à 49 ans;M038;EUR;119900,0;1,0;Actif;26/01/2026
+050291;France;Fonctions support;Directeur;F;40 à 49 ans;M024;EUR;1200000,0;1,0;Actif;08/04/2026
+028284;France;Marchés;VP;F;30 à 39 ans;M048;EUR;93300,0;1,0;Actif;15/04/2026
+035483;France;Financements;VP;H;40 à 49 ans;M015;EUR;109000,0;1,0;Actif;11/04/2026
+057565;France;Risques et conformité;Associé;F;30 à 39 ans;M082;EUR;68600,0;1,0;Actif;22/06/2026
+091881;France;Risques et conformité;Associé;H;Moins de 30 ans;M070;EUR;55000,0;1,0;Actif;06/02/2026
+024612;France;Fonctions support;Analyste;F;Moins de 30 ans;M039;EUR;43300,0;1,0;Actif;06/03/2026
+040444;Japon;Fonctions support;Associé;F;30 à 39 ans;M091;JPY;9270000,0;1,0;Actif;16/07/2026
+095001;Royaume-Uni;Risques et conformité;VP;F;40 à 49 ans;M129;GBP;87200,0;1,0;Actif;09/07/2026
+080537;Royaume-Uni;Financements;VP;H;30 à 39 ans;M104;GBP;118700,0;1,0;Actif;23/11/2026
+071823;États-Unis;Marchés;VP;H;30 à 39 ans;M171;USD;190400,0;1,0;Actif;17/01/2026
+041882;France;Fonctions support;Associé;F;Moins de 30 ans;M047;EUR;46640,0;0,8;Sorti;02/07/2026
+016112;France;Risques et conformité;VP;F;Moins de 30 ans;M074;EUR;95700,0;1,0;Actif;04/07/2026
+014815;France;Fonctions support;Associé;H;30 à 39 ans;M033;EUR;62400,0;1,0;Actif;29/04/2026
+082309;Singapour;Fonctions support;Associé;F;30 à 39 ans;M142;SGD;98700,0;1,0;Actif;20/01/2026
+036704;France;Fonctions support;Associé;F;30 à 39 ans;M044;EUR;65600,0;1,0;Actif;17/02/2026
+023096;France;Financements;Associé;H;30 à 39 ans;M006;EUR;62900,0;1,0;Actif;22/08/2026
+049637;France;Marchés;Directeur;H;50 ans et plus;M051;EUR;119520,0;0,8;Actif;24/03/2026
+090970;France;Fonctions support;Analyste;F;Moins de 30 ans;M045;EUR;42100,0;1,0;Actif;25/03/2026
+058358;Japon;Risques et conformité;Associé;H;Moins de 30 ans;M098;JPY;9700000,0;1,0;Actif;11/01/2026
+099672;France;Risques et conformité;Directeur;H;30 à 39 ans;M070;EUR;135700,0;1,0;Actif;22/10/2026
+073712;France;Risques et conformité;Analyste;F;Moins de 30 ans;M072;EUR;53500,0;1,0;Actif;31/03/2026
+065652;Singapour;Fonctions support;Analyste;H;Moins de 30 ans;M143;SGD;74200,0;1,0;Actif;29/10/2026
+044186;Royaume-Uni;Financements;VP;F;40 à 49 ans;M103;GBP;95440,0;0,8;Actif;29/10/2026
+079881;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M122;GBP;49590,0;0,9;Actif;26/11/2026
+007880;Japon;Risques et conformité;VP;F;30 à 39 ans;M098;JPY;15390000,0;1,0;Actif;26/07/2026
+009670;France;Financements;Analyste;F;50 ans et plus;M005;EUR;56900,0;1,0;Actif;09/06/2026
+058292;France;Risques et conformité;Associé;H;Moins de 30 ans;M066;EUR;58800,0;1,0;Actif;30/04/2026
+025313;France;Marchés;MD;H;50 ans et plus;M062;EUR;189400,0;1,0;Actif;20/01/2026
+052488;États-Unis;Risques et conformité;Associé;H;Moins de 30 ans;M174;USD;117600,0;1,0;Actif;11/03/2026
+049848;États-Unis;Financements;Associé;F;50 ans et plus;M158;USD;122670,0;0,9;Actif;13/01/2026
+044685;France;Marchés;VP;H;40 à 49 ans;M063;EUR;119100,0;1,0;Actif;30/07/2026
+087866;France;Financements;VP;H;40 à 49 ans;M013;EUR;113300,0;1,0;Actif;26/04/2026
+013686;États-Unis;Marchés;Directeur;F;40 à 49 ans;M170;USD;256200,0;1,0;Actif;16/09/2026
+005956;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M142;SGD;104200,0;1,0;Actif;31/07/2026
+038627;France;Fonctions support;Analyste;F;40 à 49 ans;M027;EUR;43700,0;1,0;Actif;02/02/2026
+010270;France;Fonctions support;Analyste;H;Moins de 30 ans;M037;EUR;45100,0;1,0;Actif;20/09/2026
+044694;Singapour;Risques et conformité;Associé;H;30 à 39 ans;M150;SGD;115400,0;1,0;Actif;05/05/2026
+036806;France;Risques et conformité;Analyste;H;Moins de 30 ans;M084;EUR;53900,0;1,0;Actif;22/04/2026
+047668;Singapour;Marchés;VP;H;30 à 39 ans;M148;SGD;184100,0;1,0;Actif;09/08/2026
+064246;Royaume-Uni;Financements;VP;H;30 à 39 ans;M108;GBP;122300,0;1,0;Actif;27/08/2026
+044118;États-Unis;Financements;VP;H;30 à 39 ans;M154;USD;155900,0;1,0;Actif;29/05/2026
+060726;France;Financements;Analyste;H;Moins de 30 ans;M003;EUR;58200,0;1,0;Actif;10/03/2026
+081391;France;Marchés;Analyste;H;Moins de 30 ans;M058;EUR;61200,0;1,0;Actif;20/11/2026
+098166;France;Fonctions support;Associé;H;30 à 39 ans;M027;EUR;59600,0;1,0;Actif;16/09/2026
+060618;Singapour;Fonctions support;Associé;F;30 à 39 ans;M144;SGD;104400,0;1,0;Actif;29/03/2026
+051839;France;Fonctions support;MD;F;50 ans et plus;M024;EUR;192800,0;1,0;Actif;01/01/2026
+061635;France;Marchés;Analyste;H;Moins de 30 ans;M052;EUR;52800,0;1,0;Actif;28/08/2026
+072180;France;Risques et conformité;Directeur;F;30 à 39 ans;M065;EUR;122300,0;1,0;Actif;02/04/2026
+040146;Royaume-Uni;Risques et conformité;MD;H;50 ans et plus;M131;GBP;227500,0;1,0;Actif;12/03/2026
+082134;France;Risques et conformité;MD;H;50 ans et plus;M085;EUR;194200,0;1,0;Actif;01/10/2026
+096192;France;Fonctions support;VP;F;50 ans et plus;M045;EUR;84700,0;1,0;Actif;06/06/2026
+028834;France;Risques et conformité;Associé;H;30 à 39 ans;M075;EUR;72800,0;1,0;Actif;18/04/2026
+092018;France;Risques et conformité;VP;H;50 ans et plus;M068;EUR;95000,0;1,0;Actif;23/04/2026
+025142;France;Fonctions support;Analyste;H;Moins de 30 ans;M031;EUR;44200,0;1,0;Actif;01/05/2026
+057183;France;Financements;VP;F;30 à 39 ans;M007;EUR;89000,0;1,0;Actif;03/09/2026
+034573;Singapour;Fonctions support;Associé;H;40 à 49 ans;M144;SGD;86600,0;1,0;Actif;27/10/2026
+046018;France;Risques et conformité;VP;H;50 ans et plus;M081;EUR;82500,0;1,0;Actif;26/05/2026
+069582;France;Risques et conformité;VP;H;50 ans et plus;M081;EUR;78500,0;1,0;Actif;02/02/2026
+071517;France;Marchés;Associé;H;30 à 39 ans;M061;EUR;76300,0;1,0;Actif;01/06/2026
+084731;France;Risques et conformité;Associé;H;50 ans et plus;M070;EUR;65700,0;1,0;Actif;23/11/2026
+027518;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M115;GBP;72810,0;0,9;Actif;05/04/2026
+093609;France;Marchés;MD;H;50 ans et plus;M062;EUR;214900,0;1,0;Actif;02/07/2026
+093863;France;Financements;Analyste;H;50 ans et plus;M023;EUR;54300,0;1,0;Actif;10/11/2026
+078166;Singapour;Risques et conformité;Analyste;H;Moins de 30 ans;M151;SGD;71800,0;1,0;Actif;08/04/2026
+008616;France;Risques et conformité;Directeur;H;50 ans et plus;M068;EUR;143100,0;1,0;Actif;19/09/2026
+092182;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M124;GBP;49500,0;1,0;Actif;07/06/2026
+046778;États-Unis;Fonctions support;MD;H;50 ans et plus;M160;USD;247100,0;1,0;Actif;11/11/2026
+055108;France;Risques et conformité;Associé;H;30 à 39 ans;M083;EUR;67300,0;1,0;Actif;13/07/2026
+063549;Royaume-Uni;Fonctions support;Directeur;H;30 à 39 ans;M110;GBP;128600,0;1,0;Actif;20/01/2026
+049211;France;Marchés;VP;H;40 à 49 ans;M052;EUR;101400,0;1,0;Actif;18/09/2026
+007308;France;Fonctions support;VP;F;30 à 39 ans;M036;EUR;90100,0;1,0;Actif;14/06/2026
+090388;Japon;Financements;Analyste;H;Moins de 30 ans;M087;JPY;8740000,0;1,0;Actif;05/03/2026
+051777;France;Fonctions support;Associé;F;30 à 39 ans;M024;EUR;62500,0;1,0;Actif;23/07/2026
+069072;France;Risques et conformité;VP;H;40 à 49 ans;M078;EUR;99100,0;1,0;Actif;15/08/2026
+025637;États-Unis;Fonctions support;VP;F;40 à 49 ans;M162;USD;152700,0;1,0;Actif;03/04/2026
+072606;Royaume-Uni;Fonctions support;Associé;H;Moins de 30 ans;M117;GBP;64300,0;1,0;Actif;05/05/2026
+035420;France;Fonctions support;Directeur;H;50 ans et plus;M024;EUR;132300,0;1,0;Actif;02/11/2026
+092947;États-Unis;Marchés;Associé;H;40 à 49 ans;M169;USD;141200,0;1,0;Actif;07/11/2026
+087650;France;Risques et conformité;Associé;F;30 à 39 ans;M069;EUR;56430,0;0,9;Actif;31/07/2026
+031805;France;Fonctions support;Associé;H;Moins de 30 ans;M030;EUR;53300,0;1,0;Actif;09/03/2026
+073349;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M128;GBP;43200,0;1,0;Actif;09/01/2026
+069986;France;Fonctions support;Analyste;F;Moins de 30 ans;M041;EUR;40700,0;1,0;Actif;13/07/2026
+023157;États-Unis;Fonctions support;VP;H;50 ans et plus;M162;USD;152500,0;1,0;Actif;03/02/2026
+061552;France;Risques et conformité;Associé;H;30 à 39 ans;M080;EUR;66800,0;1,0;Actif;06/09/2026
+024402;France;Fonctions support;VP;H;40 à 49 ans;M032;EUR;95500,0;1,0;Actif;28/10/2026
+074836;Singapour;Risques et conformité;Analyste;F;Moins de 30 ans;M152;SGD;85300,0;1,0;Actif;28/07/2026
+096989;France;Financements;Associé;F;30 à 39 ans;M009;EUR;71900,0;1,0;Actif;24/10/2026
+049300;États-Unis;Fonctions support;VP;F;30 à 39 ans;M161;USD;142700,0;1,0;Actif;30/10/2026
+034707;France;Marchés;Directeur;H;50 ans et plus;M049;EUR;132800,0;1,0;Actif;12/04/2026
+071240;France;Financements;Directeur;H;30 à 39 ans;M023;EUR;169000,0;1,0;Actif;09/04/2026
+045709;Singapour;Fonctions support;VP;F;40 à 49 ans;M143;SGD;146400,0;1,0;Actif;10/04/2026
+034804;France;Fonctions support;Associé;H;30 à 39 ans;M039;EUR;63100,0;1,0;Actif;21/08/2026
+045807;France;Fonctions support;Directeur;F;40 à 49 ans;M029;EUR;131400,0;1,0;Actif;14/09/2026
+017808;États-Unis;Fonctions support;Directeur;H;50 ans et plus;M161;USD;215400,0;1,0;Actif;06/06/2026
+003422;Japon;Financements;VP;H;30 à 39 ans;M090;JPY;16970000,0;1,0;Actif;18/04/2026
+054151;France;Risques et conformité;Associé;H;Moins de 30 ans;M079;EUR;68900,0;1,0;Actif;23/06/2026
+089030;États-Unis;Fonctions support;VP;F;50 ans et plus;M164;USD;170200,0;1,0;Actif;03/09/2026
+010802;France;Financements;MD;H;50 ans et plus;M003;EUR;214600,0;1,0;Actif;07/10/2026
+031897;France;Risques et conformité;Associé;F;40 à 49 ans;M071;EUR;66200,0;1,0;Actif;12/04/2026
+029002;France;Fonctions support;Directeur;H;40 à 49 ans;M046;EUR;127600,0;1,0;Actif;02/07/2026
+002891;Singapour;Financements;Analyste;F;Moins de 30 ans;M138;SGD;72300,0;1,0;Actif;10/01/2026
+030669;France;Marchés;MD;H;40 à 49 ans;M053;EUR;228100,0;1,0;Actif;29/05/2026
+093434;France;Financements;Associé;H;40 à 49 ans;M005;EUR;74300,0;1,0;Actif;03/04/2026
+086577;États-Unis;Marchés;VP;H;30 à 39 ans;M168;USD;164300,0;1,0;Actif;10/01/2026
+003374;France;Risques et conformité;Associé;F;30 à 39 ans;M065;EUR;68500,0;1,0;Actif;23/05/2026
+080936;Royaume-Uni;Financements;VP;F;30 à 39 ans;M103;GBP;77200,0;0,8;Actif;14/08/2026
+011153;France;Fonctions support;VP;F;30 à 39 ans;M024;EUR;77735,0;1,0;Actif;29/06/2025
+095762;Royaume-Uni;Financements;Associé;F;30 à 39 ans;M107;GBP;81700,0;1,0;Actif;22/02/2026
+074766;États-Unis;Financements;Associé;H;30 à 39 ans;M158;USD;159600,0;1,0;Actif;28/02/2026
+085483;France;Marchés;Associé;H;30 à 39 ans;M063;EUR;78100,0;1,0;Actif;19/08/2026
+043691;France;Financements;VP;F;50 ans et plus;M022;EUR;101900,0;1,0;Actif;31/10/2026
+066078;France;Risques et conformité;VP;F;50 ans et plus;M070;EUR;73120,0;0,8;Actif;11/02/2026
+092006;France;Risques et conformité;Associé;H;30 à 39 ans;M078;EUR;68500,0;1,0;Actif;19/07/2026
+088655;Japon;Financements;Analyste;H;Moins de 30 ans;M088;JPY;9280000,0;1,0;Actif;08/01/2026
+020806;Royaume-Uni;Marchés;Associé;F;30 à 39 ans;M124;GBP;80400,0;1,0;Actif;25/06/2026
+023590;France;Marchés;Analyste;H;Moins de 30 ans;M048;EUR;58600,0;1,0;Actif;25/07/2026
+025267;Singapour;Financements;VP;H;40 à 49 ans;M137;SGD;162700,0;1,0;Actif;27/03/2026
+031673;France;Fonctions support;Associé;H;30 à 39 ans;M045;EUR;58139,0;1,0;Actif;15/04/2025
+016858;États-Unis;Fonctions support;VP;F;30 à 39 ans;M163;USD;160700,0;1,0;Actif;17/04/2026
+078696;France;Financements;Associé;F;Moins de 30 ans;M007;EUR;82300,0;1,0;Actif;20/07/2026
+082766;Singapour;Marchés;Analyste;H;Moins de 30 ans;M148;SGD;81540,0;0,9;Actif;21/04/2026
+096658;Royaume-Uni;Fonctions support;VP;H;30 à 39 ans;M112;GBP;101800,0;1,0;Actif;09/11/2026
+038196;Royaume-Uni;Financements;MD;H;50 ans et plus;M101;GBP;231600,0;1,0;Actif;07/06/2026
+016872;France;Fonctions support;Associé;H;30 à 39 ans;M045;EUR;62500,0;1,0;Actif;21/03/2026
+061852;États-Unis;Risques et conformité;Associé;H;30 à 39 ans;M174;USD;130400,0;1,0;Actif;29/04/2026
+017524;France;Financements;Associé;H;30 à 39 ans;M021;EUR;69100,0;1,0;Actif;19/11/2026
+028350;Royaume-Uni;Fonctions support;VP;H;40 à 49 ans;M115;GBP;103200,0;1,0;Actif;23/03/2026
+051348;Japon;Risques et conformité;Analyste;F;Moins de 30 ans;M100;JPY;7240000,0;1,0;Actif;22/05/2026
+055426;France;Risques et conformité;VP;H;40 à 49 ans;M076;EUR;80160,0;0,8;Actif;13/10/2026
+023456;France;Fonctions support;VP;H;30 à 39 ans;M041;EUR;83000,0;1,0;Actif;13/11/2026
+033845;États-Unis;Financements;Analyste;F;Moins de 30 ans;M158;USD;96900,0;1,0;Actif;19/03/2026
+029169;France;Risques et conformité;Analyste;F;40 à 49 ans;M074;EUR;38320,0;0,8;Actif;26/10/2026
+078118;France;Financements;Associé;F;Moins de 30 ans;M016;EUR;68000,0;1,0;Actif;30/06/2026
+004714;Singapour;Financements;Associé;H;30 à 39 ans;M135;SGD;117500,0;1,0;Actif;22/08/2026
+014479;France;Fonctions support;Associé;F;30 à 39 ans;M043;EUR;53600,0;1,0;Actif;05/06/2026
+091384;Japon;Fonctions support;Associé;F;Moins de 30 ans;M091;JPY;8950000,0;1,0;Actif;03/04/2026
+008641;France;Fonctions support;VP;H;30 à 39 ans;M040;EUR;79500,0;1,0;Actif;03/05/2026
+002139;France;Risques et conformité;Analyste;F;Moins de 30 ans;M075;EUR;52000,0;1,0;Actif;02/01/2026
+062382;France;Financements;Analyste;H;Moins de 30 ans;M022;EUR;48000,0;1,0;Actif;21/09/2026
+049973;France;Financements;Associé;H;30 à 39 ans;M015;EUR;67300,0;1,0;Actif;10/07/2026
+053362;Japon;Marchés;VP;H;40 à 49 ans;M095;JPY;19340000,0;1,0;Actif;08/10/2026
+069882;Singapour;Fonctions support;VP;H;40 à 49 ans;M142;SGD;141100,0;1,0;Actif;27/04/2026
+044605;Royaume-Uni;Fonctions support;Directeur;F;30 à 39 ans;M112;GBP;115800,0;1,0;Actif;07/01/2026
+046166;Royaume-Uni;Financements;Directeur;H;40 à 49 ans;M102;GBP;140200,0;1,0;Actif;04/02/2026
+084863;États-Unis;Financements;VP;F;50 ans et plus;M156;USD;127680,0;0,8;Actif;16/10/2026
+020484;Royaume-Uni;Fonctions support;Analyste;F;30 à 39 ans;M115;GBP;42400,0;1,0;Actif;04/11/2026
+082700;France;Risques et conformité;VP;H;30 à 39 ans;M084;EUR;94800,0;1,0;Actif;30/08/2026
+023453;Royaume-Uni;Marchés;VP;H;40 à 49 ans;M120;GBP;112500,0;1,0;Actif;21/04/2026
+070747;France;Financements;VP;H;30 à 39 ans;M007;EUR;109400,0;1,0;Actif;16/05/2026
+005687;France;Financements;Associé;F;30 à 39 ans;M008;EUR;70020,0;0,9;Actif;26/04/2026
+038090;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M122;GBP;106900,0;1,0;Actif;28/09/2026
+053162;France;Fonctions support;Associé;F;30 à 39 ans;M033;EUR;50800,0;1,0;Actif;26/11/2026
+055242;France;Risques et conformité;Directeur;H;30 à 39 ans;M082;EUR;126900,0;1,0;Actif;19/06/2026
+058913;France;Financements;Directeur;F;50 ans et plus;M013;EUR;111330,0;0,9;Actif;24/10/2026
+004751;Singapour;Marchés;Directeur;H;40 à 49 ans;M148;SGD;276500,0;1,0;Actif;12/03/2026
+079796;France;Risques et conformité;VP;F;40 à 49 ans;M079;EUR;91500,0;1,0;Actif;03/06/2026
+093977;France;Risques et conformité;VP;F;40 à 49 ans;M073;EUR;82800,0;1,0;Actif;29/01/2026
+049927;Royaume-Uni;Marchés;VP;H;40 à 49 ans;M122;GBP;114300,0;1,0;Actif;14/08/2026
+015690;Japon;Fonctions support;VP;H;40 à 49 ans;M093;JPY;14790000,0;1,0;Actif;13/08/2026
+009170;États-Unis;Risques et conformité;Associé;H;Moins de 30 ans;M173;USD;127900,0;1,0;Actif;06/03/2026
+011776;États-Unis;Marchés;MD;H;40 à 49 ans;M168;USD;371100,0;1,0;Actif;09/01/2026
+015575;États-Unis;Risques et conformité;VP;H;30 à 39 ans;M174;USD;168700,0;1,0;Actif;25/09/2026
+045764;France;Risques et conformité;VP;H;40 à 49 ans;M066;EUR;100400,0;1,0;Actif;22/10/2026
+037280;France;Risques et conformité;Directeur;H;30 à 39 ans;M076;EUR;105930,0;0,9;Actif;23/01/2026
+039463;France;Fonctions support;Associé;H;30 à 39 ans;M033;EUR;57400,0;1,0;Actif;01/02/2026
+079841;Royaume-Uni;Marchés;VP;F;30 à 39 ans;M124;GBP;123000,0;1,0;Actif;16/02/2026
+076648;France;Fonctions support;MD;F;50 ans et plus;M028;EUR;163000,0;1,0;Actif;03/01/2026
+015500;France;Fonctions support;Directeur;H;50 ans et plus;M044;EUR;107300,0;1,0;Actif;23/04/2026
+041806;Royaume-Uni;Fonctions support;Analyste;H;Moins de 30 ans;M110;GBP;43200,0;1,0;Actif;18/07/2026
+066128;France;Fonctions support;Associé;H;40 à 49 ans;M036;EUR;56400,0;1,0;Actif;25/02/2026
+093799;France;Risques et conformité;Analyste;H;Moins de 30 ans;M070;EUR;53200,0;1,0;Actif;07/08/2026
+023198;France;Financements;MD;F;50 ans et plus;M014;EUR;152560,0;0,8;Actif;22/08/2026
+094066;Singapour;Risques et conformité;VP;F;30 à 39 ans;M152;SGD;169700,0;1,0;Actif;24/05/2026
+067341;France;Financements;VP;H;40 à 49 ans;M008;EUR;90600,0;1,0;Actif;26/05/2026
+094675;États-Unis;Marchés;Associé;H;30 à 39 ans;M172;USD;152300,0;1,0;Sorti;27/01/2026
+042167;France;Risques et conformité;VP;H;Moins de 30 ans;M076;EUR;85500,0;1,0;Actif;20/01/2026
+041634;Royaume-Uni;Marchés;VP;H;50 ans et plus;M125;GBP;122400,0;1,0;Actif;09/07/2026
+054082;France;Fonctions support;Associé;F;Moins de 30 ans;M034;EUR;60700,0;1,0;Actif;16/04/2026
+064431;France;Marchés;VP;H;30 à 39 ans;M064;EUR;104000,0;1,0;Actif;15/01/2026
+058939;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M121;GBP;45100,0;1,0;Actif;23/09/2026
+095920;Japon;Marchés;Associé;H;Moins de 30 ans;M094;JPY;11870000,0;1,0;Actif;09/06/2026
+002032;Royaume-Uni;Financements;Analyste;F;30 à 39 ans;M104;GBP;49600,0;1,0;Actif;06/06/2026
+079201;Royaume-Uni;Fonctions support;Associé;H;Moins de 30 ans;M110;GBP;64300,0;1,0;Actif;21/11/2026
+066306;France;Risques et conformité;Analyste;H;Moins de 30 ans;M076;EUR;46800,0;1,0;Actif;17/03/2026
+033087;Royaume-Uni;Risques et conformité;VP;F;40 à 49 ans;M132;GBP;104700,0;1,0;Actif;26/05/2026
+062683;France;Fonctions support;VP;F;40 à 49 ans;M024;EUR;82300,0;1,0;Actif;11/04/2026
+066918;France;Financements;VP;F;40 à 49 ans;M007;EUR;106900,0;1,0;Actif;16/06/2026
+049356;Singapour;Financements;Analyste;H;Moins de 30 ans;M135;SGD;78600,0;1,0;Actif;01/07/2026
+099604;France;Risques et conformité;Associé;H;40 à 49 ans;M081;EUR;63900,0;1,0;Actif;27/02/2026
+005464;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M111;GBP;80700,0;1,0;Actif;05/05/2026
+077881;France;Fonctions support;MD;H;40 à 49 ans;M026;EUR;210700,0;1,0;Actif;27/07/2026
+027781;Singapour;Financements;Analyste;H;Moins de 30 ans;M136;SGD;76700,0;1,0;Actif;06/03/2026
+064062;Japon;Risques et conformité;Associé;H;30 à 39 ans;M100;JPY;10380000,0;1,0;Actif;16/09/2026
+091754;France;Fonctions support;Analyste;F;Moins de 30 ans;M040;EUR;45200,0;1,0;Actif;13/10/2026
+004620;France;Fonctions support;VP;F;30 à 39 ans;M037;EUR;84100,0;1,0;Actif;23/03/2026
+052402;Japon;Risques et conformité;Analyste;H;30 à 39 ans;M100;JPY;6460000,0;1,0;Actif;24/07/2026
+061244;France;Marchés;Associé;H;Moins de 30 ans;M060;EUR;78200,0;1,0;Actif;22/02/2026
+007363;France;Fonctions support;VP;H;50 ans et plus;M036;EUR;80500,0;1,0;Actif;31/01/2026
+025711;États-Unis;Financements;Analyste;H;30 à 39 ans;M155;USD;86700,0;1,0;Actif;24/04/2026
+099633;France;Risques et conformité;Associé;F;30 à 39 ans;M067;EUR;53120,0;0,8;Actif;10/10/2026
+040840;France;Marchés;MD;H;40 à 49 ans;M049;EUR;201920,0;0,8;Actif;07/05/2026
+036488;Royaume-Uni;Risques et conformité;Analyste;F;30 à 39 ans;M131;GBP;43400,0;1,0;Actif;07/05/2026
+080127;Singapour;Risques et conformité;Analyste;F;Moins de 30 ans;M152;SGD;77100,0;1,0;Actif;06/10/2026
+003241;Japon;Fonctions support;Directeur;H;40 à 49 ans;M092;JPY;17870000,0;1,0;Actif;29/06/2026
+006762;Japon;Financements;VP;F;30 à 39 ans;M090;JPY;18110000,0;1,0;Actif;09/10/2026
+093495;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M115;GBP;57700,0;1,0;Actif;10/02/2026
+052704;Royaume-Uni;Financements;VP;F;50 ans et plus;M108;GBP;109500,0;1,0;Actif;01/01/2026
+016475;Royaume-Uni;Risques et conformité;VP;F;30 à 39 ans;M133;GBP;100100,0;1,0;Sorti;11/09/2026
+063737;France;Risques et conformité;VP;F;30 à 39 ans;M065;EUR;96400,0;1,0;Actif;06/10/2026
+085160;États-Unis;Risques et conformité;Directeur;H;40 à 49 ans;M177;USD;234500,0;1,0;Actif;09/06/2026
+009057;Singapour;Financements;Associé;F;30 à 39 ans;M136;SGD;111508,0;1,0;Actif;06/09/2025
+036702;France;Fonctions support;VP;F;30 à 39 ans;M031;EUR;84400,0;1,0;Actif;12/07/2026
+049116;France;Financements;Directeur;F;40 à 49 ans;M015;EUR;136300,0;1,0;Actif;30/03/2026
+018154;France;Fonctions support;VP;H;40 à 49 ans;M024;EUR;77300,0;1,0;Actif;29/06/2026
+011468;France;Marchés;Associé;F;40 à 49 ans;M051;EUR;67500,0;1,0;Actif;03/11/2026
+052425;France;Fonctions support;Analyste;H;Moins de 30 ans;M045;EUR;47500,0;1,0;Actif;18/06/2026
+024629;France;Financements;Associé;H;30 à 39 ans;M021;EUR;77800,0;1,0;Actif;13/10/2026
+053755;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M131;GBP;86400,0;1,0;Actif;28/07/2026
+064792;Royaume-Uni;Financements;Analyste;H;40 à 49 ans;M103;GBP;49860,0;0,9;Actif;09/05/2026
+012341;Royaume-Uni;Marchés;VP;H;40 à 49 ans;M120;GBP;116300,0;1,0;Actif;28/07/2026
+067606;France;Risques et conformité;Analyste;H;40 à 49 ans;M066;EUR;43800,0;1,0;Actif;23/01/2026
+008272;France;Fonctions support;Directeur;H;40 à 49 ans;M042;EUR;113900,0;1,0;Actif;03/05/2026
+082186;France;Marchés;Associé;H;Moins de 30 ans;M060;EUR;76100,0;1,0;Actif;24/10/2026
+061574;Royaume-Uni;Financements;VP;F;30 à 39 ans;M106;GBP;97200,0;1,0;Actif;27/09/2026
+097731;France;Financements;Directeur;H;50 ans et plus;M020;EUR;134300,0;1,0;Actif;27/06/2026
+016642;Japon;Marchés;Analyste;H;30 à 39 ans;M095;JPY;8850000,0;1,0;Actif;15/08/2026
+098447;Singapour;Fonctions support;Analyste;H;Moins de 30 ans;M142;SGD;61000,0;1,0;Actif;08/01/2026
+049137;Singapour;Financements;Associé;H;Moins de 30 ans;M134;SGD;145800,0;1,0;Actif;26/04/2026
+015737;France;Fonctions support;Associé;H;Moins de 30 ans;M041;EUR;62300,0;1,0;Actif;04/11/2026
+036608;États-Unis;Financements;Analyste;H;Moins de 30 ans;M154;USD;106700,0;1,0;Actif;11/11/2026
+068360;Japon;Financements;Analyste;H;Moins de 30 ans;M090;JPY;8570000,0;1,0;Actif;21/08/2026
+071673;Japon;Financements;VP;H;30 à 39 ans;M089;JPY;18260000,0;1,0;Actif;03/01/2026
+036731;Royaume-Uni;Financements;Analyste;F;30 à 39 ans;M109;GBP;54300,0;1,0;Sorti;31/03/2026
+051104;France;Risques et conformité;Analyste;H;Moins de 30 ans;M072;EUR;46400,0;1,0;Actif;20/07/2026
+090404;États-Unis;Fonctions support;Directeur;F;50 ans et plus;M162;USD;189500,0;1,0;Actif;15/03/2026
+059001;France;Marchés;VP;H;40 à 49 ans;M063;EUR;107000,0;1,0;Actif;03/02/2026
+064777;France;Marchés;Analyste;H;Moins de 30 ans;M053;EUR;50200,0;1,0;Actif;08/07/2026
+095445;Japon;Fonctions support;Associé;H;Moins de 30 ans;M092;JPY;10140000,0;1,0;Actif;03/06/2026
+090553;France;Marchés;VP;F;30 à 39 ans;M058;EUR;98200,0;1,0;Actif;16/07/2026
+039312;France;Risques et conformité;Directeur;F;50 ans et plus;M077;EUR;119400,0;1,0;Actif;31/08/2026
+062727;Royaume-Uni;Fonctions support;Directeur;H;40 à 49 ans;M114;GBP;135500,0;1,0;Actif;01/09/2026
+001309;France;Fonctions support;Analyste;H;Moins de 30 ans;M040;EUR;43400,0;1,0;Actif;24/11/2026
+070224;France;Marchés;Analyste;H;Moins de 30 ans;M059;EUR;56600,0;1,0;Actif;19/02/2026
+028386;France;Financements;Associé;H;Moins de 30 ans;M014;EUR;60300,0;1,0;Actif;18/02/2026
+051884;États-Unis;Fonctions support;MD;F;40 à 49 ans;M164;USD;282500,0;1,0;Actif;05/05/2026
+075145;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M099;JPY;6820000,0;1,0;Actif;19/05/2026
+049368;Japon;Financements;Associé;H;Moins de 30 ans;M088;JPY;11600000,0;1,0;Actif;16/11/2026
+016938;France;Financements;VP;F;30 à 39 ans;M006;EUR;84700,0;1,0;Actif;28/01/2026
+043215;France;Risques et conformité;Analyste;F;Moins de 30 ans;M085;EUR;44390,0;1,0;Actif;30/07/2025
+066234;Japon;Risques et conformité;VP;H;30 à 39 ans;M098;JPY;14370000,0;1,0;Actif;12/08/2026
+038313;Singapour;Financements;Analyste;H;30 à 39 ans;M137;SGD;8830,0;1,0;Actif;03/05/2026
+035992;France;Risques et conformité;Analyste;F;Moins de 30 ans;M070;EUR;53200,0;1,0;Actif;12/06/2026
+036023;France;Risques et conformité;Associé;H;30 à 39 ans;M076;EUR;63300,0;1,0;Actif;30/05/2026
+070423;France;Financements;Associé;F;30 à 39 ans;M012;EUR;63400,0;1,0;Actif;04/08/2026
+039237;France;Risques et conformité;VP;H;30 à 39 ans;M083;EUR;70920,0;0,9;Actif;30/04/2026
+074987;France;Risques et conformité;Analyste;H;30 à 39 ans;M075;EUR;47900,0;1,0;Actif;22/02/2026
+032259;France;Risques et conformité;Analyste;H;Moins de 30 ans;M068;EUR;53400,0;1,0;Actif;20/11/2026
+067477;France;Marchés;VP;F;Moins de 30 ans;M053;EUR;109800,0;1,0;Actif;15/10/2026
+087630;Singapour;Financements;Directeur;H;50 ans et plus;M139;SGD;281700,0;1,0;Actif;07/01/2026
+007421;France;Risques et conformité;MD;F;50 ans et plus;M076;EUR;199400,0;1,0;Actif;14/02/2026
+039100;Singapour;Marchés;Associé;H;50 ans et plus;M146;SGD;125300,0;1,0;Actif;04/06/2026
+052033;France;Risques et conformité;Analyste;H;Moins de 30 ans;M071;EUR;53500,0;1,0;Actif;27/10/2026
+026415;Singapour;Risques et conformité;Analyste;H;Moins de 30 ans;M152;SGD;75900,0;1,0;Sorti;04/03/2026
+092135;Royaume-Uni;Fonctions support;VP;F;50 ans et plus;M112;GBP;102300,0;1,0;Actif;08/11/2026
+034464;France;Risques et conformité;VP;H;40 à 49 ans;M071;EUR;92100,0;1,0;Actif;12/11/2026
+073901;France;Financements;Analyste;H;Moins de 30 ans;M010;EUR;51900,0;1,0;Actif;27/04/2026
+014684;France;Risques et conformité;VP;H;30 à 39 ans;M068;EUR;79800,0;1,0;Actif;22/03/2026
+093240;France;Financements;Analyste;H;30 à 39 ans;M005;EUR;59800,0;1,0;Actif;03/07/2026
+099730;États-Unis;Marchés;VP;F;30 à 39 ans;M171;USD;174100,0;1,0;Actif;03/04/2026
+095864;Japon;Marchés;Directeur;H;30 à 39 ans;M096;JPY;24390000,0;1,0;Actif;09/03/2026
+082590;France;Marchés;Directeur;H;50 ans et plus;M053;EUR;137300,0;1,0;Actif;03/07/2026
+063237;Singapour;Financements;Associé;F;Moins de 30 ans;M138;SGD;117800,0;1,0;Actif;05/06/2026
+024818;France;Fonctions support;Associé;F;30 à 39 ans;M036;EUR;56900,0;1,0;Actif;20/09/2026
+051806;France;Fonctions support;Associé;H;30 à 39 ans;M043;EUR;60900,0;1,0;Actif;11/09/2026
+077433;France;Marchés;MD;F;40 à 49 ans;M060;EUR;206200,0;1,0;Actif;24/05/2026
+081083;France;Fonctions support;Directeur;H;50 ans et plus;M040;EUR;110400,0;1,0;Actif;12/06/2026
+004418;France;Financements;Associé;H;30 à 39 ans;M015;EUR;75500,0;1,0;Actif;06/10/2026
+003052;Royaume-Uni;Fonctions support;Associé;F;Moins de 30 ans;M115;GBP;61900,0;1,0;Actif;29/07/2026
+092796;France;Risques et conformité;VP;F;30 à 39 ans;M071;EUR;99100,0;1,0;Actif;06/08/2026
+095112;France;Risques et conformité;Associé;F;Moins de 30 ans;M069;EUR;70000,0;1,0;Actif;10/01/2026
+064755;France;Financements;Associé;F;30 à 39 ans;M023;EUR;77000,0;1,0;Sorti;26/08/2026
+046574;Royaume-Uni;Financements;Associé;F;Moins de 30 ans;M105;GBP;795000,0;1,0;Actif;27/02/2026
+059566;France;Fonctions support;Analyste;F;Moins de 30 ans;M045;EUR;44800,0;1,0;Actif;11/01/2026
+044077;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M104;GBP;75800,0;1,0;Actif;28/03/2026
+047468;Singapour;Financements;Analyste;H;30 à 39 ans;M135;SGD;90100,0;1,0;Actif;17/09/2026
+014743;France;Fonctions support;Associé;H;40 à 49 ans;M035;EUR;62600,0;1,0;Actif;07/04/2026
+029586;Royaume-Uni;Fonctions support;Directeur;H;40 à 49 ans;M117;GBP;129500,0;1,0;Actif;22/08/2026
+085794;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M110;GBP;58600,0;1,0;Actif;09/02/2026
+034742;France;Marchés;Associé;F;30 à 39 ans;M049;EUR;80100,0;1,0;Actif;17/02/2026
+042010;États-Unis;Risques et conformité;MD;F;40 à 49 ans;M176;USD;318200,0;1,0;Actif;10/04/2026
+015744;France;Marchés;VP;F;30 à 39 ans;M060;EUR;77670,0;0,9;Actif;21/08/2026
+055072;France;Fonctions support;Directeur;F;40 à 49 ans;M041;EUR;135900,0;1,0;Actif;13/04/2026
+021866;États-Unis;Financements;MD;H;40 à 49 ans;M155;USD;349800,0;1,0;Actif;29/09/2026
+054241;France;Risques et conformité;Directeur;H;40 à 49 ans;M070;EUR;121000,0;1,0;Actif;22/03/2026
+029843;Royaume-Uni;Marchés;Associé;H;40 à 49 ans;M121;EUR;83400,0;1,0;Actif;26/11/2026
+083644;Singapour;Marchés;Directeur;H;40 à 49 ans;M148;SGD;281900,0;1,0;Actif;21/07/2026
+026219;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M127;GBP;42200,0;1,0;Actif;04/05/2026
+067526;France;Fonctions support;VP;H;30 à 39 ans;M036;EUR;84000,0;1,0;Actif;24/06/2026
+037202;France;Marchés;Directeur;H;50 ans et plus;M062;EUR;131800,0;1,0;Actif;03/10/2026
+084013;France;Financements;Analyste;F;30 à 39 ans;M007;EUR;57600,0;1,0;Actif;22/11/2026
+046514;France;Risques et conformité;Directeur;F;40 à 49 ans;M075;EUR;113900,0;1,0;Actif;16/01/2026
+088932;Royaume-Uni;Financements;Directeur;F;50 ans et plus;M104;GBP;158000,0;1,0;Actif;13/05/2026
+088521;France;Financements;VP;F;40 à 49 ans;M005;EUR;99600,0;1,0;Actif;26/10/2026
+078205;Royaume-Uni;Risques et conformité;VP;H;30 à 39 ans;M131;GBP;93300,0;1,0;Actif;10/07/2026
+009803;Japon;Risques et conformité;MD;H;40 à 49 ans;M099;JPY;29940000,0;1,0;Actif;10/11/2026
+018402;Singapour;Risques et conformité;MD;H;40 à 49 ans;M150;SGD;301600,0;1,0;Actif;11/03/2026
+010922;Singapour;Financements;MD;F;40 à 49 ans;M139;SGD;334200,0;1,0;Actif;16/07/2026
+073791;France;Financements;Directeur;F;50 ans et plus;M010;EUR;120700,0;1,0;Actif;18/04/2026
+063820;France;Fonctions support;Directeur;H;40 à 49 ans;M029;EUR;111200,0;1,0;Actif;23/01/2026
+063295;France;Marchés;Associé;H;30 à 39 ans;M050;EUR;72400,0;1,0;Actif;25/11/2026
+060481;France;Fonctions support;Associé;F;30 à 39 ans;M027;EUR;51280,0;0,8;Actif;23/06/2026
+061496;France;Risques et conformité;Analyste;F;Moins de 30 ans;M078;EUR;54300,0;1,0;Actif;03/01/2026
+032665;France;Marchés;MD;H;50 ans et plus;M055;EUR;246600,0;1,0;Actif;19/09/2026
+083205;États-Unis;Marchés;VP;H;Moins de 30 ans;M170;USD;190200,0;1,0;Actif;29/07/2026
+022261;Japon;Marchés;VP;H;30 à 39 ans;M096;JPY;16570000,0;1,0;Actif;07/11/2026
+054793;France;Financements;Analyste;H;30 à 39 ans;M015;EUR;54000,0;1,0;Actif;22/05/2026
+004210;France;Financements;VP;H;50 ans et plus;M022;EUR;95300,0;1,0;Actif;18/09/2026
+077680;France;Financements;MD;H;40 à 49 ans;M019;EUR;195000,0;1,0;Actif;12/03/2026
+097267;Royaume-Uni;Fonctions support;Directeur;F;40 à 49 ans;M111;GBP;135100,0;1,0;Actif;11/10/2026
+088783;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M102;GBP;45000,0;1,0;Actif;21/06/2026
+010816;France;Fonctions support;Associé;H;30 à 39 ans;M025;EUR;58100,0;1,0;Actif;13/10/2026
+083230;Singapour;Fonctions support;Associé;H;30 à 39 ans;M141;SGD;101600,0;1,0;Actif;03/03/2026
+087811;France;Financements;MD;H;40 à 49 ans;M012;EUR;218000,0;1,0;Actif;24/05/2026
+047643;France;Financements;Associé;H;Moins de 30 ans;M023;EUR;71800,0;1,0;Sorti;26/06/2026
+095239;France;Fonctions support;VP;H;30 à 39 ans;M030;EUR;90300,0;1,0;Actif;17/10/2026
+068431;France;Risques et conformité;Associé;F;30 à 39 ans;M073;EUR;69800,0;1,0;Actif;09/01/2026
+077501;France;Marchés;Analyste;H;Moins de 30 ans;M052;EUR;51000,0;1,0;Actif;27/03/2026
+009902;États-Unis;Financements;Analyste;F;Moins de 30 ans;M153;USD;99200,0;1,0;Actif;06/03/2026
+024902;États-Unis;Risques et conformité;VP;F;40 à 49 ans;M175;USD;185800,0;1,0;Actif;18/02/2026
+071477;États-Unis;Financements;Associé;H;Moins de 30 ans;M153;USD;131200,0;1,0;Actif;25/05/2026
+076836;Royaume-Uni;Financements;VP;H;50 ans et plus;M108;GBP;111500,0;1,0;Actif;14/11/2026
+019921;France;Fonctions support;VP;F;30 à 39 ans;M034;EUR;84700,0;1,0;Actif;06/04/2026
+092669;Singapour;Financements;VP;H;40 à 49 ans;M138;SGD;176000,0;1,0;Actif;01/07/2026
+057811;France;Financements;Analyste;H;Moins de 30 ans;M004;EUR;56700,0;1,0;Actif;19/03/2026
+037400;France;Financements;Directeur;H;30 à 39 ans;M002;EUR;149200,0;1,0;Actif;14/03/2026
+049785;Singapour;Fonctions support;VP;H;40 à 49 ans;M143;SGD;126300,0;1,0;Actif;08/04/2026
+041868;Royaume-Uni;Fonctions support;Directeur;F;40 à 49 ans;M112;GBP;113600,0;1,0;Actif;21/07/2026
+089344;Royaume-Uni;Fonctions support;VP;F;50 ans et plus;M113;GBP;79000,0;1,0;Actif;05/04/2026
+093261;États-Unis;Marchés;Associé;F;Moins de 30 ans;M171;USD;137100,0;1,0;Actif;11/02/2026
+014242;France;Fonctions support;VP;F;50 ans et plus;M039;EUR;87100,0;1,0;Actif;08/10/2026
+069064;Singapour;Fonctions support;MD;H;40 à 49 ans;M141;SGD;276000,0;1,0;Actif;02/03/2026
+091499;France;Financements;VP;H;40 à 49 ans;M002;EUR;99500,0;1,0;Actif;13/03/2026
+016410;France;Financements;VP;H;30 à 39 ans;M016;EUR;104800,0;1,0;Actif;09/10/2026
+059091;France;Risques et conformité;Associé;H;30 à 39 ans;M073;EUR;56107,0;1,0;Actif;12/01/2025
+024166;États-Unis;Risques et conformité;Analyste;F;Moins de 30 ans;M177;USD;81800,0;1,0;Actif;29/05/2026
+032421;France;Financements;Analyste;H;30 à 39 ans;M013;EUR;55800,0;1,0;Actif;11/07/2026
+025905;France;Financements;Associé;H;30 à 39 ans;M003;EUR;84700,0;1,0;Actif;11/01/2026
+091042;États-Unis;Marchés;Associé;H;40 à 49 ans;M168;USD;138000,0;1,0;Actif;08/03/2026
+074516;France;Risques et conformité;VP;H;30 à 39 ans;M065;EUR;92900,0;1,0;Actif;16/02/2026
+099818;Singapour;Marchés;VP;H;30 à 39 ans;M146;SGD;188300,0;1,0;Actif;18/01/2026
+047247;France;Marchés;Associé;H;30 à 39 ans;M058;EUR;7890,0;1,0;Actif;18/01/2026
+019704;États-Unis;Financements;VP;F;40 à 49 ans;M157;USD;182400,0;1,0;Actif;25/06/2026
+020645;États-Unis;Financements;Directeur;H;30 à 39 ans;M154;USD;240200,0;1,0;Actif;14/04/2026
+005851;Singapour;Financements;Associé;F;Moins de 30 ans;M138;SGD;102100,0;1,0;Actif;14/07/2026
+009733;France;Fonctions support;Analyste;F;30 à 39 ans;M043;EUR;43800,0;1,0;Actif;31/07/2026
+039446;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M130;GBP;44400,0;1,0;Actif;23/05/2026
+065175;Singapour;Financements;MD;H;40 à 49 ans;M137;SGD;417600,0;1,0;Actif;10/03/2026
+034961;France;Risques et conformité;VP;H;30 à 39 ans;M076;EUR;84200,0;1,0;Actif;23/05/2026
+031814;États-Unis;Risques et conformité;Directeur;F;40 à 49 ans;M176;USD;213700,0;1,0;Actif;08/11/2026
+054603;États-Unis;Marchés;VP;H;30 à 39 ans;M172;USD;197200,0;1,0;Actif;17/01/2026
+037233;France;Marchés;VP;F;30 à 39 ans;M056;EUR;100800,0;1,0;Actif;07/10/2026
+037638;États-Unis;Marchés;Directeur;H;40 à 49 ans;M169;USD;278500,0;1,0;Actif;21/03/2026
+022211;Royaume-Uni;Financements;Directeur;H;50 ans et plus;M103;GBP;167300,0;1,0;Actif;31/08/2026
+065357;France;Fonctions support;VP;F;50 ans et plus;M032;EUR;81000,0;1,0;Actif;19/08/2026
+044771;France;Risques et conformité;Directeur;H;40 à 49 ans;M085;EUR;116300,0;1,0;Actif;03/04/2026
+040173;Royaume-Uni;Marchés;Directeur;F;40 à 49 ans;M124;GBP;154800,0;1,0;Actif;11/07/2026
+006824;France;Financements;Associé;F;30 à 39 ans;M016;EUR;73400,0;1,0;Actif;21/09/2026
+085666;France;Marchés;Analyste;F;Moins de 30 ans;M062;EUR;58500,0;1,0;Actif;19/04/2026
+070656;France;Risques et conformité;VP;H;30 à 39 ans;M082;EUR;97300,0;1,0;Actif;30/08/2026
+078725;France;Marchés;Associé;H;30 à 39 ans;M055;EUR;73600,0;1,0;Actif;12/03/2026
+097577;États-Unis;Marchés;Associé;H;Moins de 30 ans;M171;USD;150500,0;1,0;Actif;14/08/2026
+035040;France;Risques et conformité;Associé;H;40 à 49 ans;M081;EUR;70400,0;1,0;Actif;13/05/2026
+068105;France;Risques et conformité;Associé;H;50 ans et plus;M077;EUR;66000,0;1,0;Actif;21/10/2026
+019664;France;Financements;Associé;H;30 à 39 ans;M001;EUR;70100,0;1,0;Actif;14/02/2026
+035463;France;Fonctions support;VP;F;30 à 39 ans;M032;EUR;83800,0;1,0;Actif;19/03/2026
+019044;France;Financements;Analyste;H;Moins de 30 ans;M022;EUR;52900,0;1,0;Actif;14/03/2026
+041773;Singapour;Marchés;Associé;F;Moins de 30 ans;M147;SGD;124800,0;1,0;Actif;17/06/2026
+072856;France;Risques et conformité;Associé;H;30 à 39 ans;M077;EUR;59100,0;1,0;Actif;28/08/2026
+034913;Royaume-Uni;Financements;VP;F;50 ans et plus;M108;GBP;105600,0;1,0;Actif;23/02/2026
+009254;France;Marchés;Analyste;H;Moins de 30 ans;M059;EUR;54900,0;1,0;Actif;02/06/2026
+011999;États-Unis;Risques et conformité;Associé;F;Moins de 30 ans;M174;USD;98800,0;0,8;Actif;23/02/2026
+043293;France;Fonctions support;Analyste;F;Moins de 30 ans;M038;EUR;44900,0;1,0;Actif;11/07/2026
+019909;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M121;GBP;50130,0;0,9;Actif;14/10/2026
+046711;France;Fonctions support;Associé;F;Moins de 30 ans;M028;EUR;65800,0;1,0;Actif;03/07/2026
+069087;France;Risques et conformité;Directeur;H;40 à 49 ans;M080;EUR;109100,0;1,0;Actif;12/02/2026
+089986;États-Unis;Financements;Analyste;F;30 à 39 ans;M156;USD;97100,0;1,0;Actif;08/11/2026
+063718;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M165;USD;87400,0;1,0;Actif;13/10/2026
+010345;Royaume-Uni;Financements;VP;F;30 à 39 ans;M106;GBP;109500,0;1,0;Actif;30/04/2026
+045586;France;Fonctions support;Associé;F;Moins de 30 ans;M044;EUR;61020,0;0,9;Actif;26/11/2026
+014970;Royaume-Uni;Fonctions support;Analyste;H;Moins de 30 ans;M113;GBP;47400,0;1,0;Actif;06/03/2026
+049649;États-Unis;Risques et conformité;Analyste;F;Moins de 30 ans;M173;USD;79300,0;1,0;Actif;04/10/2026
+002469;France;Risques et conformité;VP;H;40 à 49 ans;M083;EUR;88000,0;1,0;Actif;11/06/2026
+070333;Royaume-Uni;Financements;VP;F;30 à 39 ans;M107;GBP;98900,0;1,0;Actif;07/06/2026
+059932;Singapour;Financements;Directeur;F;40 à 49 ans;M137;SGD;236100,0;1,0;Actif;05/06/2026
+074732;Japon;Risques et conformité;VP;H;30 à 39 ans;M100;JPY;16190000,0;1,0;Sorti;17/02/2026
+093657;France;Financements;Directeur;F;40 à 49 ans;M002;EUR;154200,0;1,0;Actif;03/08/2026
+079166;Japon;Marchés;VP;H;30 à 39 ans;M095;JPY;180600000,0;1,0;Actif;16/10/2026
+041785;Royaume-Uni;Marchés;Directeur;H;50 ans et plus;M121;GBP;180600,0;1,0;Actif;29/01/2026
+024829;France;Financements;Associé;H;30 à 39 ans;M006;EUR;76800,0;1,0;Actif;15/05/2026
+056014;France;Risques et conformité;Associé;H;Moins de 30 ans;M065;EUR;60600,0;1,0;Actif;02/04/2026
+061340;Singapour;Fonctions support;VP;F;30 à 39 ans;M144;SGD;157200,0;1,0;Actif;01/09/2026
+071640;États-Unis;Financements;Directeur;H;30 à 39 ans;M159;USD;256600,0;1,0;Actif;12/02/2026
+052724;Royaume-Uni;Financements;Directeur;H;40 à 49 ans;M105;GBP;149800,0;1,0;Actif;08/10/2026
+087007;France;Marchés;Associé;H;30 à 39 ans;M061;EUR;72800,0;1,0;Actif;31/10/2026
+060370;Japon;Marchés;VP;H;30 à 39 ans;M095;JPY;17680000,0;1,0;Actif;13/04/2026
+097465;France;Fonctions support;Associé;F;40 à 49 ans;M041;EUR;52900,0;1,0;Actif;15/04/2026
+089282;France;Risques et conformité;Directeur;H;50 ans et plus;M080;EUR;136600,0;1,0;Actif;13/05/2026
+072572;France;Marchés;VP;H;40 à 49 ans;M063;EUR;97200,0;1,0;Actif;30/03/2026
+047450;France;Fonctions support;Associé;F;Moins de 30 ans;M026;EUR;64000,0;1,0;Actif;08/11/2026
+089285;Singapour;Fonctions support;Associé;F;40 à 49 ans;M140;SGD;70960,0;0,8;Actif;11/03/2026
+003924;France;Marchés;Directeur;F;30 à 39 ans;M058;EUR;132600,0;1,0;Actif;25/05/2026
+038837;France;Risques et conformité;Associé;H;30 à 39 ans;M074;EUR;62800,0;1,0;Actif;22/01/2026
+013692;France;Marchés;Directeur;H;40 à 49 ans;M061;EUR;131800,0;1,0;Actif;01/02/2026
+001862;Singapour;Financements;MD;F;40 à 49 ans;M134;SGD;369600,0;1,0;Actif;17/01/2026
+078834;France;Marchés;Analyste;F;Moins de 30 ans;M059;EUR;50200,0;1,0;Actif;26/01/2026
+034209;Japon;Marchés;Associé;H;Moins de 30 ans;M094;JPY;13760000,0;1,0;Actif;21/11/2026
+008783;États-Unis;Risques et conformité;Associé;F;30 à 39 ans;M174;USD;116500,0;1,0;Actif;01/11/2026
+075141;Japon;Fonctions support;VP;F;30 à 39 ans;M092;JPY;13500000,0;1,0;Actif;15/08/2026
+011104;Royaume-Uni;Fonctions support;Analyste;H;30 à 39 ans;M114;GBP;39800,0;1,0;Actif;18/11/2026
+077518;France;Financements;MD;H;50 ans et plus;M020;EUR;214800,0;1,0;Actif;10/11/2026
+046469;France;Fonctions support;Associé;F;Moins de 30 ans;M031;EUR;52600,0;1,0;Actif;04/11/2026
+035032;France;Fonctions support;VP;H;40 à 49 ans;M032;EUR;89700,0;1,0;Actif;23/04/2026
+052326;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M121;GBP;124300,0;1,0;Actif;11/04/2026
+081825;Japon;Risques et conformité;VP;F;30 à 39 ans;M098;JPY;15130000,0;1,0;Actif;24/05/2026
+050580;France;Risques et conformité;VP;H;30 à 39 ans;M082;EUR;90600,0;1,0;Actif;03/01/2026
+074956;Royaume-Uni;Risques et conformité;Analyste;F;30 à 39 ans;M131;GBP;52700,0;1,0;Actif;15/02/2026
+061665;Japon;Marchés;Analyste;H;Moins de 30 ans;M094;JPY;9420000,0;1,0;Actif;01/06/2026
+032087;Japon;Marchés;Associé;H;30 à 39 ans;M095;JPY;12690000,0;1,0;Actif;10/06/2026
+020327;Japon;Fonctions support;Analyste;F;30 à 39 ans;M092;JPY;7110000,0;1,0;Actif;05/09/2026
+004941;Japon;Fonctions support;Analyste;H;50 ans et plus;M091;JPY;6820000,0;1,0;Actif;04/02/2026
+069094;Japon;Risques et conformité;Associé;F;30 à 39 ans;M100;JPY;8850000,0;1,0;Actif;13/05/2026
+003417;France;Fonctions support;Associé;H;30 à 39 ans;M026;EUR;62900,0;1,0;Actif;02/08/2026
+078987;France;Fonctions support;Analyste;H;Moins de 30 ans;M042;EUR;48300,0;1,0;Actif;04/10/2026
+016537;Royaume-Uni;Risques et conformité;Associé;H;40 à 49 ans;M127;GBP;75300,0;1,0;Actif;22/07/2026
+078847;France;Risques et conformité;Directeur;F;40 à 49 ans;M079;EUR;139600,0;1,0;Actif;13/02/2026
+032197;Singapour;Risques et conformité;Analyste;H;Moins de 30 ans;M150;SGD;66600,0;1,0;Actif;07/05/2026
+038657;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M124;GBP;112200,0;1,0;Actif;10/05/2026
+089098;France;Financements;Directeur;H;40 à 49 ans;M023;EUR;136400,0;1,0;Sorti;15/06/2026
+084376;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M162;USD;83600,0;1,0;Actif;17/08/2026
+082143;France;Financements;Directeur;H;40 à 49 ans;M012;EUR;142300,0;1,0;Actif;15/01/2026
+076593;Singapour;Financements;Associé;F;30 à 39 ans;M138;SGD;139100,0;1,0;Actif;17/10/2026
+062857;États-Unis;Marchés;Analyste;H;Moins de 30 ans;M167;USD;102900,0;1,0;Actif;08/01/2026
+089483;France;Marchés;VP;H;30 à 39 ans;M057;EUR;117500,0;1,0;Actif;10/11/2026
+007945;Japon;Fonctions support;Associé;F;30 à 39 ans;M091;JPY;8960000,0;0,8;Actif;12/05/2026
+089024;France;Financements;Directeur;H;40 à 49 ans;M006;EUR;156900,0;1,0;Actif;03/11/2026
+045014;Japon;Marchés;Directeur;H;30 à 39 ans;M094;JPY;23300000,0;1,0;Actif;23/03/2026
+031673;France;Fonctions support;Associé;H;30 à 39 ans;M045;EUR;65100,0;1,0;Actif;20/05/2026
+052926;Singapour;Fonctions support;Analyste;F;Moins de 30 ans;M140;SGD;72200,0;1,0;Actif;08/06/2026
+032328;Japon;Marchés;Directeur;H;40 à 49 ans;M097;JPY;23800000,0;1,0;Actif;25/07/2026
+085721;Royaume-Uni;Financements;MD;H;40 à 49 ans;M104;GBP;231500,0;1,0;Actif;05/08/2026
+067900;Royaume-Uni;Financements;Associé;H;40 à 49 ans;M107;GBP;71000,0;1,0;Actif;28/09/2026
+086820;États-Unis;Financements;VP;H;40 à 49 ans;M153;USD;201300,0;1,0;Actif;25/04/2026
+026833;Royaume-Uni;Fonctions support;VP;H;30 à 39 ans;M112;GBP;83100,0;1,0;Actif;01/02/2026
+008304;France;Marchés;Analyste;H;Moins de 30 ans;M052;EUR;53400,0;1,0;Actif;24/04/2026
+074212;France;Fonctions support;Analyste;F;Moins de 30 ans;M038;EUR;44900,0;1,0;Actif;20/01/2026
+049325;Singapour;Financements;Associé;H;30 à 39 ans;M135;SGD;137900,0;1,0;Actif;09/02/2026
+050170;États-Unis;Risques et conformité;VP;F;40 à 49 ans;M177;USD;160300,0;1,0;Actif;09/11/2026
+016283;Japon;Financements;Associé;H;30 à 39 ans;M089;JPY;11840000,0;1,0;Actif;28/09/2026
+004117;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M115;GBP;43400,0;1,0;Actif;27/01/2026
+049951;Japon;Fonctions support;Associé;F;Moins de 30 ans;M093;JPY;10940000,0;1,0;Actif;10/03/2026
+002163;Royaume-Uni;Risques et conformité;Directeur;F;30 à 39 ans;M132;GBP;127200,0;1,0;Actif;16/05/2026
+070819;France;Marchés;Associé;F;Moins de 30 ans;M051;EUR;68200,0;1,0;Actif;20/04/2026
+047590;États-Unis;Risques et conformité;VP;F;30 à 39 ans;M176;USD;163100,0;1,0;Actif;20/06/2026
+036643;France;Risques et conformité;Associé;F;30 à 39 ans;M075;EUR;64100,0;1,0;Actif;25/09/2026
+043215;France;Risques et conformité;Analyste;F;Moins de 30 ans;M085;EUR;49300,0;1,0;Actif;03/09/2026
+081055;France;Risques et conformité;Directeur;H;40 à 49 ans;M086;EUR;136300,0;1,0;Sorti;26/07/2026
+040416;France;Fonctions support;Directeur;H;40 à 49 ans;M030;EUR;124500,0;1,0;Actif;10/01/2026
+076992;France;Financements;Analyste;F;Moins de 30 ans;M013;EUR;43740,0;0,9;Actif;26/11/2026
+098158;France;Marchés;VP;H;40 à 49 ans;M049;EUR;106700,0;1,0;Actif;14/07/2026
+062971;France;Marchés;Analyste;H;Moins de 30 ans;M051;EUR;56300,0;1,0;Actif;01/08/2026
+038577;Royaume-Uni;Fonctions support;VP;H;Moins de 30 ans;M111;GBP;75800,0;1,0;Actif;04/11/2026
+059368;États-Unis;Marchés;Directeur;H;40 à 49 ans;M167;USD;262600,0;1,0;Actif;20/04/2026
+013778;États-Unis;Fonctions support;Directeur;F;40 à 49 ans;M165;USD;213500,0;1,0;Actif;21/05/2026
+063484;France;Financements;VP;H;30 à 39 ans;M003;EUR;101800,0;1,0;Actif;22/05/2026
+095970;Japon;Fonctions support;VP;H;30 à 39 ans;M091;JPY;13560000,0;1,0;Actif;07/04/2026
+033326;États-Unis;Risques et conformité;MD;H;40 à 49 ans;M177;USD;288100,0;1,0;Actif;14/04/2026
+016821;France;Financements;Analyste;H;Moins de 30 ans;M005;EUR;45700,0;1,0;Actif;07/01/2026
+087804;France;Risques et conformité;VP;H;40 à 49 ans;M082;EUR;99100,0;1,0;Actif;18/04/2026
+009915;France;Marchés;Associé;H;30 à 39 ans;M050;EUR;69700,0;1,0;Actif;30/10/2026
+031201;France;Fonctions support;Associé;H;30 à 39 ans;M046;EUR;62500,0;1,0;Actif;28/01/2026
+013802;Japon;Financements;Analyste;F;30 à 39 ans;M087;JPY;8800000,0;1,0;Actif;03/09/2026
+026442;France;Risques et conformité;Analyste;H;Moins de 30 ans;M073;EUR;45600,0;1,0;Actif;05/10/2026
+053026;France;Financements;VP;F;30 à 39 ans;M007;EUR;100350,0;0,9;Actif;18/11/2026
+098680;Singapour;Marchés;VP;F;30 à 39 ans;M149;SGD;176500,0;1,0;Actif;03/01/2026
+067847;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M115;GBP;80200,0;1,0;Actif;30/04/2026
+086406;France;Marchés;Analyste;H;Moins de 30 ans;M051;EUR;58800,0;1,0;Actif;03/10/2026
+018262;États-Unis;Marchés;Analyste;H;Moins de 30 ans;M167;USD;91900,0;1,0;Actif;17/01/2026
+049511;Royaume-Uni;Financements;Directeur;F;50 ans et plus;M105;GBP;142900,0;1,0;Actif;12/03/2026
+018069;États-Unis;Risques et conformité;Associé;H;Moins de 30 ans;M176;USD;115200,0;1,0;Actif;08/09/2026
+002029;France;Risques et conformité;Analyste;H;Moins de 30 ans;M068;EUR;52200,0;1,0;Actif;06/10/2026
+098979;France;Fonctions support;Associé;F;30 à 39 ans;M039;EUR;59900,0;1,0;Actif;27/08/2026
+010795;France;Fonctions support;Associé;F;30 à 39 ans;M035;EUR;61400,0;1,0;Actif;05/04/2026
+047841;France;Financements;Directeur;F;40 à 49 ans;M019;EUR;138600,0;1,0;Actif;08/07/2026
+017467;France;Financements;VP;H;30 à 39 ans;M006;EUR;104500,0;1,0;Actif;07/09/2026
+047880;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M105;GBP;48300,0;1,0;Actif;23/03/2026
+070860;France;Financements;Associé;F;30 à 39 ans;M019;EUR;67500,0;1,0;Actif;11/06/2026
+057313;France;Marchés;VP;H;50 ans et plus;M056;EUR;127200,0;1,0;Actif;10/09/2026
+018347;France;Risques et conformité;VP;H;40 à 49 ans;M081;EUR;87900,0;1,0;Actif;11/05/2026
+099081;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M112;GBP;47520,0;0,9;Actif;16/05/2026
+092942;Singapour;Fonctions support;VP;H;40 à 49 ans;M140;SGD;158100,0;1,0;Actif;27/09/2026
+030871;France;Financements;Directeur;F;40 à 49 ans;M012;EUR;153600,0;1,0;Actif;18/06/2026
+040442;Royaume-Uni;Fonctions support;VP;H;30 à 39 ans;M117;GBP;92200,0;1,0;Actif;24/01/2026
+033003;France;Financements;Associé;F;40 à 49 ans;M017;EUR;69000,0;1,0;Actif;30/09/2026
+037415;Royaume-Uni;Risques et conformité;Analyste;F;30 à 39 ans;M132;GBP;39200,0;1,0;Actif;08/01/2026
+005174;Japon;Financements;Associé;H;30 à 39 ans;M087;JPY;10030000,0;1,0;Actif;27/06/2026
+094171;France;Fonctions support;Associé;H;30 à 39 ans;M037;EUR;59900,0;1,0;Actif;02/01/2026
+096838;États-Unis;Marchés;Directeur;H;50 ans et plus;M171;USD;248300,0;1,0;Actif;25/01/2026
+006309;Royaume-Uni;Risques et conformité;Associé;H;30 à 39 ans;M131;GBP;61110,0;0,9;Actif;23/05/2026
+054884;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M128;GBP;37760,0;0,8;Actif;17/08/2026
+063999;France;Fonctions support;Associé;F;Moins de 30 ans;M039;EUR;65000,0;1,0;Actif;09/01/2026
+035477;France;Marchés;Associé;F;30 à 39 ans;M053;EUR;83800,0;1,0;Actif;25/01/2026
+031629;France;Risques et conformité;VP;F;40 à 49 ans;M072;EUR;83500,0;1,0;Actif;26/08/2026
+011936;États-Unis;Risques et conformité;Directeur;F;50 ans et plus;M177;USD;212800,0;1,0;Actif;30/04/2026
+019257;États-Unis;Financements;VP;F;Moins de 30 ans;M154;USD;169800,0;1,0;Actif;12/09/2026
+075188;France;Marchés;Associé;H;Moins de 30 ans;M059;EUR;76100,0;1,0;Actif;15/04/2026
+058641;France;Risques et conformité;VP;H;Moins de 30 ans;M068;EUR;101700,0;1,0;Actif;16/11/2026
+088246;France;Risques et conformité;Analyste;H;Moins de 30 ans;M076;EUR;48000,0;1,0;Actif;04/03/2026
+060999;États-Unis;Marchés;VP;H;30 à 39 ans;M168;USD;203300,0;1,0;Actif;10/07/2026
+044089;France;Risques et conformité;MD;F;50 ans et plus;M081;EUR;210600,0;1,0;Actif;29/08/2026
+045206;France;Financements;Associé;H;Moins de 30 ans;M021;EUR;72000,0;1,0;Actif;26/02/2026
+084826;Singapour;Financements;Associé;H;Moins de 30 ans;M139;SGD;122500,0;1,0;Actif;20/03/2026
+046321;France;Risques et conformité;Associé;H;30 à 39 ans;M070;EUR;68800,0;1,0;Actif;21/01/2026
+075481;France;Financements;Analyste;H;Moins de 30 ans;M016;EUR;50000,0;1,0;Actif;02/09/2026
+027052;France;Financements;MD;H;50 ans et plus;M007;EUR;219200,0;1,0;Actif;20/04/2026
+084423;France;Risques et conformité;VP;H;30 à 39 ans;M074;EUR;96200,0;1,0;Actif;16/07/2026
+043158;France;Marchés;Directeur;H;40 à 49 ans;M057;EUR;146400,0;1,0;Actif;15/11/2026
+004231;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M122;GBP;74400,0;1,0;Actif;29/04/2026
+046590;France;Financements;Associé;F;40 à 49 ans;M005;EUR;68600,0;1,0;Actif;22/11/2026
+076473;Royaume-Uni;Fonctions support;VP;H;30 à 39 ans;M114;GBP;91300,0;1,0;Actif;06/01/2026
+017155;France;Financements;Analyste;F;Moins de 30 ans;M015;EUR;47500,0;1,0;Actif;02/06/2026
+079772;États-Unis;Fonctions support;Directeur;F;40 à 49 ans;M163;USD;203900,0;1,0;Actif;08/06/2026
+040382;France;Fonctions support;Associé;F;40 à 49 ans;M045;EUR;46400,0;0,8;Actif;10/10/2026
+017610;Japon;Financements;Associé;F;30 à 39 ans;M087;JPY;12150000,0;1,0;Actif;15/10/2026
+096863;États-Unis;Marchés;Analyste;H;30 à 39 ans;M168;USD;95400,0;1,0;Actif;01/08/2026
+090550;Singapour;Fonctions support;Associé;H;Moins de 30 ans;M143;SGD;98300,0;1,0;Actif;16/09/2026
+034113;France;Financements;Directeur;H;50 ans et plus;M011;EUR;143900,0;1,0;Actif;16/04/2026
+053056;États-Unis;Financements;Directeur;F;40 à 49 ans;M153;USD;199100,0;1,0;Actif;12/02/2026
+037987;Japon;Risques et conformité;Analyste;F;Moins de 30 ans;M099;JPY;6820000,0;1,0;Actif;25/05/2026
+033965;Singapour;Marchés;Directeur;H;50 ans et plus;M147;SGD;263000,0;1,0;Actif;09/06/2026
+073553;France;Risques et conformité;VP;H;30 à 39 ans;M084;EUR;94000,0;1,0;Actif;24/07/2026
+008522;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M112;GBP;38400,0;1,0;Actif;08/01/2026
+057611;Royaume-Uni;Financements;VP;H;40 à 49 ans;M103;GBP;116600,0;1,0;Actif;18/06/2026
+021241;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M122;GBP;115000,0;1,0;Actif;07/07/2026
+059049;États-Unis;Fonctions support;VP;H;30 à 39 ans;M165;USD;160000,0;1,0;Actif;10/05/2026
+048821;France;Financements;VP;H;30 à 39 ans;M009;EUR;105500,0;1,0;Actif;29/06/2026
+071054;États-Unis;Risques et conformité;VP;H;40 à 49 ans;M173;USD;168700,0;1,0;Actif;27/05/2026
+073498;États-Unis;Marchés;VP;F;30 à 39 ans;M167;USD;174300,0;1,0;Actif;05/08/2026
+041180;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M161;USD;78200,0;1,0;Actif;04/09/2026
+049695;Royaume-Uni;Financements;Directeur;F;40 à 49 ans;M107;GBP;135500,0;1,0;Actif;23/07/2026
+037595;Royaume-Uni;Financements;VP;H;30 à 39 ans;M106;GBP;105200,0;1,0;Actif;17/01/2026
+091776;France;Fonctions support;VP;H;30 à 39 ans;M025;EUR;86600,0;1,0;Actif;16/09/2026
+072715;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M127;GBP;93400,0;1,0;Actif;16/03/2026
+007068;France;Risques et conformité;Analyste;F;30 à 39 ans;M073;EUR;41900,0;1,0;Actif;14/04/2026
+026003;Royaume-Uni;Risques et conformité;Directeur;F;50 ans et plus;M129;GBP;132600,0;1,0;Actif;08/08/2026
+086344;États-Unis;Fonctions support;Analyste;H;30 à 39 ans;M165;USD;87000,0;1,0;Actif;31/08/2026
+015451;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M130;GBP;93300,0;1,0;Actif;21/11/2026
+018487;France;Financements;Associé;H;30 à 39 ans;M011;EUR;68600,0;1,0;Actif;22/11/2026
+092888;France;Risques et conformité;Analyste;F;Moins de 30 ans;M082;EUR;54100,0;1,0;Actif;29/04/2026
+058137;Royaume-Uni;Financements;Directeur;F;50 ans et plus;M104;GBP;175000,0;1,0;Actif;13/01/2026
+020426;France;Financements;Directeur;H;40 à 49 ans;M014;EUR;146100,0;1,0;Actif;26/04/2026
+011927;Singapour;Marchés;Associé;H;30 à 39 ans;M147;SGD;141500,0;1,0;Actif;31/05/2026
+076258;France;Fonctions support;Analyste;H;Moins de 30 ans;M031;EUR;48300,0;1,0;Actif;20/05/2026
+096868;États-Unis;Fonctions support;Directeur;F;50 ans et plus;M165;USD;178600,0;1,0;Actif;16/04/2026
+054390;France;Risques et conformité;Associé;H;30 à 39 ans;M073;EUR;55500,0;1,0;Actif;11/09/2026
+013058;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M115;GBP;66800,0;1,0;Actif;12/09/2026
+075158;France;Marchés;Analyste;H;Moins de 30 ans;M057;EUR;58600,0;1,0;Actif;25/03/2026
+021987;États-Unis;Financements;Directeur;F;50 ans et plus;M157;USD;234900,0;1,0;Actif;13/05/2026
+074298;France;Financements;Analyste;F;Moins de 30 ans;M004;EUR;56100,0;1,0;Actif;25/10/2026
+064037;France;Fonctions support;VP;F;Moins de 30 ans;M041;EUR;97500,0;1,0;Actif;23/07/2026
+018484;Royaume-Uni;Financements;Analyste;H;30 à 39 ans;M103;GBP;53800,0;1,0;Actif;24/01/2026
+040167;France;Financements;Associé;F;30 à 39 ans;M019;EUR;65500,0;1,0;Actif;18/09/2026
+075221;France;Fonctions support;VP;F;30 à 39 ans;M033;EUR;91900,0;1,0;Actif;09/07/2026
+070785;Japon;Financements;VP;H;40 à 49 ans;M089;JPY;15190000,0;1,0;Actif;09/06/2026
+031303;France;Marchés;VP;F;40 à 49 ans;M053;EUR;87600,0;1,0;Actif;06/10/2026
+030738;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M120;GBP;87700,0;1,0;Actif;29/07/2026
+076577;États-Unis;Financements;Analyste;H;Moins de 30 ans;M155;USD;104700,0;1,0;Actif;29/07/2026
+053385;Japon;Financements;Analyste;F;Moins de 30 ans;M090;JPY;7660000,0;1,0;Actif;12/09/2026
+023138;Royaume-Uni;Fonctions support;Associé;H;Moins de 30 ans;M110;GBP;53700,0;1,0;Actif;28/09/2026
+067730;France;Financements;Associé;H;30 à 39 ans;M019;EUR;74700,0;1,0;Actif;20/03/2026
+022662;France;Financements;Associé;H;30 à 39 ans;M020;EUR;67100,0;1,0;Actif;16/10/2026
+050375;France;Fonctions support;Associé;F;30 à 39 ans;M028;EUR;60500,0;1,0;Actif;20/09/2026
+066064;France;Fonctions support;Associé;H;40 à 49 ans;M044;EUR;52700,0;1,0;Actif;28/02/2026
+081065;Royaume-Uni;Risques et conformité;Analyste;H;30 à 39 ans;M128;GBP;43600,0;1,0;Actif;02/09/2026
+054882;France;Risques et conformité;Associé;H;Moins de 30 ans;M069;EUR;71400,0;1,0;Actif;25/02/2026
+038646;Singapour;Fonctions support;MD;H;40 à 49 ans;M140;SGD;334900,0;1,0;Actif;26/10/2026
+020045;France;Fonctions support;Directeur;F;40 à 49 ans;M047;EUR;97700,0;1,0;Actif;11/10/2026
+035311;Singapour;Financements;Analyste;F;Moins de 30 ans;M136;SGD;88500,0;1,0;Actif;22/10/2026
+059091;France;Risques et conformité;Associé;H;30 à 39 ans;M073;EUR;62100,0;1,0;Actif;16/02/2026
+013658;France;Financements;Associé;H;Moins de 30 ans;M008;EUR;73400,0;1,0;Actif;07/10/2026
+060666;États-Unis;Marchés;VP;H;30 à 39 ans;M171;USD;205500,0;1,0;Actif;05/04/2026
+030266;France;Financements;VP;F;30 à 39 ans;M017;EUR;88000,0;1,0;Actif;03/11/2026
+005923;France;Marchés;VP;H;40 à 49 ans;M061;EUR;110400,0;1,0;Actif;11/08/2026
+089588;France;Marchés;Associé;F;Moins de 30 ans;M057;EUR;80000,0;1,0;Actif;01/08/2026
+093648;États-Unis;Financements;Analyste;F;Moins de 30 ans;M153;USD;99300,0;1,0;Actif;02/11/2026
+097281;France;Risques et conformité;Analyste;F;Moins de 30 ans;M073;EUR;40600,0;1,0;Actif;25/07/2026
+047699;France;Fonctions support;Analyste;F;Moins de 30 ans;M037;EUR;49700,0;1,0;Actif;16/06/2026
+027654;France;Fonctions support;Analyste;F;Moins de 30 ans;M025;EUR;34720,0;0,8;Actif;28/02/2026
+031576;France;Fonctions support;Associé;H;30 à 39 ans;M033;EUR;60900,0;1,0;Actif;13/09/2026
+006615;Royaume-Uni;Fonctions support;Directeur;F;50 ans et plus;M113;GBP;120600,0;1,0;Actif;22/08/2026
+053635;France;Financements;Directeur;H;40 à 49 ans;M016;EUR;141900,0;1,0;Actif;10/01/2026
+001844;États-Unis;Risques et conformité;Analyste;F;30 à 39 ans;M173;USD;82170,0;0,9;Actif;09/05/2026
+039900;France;Financements;Analyste;F;30 à 39 ans;M015;EUR;51000,0;1,0;Actif;24/08/2026
+094696;France;Financements;VP;F;40 à 49 ans;M015;EUR;93500,0;1,0;Actif;03/06/2026
+092350;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M102;GBP;68800,0;1,0;Actif;14/04/2026
+046589;Singapour;Fonctions support;Directeur;F;40 à 49 ans;M142;SGD;211300,0;1,0;Actif;07/02/2026
+049514;France;Financements;VP;H;40 à 49 ans;M009;EUR;84500,0;1,0;Actif;30/08/2026
+053288;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M132;GBP;46500,0;1,0;Actif;17/03/2026
+008312;États-Unis;Risques et conformité;VP;F;30 à 39 ans;M175;USD;140700,0;1,0;Actif;23/07/2026
+022226;France;Financements;Associé;F;30 à 39 ans;M004;EUR;70300,0;1,0;Actif;05/06/2026
+058920;Japon;Marchés;VP;H;40 à 49 ans;M096;JPY;20910000,0;1,0;Actif;22/10/2026
+024994;États-Unis;Risques et conformité;VP;F;50 ans et plus;M173;USD;156500,0;1,0;Actif;04/07/2026
+017825;États-Unis;Financements;Directeur;H;40 à 49 ans;M154;USD;265400,0;1,0;Actif;16/07/2026
+035299;Royaume-Uni;Financements;VP;H;30 à 39 ans;M107;GBP;108000,0;1,0;Actif;28/03/2026
+049324;États-Unis;Risques et conformité;MD;F;40 à 49 ans;M176;USD;302200,0;1,0;Actif;30/06/2026
+073518;France;Risques et conformité;Associé;F;Moins de 30 ans;M068;EUR;61800,0;1,0;Actif;07/07/2026
+076043;États-Unis;Financements;Associé;F;30 à 39 ans;M153;USD;96960,0;0,8;Actif;02/11/2026
+034020;France;Fonctions support;Associé;F;40 à 49 ans;M034;EUR;59700,0;1,0;Actif;04/08/2026
+052180;Japon;Financements;Analyste;H;30 à 39 ans;M088;JPY;9520000,0;1,0;Actif;23/01/2026
+024289;France;Fonctions support;Analyste;F;Moins de 30 ans;M031;EUR;45200,0;1,0;Actif;04/01/2026
+064951;France;Fonctions support;Associé;F;30 à 39 ans;M035;EUR;56900,0;1,0;Actif;27/07/2026
+067477;France;Marchés;VP;F;Moins de 30 ans;M053;EUR;103940,0;1,0;Actif;10/09/2025
+091722;Japon;Fonctions support;Associé;H;40 à 49 ans;M091;JPY;9720000,0;1,0;Actif;05/07/2026
+073176;États-Unis;Financements;Directeur;F;40 à 49 ans;M154;USD;236600,0;1,0;Actif;03/06/2026
+071784;Royaume-Uni;Financements;MD;H;50 ans et plus;M102;GBP;228300,0;1,0;Actif;31/08/2026
+077842;Royaume-Uni;Risques et conformité;Directeur;H;50 ans et plus;M132;GBP;168200,0;1,0;Actif;02/08/2026
+061991;Royaume-Uni;Fonctions support;MD;F;40 à 49 ans;M115;GBP;206900,0;1,0;Actif;29/09/2026
+077203;France;Risques et conformité;Associé;F;30 à 39 ans;M085;EUR;63700,0;1,0;Actif;14/03/2026
+044745;Royaume-Uni;Financements;Directeur;H;50 ans et plus;M105;GBP;131500,0;1,0;Actif;04/07/2026
+080482;Singapour;Risques et conformité;Analyste;F;Moins de 30 ans;M150;SGD;72500,0;1,0;Actif;24/07/2026
+063398;États-Unis;Fonctions support;Directeur;F;40 à 49 ans;M164;USD;228200,0;1,0;Actif;21/04/2026
+067843;France;Marchés;Associé;H;40 à 49 ans;M060;EUR;70500,0;1,0;Actif;28/08/2026
+069589;France;Marchés;Associé;H;30 à 39 ans;M058;EUR;82600,0;1,0;Actif;11/02/2026
+086327;Singapour;Fonctions support;VP;H;30 à 39 ans;M144;SGD;155100,0;1,0;Actif;19/04/2026
+028368;France;Financements;MD;H;30 à 39 ans;M006;EUR;228900,0;1,0;Actif;02/08/2026
+054350;France;Fonctions support;MD;F;50 ans et plus;M038;EUR;158600,0;1,0;Actif;24/09/2026
+008084;Singapour;Financements;VP;H;30 à 39 ans;M135;SGD;190400,0;1,0;Actif;29/07/2026
+069548;France;Financements;Associé;H;40 à 49 ans;M017;EUR;72200,0;1,0;Actif;21/07/2026
+082509;France;Fonctions support;Analyste;F;Moins de 30 ans;M037;EUR;36990,0;0,9;Actif;22/08/2026
+002990;Japon;Financements;MD;F;40 à 49 ans;M090;JPY;37580000,0;1,0;Sorti;01/07/2026
+053112;France;Risques et conformité;Analyste;H;Moins de 30 ans;M071;EUR;45700,0;1,0;Actif;17/03/2026
+006208;France;Marchés;Associé;H;Moins de 30 ans;M059;EUR;77400,0;1,0;Actif;04/11/2026
+096616;Singapour;Financements;MD;H;40 à 49 ans;M138;SGD;370200,0;1,0;Actif;13/05/2026
+015014;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M142;SGD;100400,0;1,0;Actif;03/02/2026
+086224;France;Financements;Associé;F;30 à 39 ans;M003;EUR;70900,0;1,0;Actif;12/03/2026
+076213;Royaume-Uni;Risques et conformité;Directeur;F;50 ans et plus;M128;GBP;163900,0;1,0;Actif;11/07/2026
+080545;France;Marchés;Associé;H;Moins de 30 ans;M052;EUR;72000,0;1,0;Actif;01/10/2026
+017070;France;Marchés;VP;F;30 à 39 ans;M054;EUR;102600,0;1,0;Actif;16/03/2026
+077797;France;Financements;Analyste;F;Moins de 30 ans;M009;EUR;52700,0;1,0;Actif;05/08/2026
+007799;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M119;GBP;89700,0;1,0;Actif;16/07/2026
+054145;France;Financements;Associé;F;30 à 39 ans;M022;EUR;67100,0;1,0;Actif;20/06/2026
+067548;États-Unis;Financements;Associé;H;30 à 39 ans;M156;USD;142200,0;1,0;Actif;03/07/2026
+028013;France;Fonctions support;VP;H;30 à 39 ans;M036;EUR;80900,0;1,0;Actif;14/03/2026
+080159;France;Financements;Associé;H;30 à 39 ans;M010;EUR;60408,0;1,0;Actif;15/08/2025
+077635;France;Fonctions support;Analyste;F;Moins de 30 ans;M038;EUR;42900,0;1,0;Actif;26/04/2026
+044541;France;Fonctions support;Associé;F;30 à 39 ans;M039;EUR;50300,0;1,0;Actif;12/10/2026
+044750;France;Fonctions support;Associé;F;30 à 39 ans;M040;EUR;59100,0;1,0;Actif;27/04/2026
+002235;Japon;Risques et conformité;Associé;H;Moins de 30 ans;M100;JPY;9560000,0;1,0;Actif;25/08/2026
+013928;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M111;GBP;58000,0;1,0;Actif;27/09/2026
+071691;France;Marchés;VP;F;40 à 49 ans;M057;EUR;104700,0;1,0;Actif;11/08/2026
+042008;États-Unis;Financements;Directeur;H;30 à 39 ans;M159;USD;178880,0;0,8;Sorti;19/01/2026
+068666;États-Unis;Marchés;Associé;F;30 à 39 ans;M172;USD;119000,0;1,0;Sorti;05/02/2026
+025372;Singapour;Marchés;VP;H;Moins de 30 ans;M148;SGD;191900,0;1,0;Actif;01/06/2026
+078607;France;Financements;Analyste;H;30 à 39 ans;M014;EUR;47900,0;1,0;Actif;27/03/2026
+061187;États-Unis;Marchés;Directeur;F;30 à 39 ans;M171;USD;230000,0;1,0;Actif;18/11/2026
+082071;France;Fonctions support;Directeur;H;30 à 39 ans;M024;EUR;123900,0;1,0;Actif;07/07/2026
+085244;France;Financements;VP;F;40 à 49 ans;M016;EUR;98200,0;1,0;Actif;29/04/2026
+046104;France;Fonctions support;VP;H;30 à 39 ans;M028;EUR;94100,0;1,0;Actif;13/08/2026
+095441;France;Financements;MD;H;40 à 49 ans;M001;EUR;221500,0;1,0;Actif;10/11/2026
+061975;France;Risques et conformité;Associé;H;50 ans et plus;M084;EUR;61600,0;1,0;Actif;27/02/2026
+006985;Singapour;Fonctions support;VP;F;30 à 39 ans;M141;SGD;147300,0;1,0;Actif;04/08/2026
+087454;France;Financements;Associé;F;30 à 39 ans;M002;EUR;71800,0;1,0;Actif;20/09/2026
+083680;France;Risques et conformité;Associé;H;Moins de 30 ans;M079;EUR;64900,0;1,0;Actif;23/07/2026
+089836;Royaume-Uni;Financements;VP;H;30 à 39 ans;M105;GBP;107000,0;1,0;Actif;24/06/2026
+012857;États-Unis;Fonctions support;Analyste;H;30 à 39 ans;M161;USD;83900,0;1,0;Actif;04/08/2026
+097069;Royaume-Uni;Marchés;VP;H;40 à 49 ans;M119;GBP;107300,0;1,0;Actif;22/06/2026
+073761;France;Marchés;VP;H;30 à 39 ans;M064;EUR;122000,0;1,0;Sorti;20/10/2026
+062766;Royaume-Uni;Marchés;VP;H;Moins de 30 ans;M123;GBP;110600,0;1,0;Actif;02/04/2026
+004270;Royaume-Uni;Risques et conformité;Analyste;F;30 à 39 ans;M130;GBP;42200,0;1,0;Actif;17/06/2026
+074870;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M116;GBP;35900,0;1,0;Actif;01/08/2026
+058271;France;Fonctions support;Directeur;H;40 à 49 ans;M028;EUR;106400,0;1,0;Actif;03/03/2026
+015624;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M091;JPY;7960000,0;1,0;Actif;15/07/2026
+036014;Royaume-Uni;Risques et conformité;Directeur;H;50 ans et plus;M133;GBP;144400,0;1,0;Sorti;01/10/2026
+096778;Singapour;Risques et conformité;VP;H;30 à 39 ans;M150;SGD;128430,0;0,9;Actif;19/04/2026
+037671;Singapour;Marchés;VP;H;30 à 39 ans;M146;SGD;196600,0;1,0;Actif;06/08/2026
+057698;États-Unis;Marchés;Directeur;F;50 ans et plus;M167;USD;265800,0;1,0;Actif;22/11/2026
+093368;France;Marchés;Directeur;H;40 à 49 ans;M062;EUR;167800,0;1,0;Actif;16/02/2026
+032515;France;Fonctions support;Associé;H;30 à 39 ans;M032;EUR;65900,0;1,0;Actif;28/06/2026
+004303;Royaume-Uni;Financements;Associé;F;30 à 39 ans;M102;GBP;71100,0;1,0;Actif;27/05/2026
+067823;États-Unis;Financements;Analyste;H;30 à 39 ans;M155;USD;109700,0;1,0;Actif;05/09/2026
+099356;France;Financements;Directeur;F;40 à 49 ans;M021;EUR;140800,0;1,0;Actif;04/05/2026
+001868;France;Financements;Associé;H;Moins de 30 ans;M004;EUR;68700,0;1,0;Actif;04/08/2026
+090902;France;Fonctions support;VP;F;40 à 49 ans;M032;EUR;85100,0;1,0;Actif;17/09/2026
+050691;Singapour;Financements;Directeur;H;50 ans et plus;M136;SGD;279500,0;1,0;Actif;05/07/2026
+023470;France;Fonctions support;VP;F;30 à 39 ans;M039;EUR;87900,0;1,0;Actif;25/10/2026
+024224;Singapour;Financements;VP;H;40 à 49 ans;M136;SGD;152400,0;1,0;Actif;06/09/2026
+036105;France;Marchés;Analyste;H;Moins de 30 ans;M060;EUR;55700,0;1,0;Actif;10/01/2026
+030472;États-Unis;Fonctions support;VP;H;40 à 49 ans;M164;USD;157400,0;1,0;Actif;06/08/2026
+079689;France;Risques et conformité;Associé;H;30 à 39 ans;M067;EUR;65600,0;1,0;Actif;08/01/2026
+085528;France;Risques et conformité;Directeur;F;30 à 39 ans;M085;EUR;108180,0;0,9;Actif;06/01/2026
+037627;Japon;Financements;Analyste;F;30 à 39 ans;M090;JPY;6980000,0;1,0;Actif;25/10/2026
+009036;États-Unis;Marchés;VP;H;30 à 39 ans;M172;USD;215600,0;1,0;Actif;18/08/2026
+008948;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M117;GBP;86500,0;1,0;Actif;05/07/2026
+080063;Singapour;Financements;Directeur;H;40 à 49 ans;M135;SGD;242800,0;1,0;Actif;29/04/2026
+058813;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M108;GBP;83800,0;1,0;Actif;21/05/2026
+042224;Singapour;Financements;Associé;F;30 à 39 ans;M138;SGD;113400,0;1,0;Actif;02/05/2026
+002289;Royaume-Uni;Financements;VP;H;30 à 39 ans;M103;GBP;111700,0;1,0;Actif;29/05/2026
+096259;États-Unis;Financements;Associé;F;50 ans et plus;M156;USD;153900,0;1,0;Actif;09/07/2026
+033631;France;Fonctions support;VP;H;30 à 39 ans;M035;EUR;78300,0;1,0;Actif;06/02/2026
+096659;France;Risques et conformité;MD;H;40 à 49 ans;M081;EUR;191300,0;1,0;Actif;02/07/2026
+011721;France;Financements;Directeur;F;50 ans et plus;M023;EUR;149900,0;1,0;Actif;04/11/2026
+017149;France;Fonctions support;VP;F;40 à 49 ans;M031;EUR;100900,0;1,0;Actif;02/06/2026
+028421;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M132;GBP;44000,0;1,0;Actif;27/06/2026
+063909;Royaume-Uni;Financements;MD;H;40 à 49 ans;M105;GBP;198000,0;1,0;Actif;16/03/2026
+044559;France;Marchés;Associé;H;Moins de 30 ans;M059;EUR;87300,0;1,0;Actif;23/03/2026
+003396;Royaume-Uni;Financements;Directeur;H;40 à 49 ans;M108;GBP;155700,0;1,0;Actif;08/10/2026
+002394;États-Unis;Risques et conformité;VP;H;40 à 49 ans;M175;USD;168900,0;1,0;Actif;23/03/2026
+085420;Royaume-Uni;Marchés;Associé;H;40 à 49 ans;M124;GBP;76000,0;1,0;Actif;26/02/2026
+085175;Japon;Marchés;Associé;H;30 à 39 ans;M095;JPY;10370000,0;1,0;Actif;05/03/2026
+085345;France;Marchés;Associé;F;30 à 39 ans;M061;EUR;76200,0;1,0;Actif;19/04/2026
+091134;France;Fonctions support;VP;F;30 à 39 ans;M044;EUR;71820,0;0,9;Actif;01/02/2026
+087107;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M163;USD;77700,0;1,0;Actif;03/01/2026
+095229;France;Fonctions support;Associé;H;30 à 39 ans;M042;EUR;64500,0;1,0;Actif;31/10/2026
+092456;Royaume-Uni;Fonctions support;VP;H;Moins de 30 ans;M118;GBP;97200,0;1,0;Sorti;14/03/2026
+048406;Royaume-Uni;Marchés;VP;F;30 à 39 ans;M119;GBP;102900,0;1,0;Actif;27/05/2026
+074250;France;Risques et conformité;Analyste;F;Moins de 30 ans;M078;EUR;38320,0;0,8;Actif;01/02/2026
+001460;France;Financements;VP;H;50 ans et plus;M001;EUR;100900,0;1,0;Actif;09/03/2026
+018794;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M123;GBP;59300,0;1,0;Actif;09/10/2026
+044886;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M106;GBP;80800,0;1,0;Actif;25/01/2026
+093630;États-Unis;Marchés;Directeur;H;30 à 39 ans;M170;USD;285100,0;1,0;Actif;04/09/2026
+046633;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M098;JPY;7450000,0;1,0;Actif;09/09/2026
+003789;Japon;Financements;Associé;F;30 à 39 ans;M087;JPY;10910000,0;1,0;Actif;08/06/2026
+006456;France;Financements;Associé;H;30 à 39 ans;M013;EUR;61900,0;1,0;Actif;21/11/2026
+003932;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M098;JPY;7770000,0;1,0;Actif;23/08/2026
+032534;France;Financements;Analyste;H;Moins de 30 ans;M022;EUR;51800,0;1,0;Actif;29/08/2026
+032324;France;Marchés;MD;H;30 à 39 ans;M059;EUR;22950,0;1,0;Actif;27/06/2026
+019395;Singapour;Fonctions support;MD;F;40 à 49 ans;M143;SGD;322500,0;1,0;Actif;18/11/2026
+058394;France;Risques et conformité;Analyste;F;Moins de 30 ans;M078;EUR;47600,0;1,0;Actif;26/04/2026
+072368;Royaume-Uni;Risques et conformité;MD;H;50 ans et plus;M129;GBP;211800,0;1,0;Actif;15/02/2026
+016940;États-Unis;Financements;Associé;F;Moins de 30 ans;M158;USD;135100,0;1,0;Actif;21/04/2026
+068156;Japon;Risques et conformité;Associé;H;30 à 39 ans;M099;JPY;9690000,0;1,0;Actif;22/02/2026
+082198;Singapour;Financements;Associé;F;30 à 39 ans;M134;SGD;112100,0;1,0;Actif;07/09/2026
+073906;France;Fonctions support;MD;H;40 à 49 ans;M037;EUR;197500,0;1,0;Actif;03/10/2026
+016440;France;Fonctions support;Associé;F;Moins de 30 ans;M046;EUR;59800,0;1,0;Actif;09/05/2026
+050285;Royaume-Uni;Financements;Associé;F;40 à 49 ans;M106;GBP;76100,0;1,0;Actif;11/06/2026
+030047;France;Fonctions support;Analyste;H;Moins de 30 ans;M044;EUR;46900,0;1,0;Actif;08/02/2026
+095654;France;Fonctions support;Directeur;F;40 à 49 ans;M037;EUR;124800,0;1,0;Actif;13/03/2026
+087123;France;Marchés;VP;H;50 ans et plus;M055;EUR;98900,0;1,0;Actif;27/10/2026
+055763;France;Marchés;Analyste;F;Moins de 30 ans;M052;EUR;53370,0;0,9;Actif;31/03/2026
+056109;Singapour;Marchés;Analyste;F;Moins de 30 ans;M149;SGD;84400,0;1,0;Actif;23/08/2026
+087379;France;Marchés;Associé;H;30 à 39 ans;M052;EUR;74300,0;1,0;Actif;16/03/2026
+085954;États-Unis;Financements;Associé;H;Moins de 30 ans;M156;USD;135400,0;1,0;Actif;25/05/2026
+067137;Royaume-Uni;Marchés;Directeur;H;40 à 49 ans;M119;GBP;179200,0;1,0;Actif;03/02/2026
+090581;France;Financements;Analyste;H;30 à 39 ans;M009;EUR;49600,0;1,0;Actif;19/01/2026
+072150;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M125;GBP;76700,0;1,0;Actif;06/08/2026
+096053;France;Marchés;VP;H;30 à 39 ans;M051;EUR;119900,0;1,0;Actif;07/09/2026
+013947;Japon;Financements;Analyste;F;Moins de 30 ans;M089;JPY;7070000,0;1,0;Actif;29/05/2026
+070772;Singapour;Marchés;Associé;H;Moins de 30 ans;M147;SGD;144800,0;1,0;Actif;24/05/2026
+085265;États-Unis;Fonctions support;VP;H;40 à 49 ans;M160;USD;150200,0;1,0;Actif;03/06/2026
+086724;Singapour;Financements;Analyste;H;30 à 39 ans;M137;SGD;88900,0;1,0;Actif;11/03/2026
+063536;Singapour;Fonctions support;Associé;H;Moins de 30 ans;M141;SGD;103700,0;1,0;Actif;15/10/2026
+085120;France;Financements;Associé;H;30 à 39 ans;M012;EUR;73100,0;1,0;Actif;09/09/2026
+064969;France;Marchés;Directeur;H;40 à 49 ans;M052;EUR;146000,0;1,0;Actif;27/03/2026
+021716;France;Financements;VP;F;50 ans et plus;M020;EUR;110100,0;1,0;Actif;25/11/2026
+020113;France;Marchés;Analyste;H;30 à 39 ans;M054;EUR;59000,0;1,0;Actif;02/04/2026
+009203;Royaume-Uni;Financements;VP;H;30 à 39 ans;M105;GBP;110300,0;1,0;Actif;10/01/2026
+061674;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M111;GBP;52000,0;1,0;Actif;21/11/2026
+008098;France;Marchés;Analyste;F;Moins de 30 ans;M059;EUR;53200,0;1,0;Actif;25/06/2026
+089235;Japon;Risques et conformité;Directeur;H;50 ans et plus;M100;JPY;23170000,0;1,0;Actif;17/07/2026
+087305;France;Fonctions support;Analyste;F;Moins de 30 ans;M028;EUR;42800,0;1,0;Actif;19/04/2026
+006286;Royaume-Uni;Risques et conformité;Analyste;H;Moins de 30 ans;M130;GBP;47500,0;1,0;Actif;08/02/2026
+007419;France;Financements;Analyste;F;Moins de 30 ans;M016;EUR;59500,0;1,0;Actif;06/01/2026
+060311;France;Marchés;Associé;H;Moins de 30 ans;M058;EUR;69900,0;1,0;Actif;17/03/2026
+060690;Japon;Risques et conformité;Directeur;H;40 à 49 ans;M099;JPY;21780000,0;1,0;Actif;18/08/2026
+069569;France;Financements;VP;F;30 à 39 ans;M009;EUR;87900,0;1,0;Actif;08/06/2026
+008451;France;Financements;Directeur;F;40 à 49 ans;M001;EUR;149400,0;1,0;Actif;26/08/2026
+043750;France;Fonctions support;Directeur;H;50 ans et plus;M044;EUR;112100,0;1,0;Actif;29/06/2026
+099215;France;Risques et conformité;Associé;F;Moins de 30 ans;M085;EUR;62800,0;1,0;Actif;29/09/2026
+022236;États-Unis;Fonctions support;Associé;H;Moins de 30 ans;M165;USD;125800,0;1,0;Actif;14/05/2026
+053647;France;Financements;Analyste;H;Moins de 30 ans;M022;EUR;46600,0;1,0;Actif;07/03/2026
+045331;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M119;GBP;54900,0;1,0;Actif;14/08/2026
+074419;Royaume-Uni;Financements;Analyste;F;Moins de 30 ans;M101;GBP;53900,0;1,0;Actif;12/09/2026
+008610;Royaume-Uni;Financements;Associé;F;40 à 49 ans;M104;GBP;79700,0;1,0;Actif;08/01/2026
+087290;Royaume-Uni;Risques et conformité;Analyste;F;30 à 39 ans;M130;GBP;48100,0;1,0;Actif;25/08/2026
+005374;Royaume-Uni;Marchés;Directeur;H;50 ans et plus;M120;GBP;175600,0;1,0;Actif;27/06/2026
+050312;France;Risques et conformité;VP;H;40 à 49 ans;M077;EUR;84700,0;1,0;Actif;29/03/2026
+098498;France;Marchés;Directeur;H;40 à 49 ans;M055;EUR;152500,0;1,0;Actif;05/04/2026
+039927;France;Marchés;Analyste;F;Moins de 30 ans;M058;EUR;60800,0;1,0;Actif;20/05/2026
+058938;Japon;Financements;Associé;H;Moins de 30 ans;M089;JPY;12840000,0;1,0;Actif;04/09/2026
+026918;Japon;Risques et conformité;Directeur;F;50 ans et plus;M100;JPY;18670000,0;1,0;Actif;01/11/2026
+063974;France;Fonctions support;Analyste;H;Moins de 30 ans;M025;EUR;42200,0;1,0;Actif;03/05/2026
+094290;France;Risques et conformité;Analyste;H;30 à 39 ans;M077;EUR;55000,0;1,0;Actif;11/04/2026
+030446;France;Fonctions support;Associé;H;30 à 39 ans;M034;EUR;61200,0;1,0;Actif;09/09/2026
+075224;Singapour;Financements;VP;H;40 à 49 ans;M137;SGD;166600,0;1,0;Actif;22/11/2026
+090078;France;Financements;MD;H;50 ans et plus;M016;EUR;238200,0;1,0;Actif;22/11/2026
+063397;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M102;GBP;51600,0;1,0;Actif;03/06/2026
+021305;Japon;Risques et conformité;Associé;F;Moins de 30 ans;M099;JPY;11210000,0;1,0;Actif;02/03/2026
+036807;Singapour;Marchés;Analyste;H;Moins de 30 ans;M146;SGD;86500,0;1,0;Actif;30/03/2026
+062505;France;Marchés;VP;H;30 à 39 ans;M058;EUR;105800,0;1,0;Actif;27/10/2026
+050535;Singapour;Marchés;Associé;H;30 à 39 ans;M147;SGD;113700,0;1,0;Actif;18/03/2026
+008856;Singapour;Fonctions support;Associé;F;40 à 49 ans;M141;SGD;106000,0;1,0;Actif;16/09/2026
+086007;États-Unis;Financements;Analyste;H;Moins de 30 ans;M158;USD;93300,0;1,0;Actif;04/08/2026
+047900;États-Unis;Financements;Associé;F;30 à 39 ans;M158;USD;128100,0;1,0;Actif;28/09/2026
+038707;France;Fonctions support;Analyste;F;30 à 39 ans;M033;EUR;41300,0;1,0;Actif;29/03/2026
+033536;France;Financements;Associé;H;30 à 39 ans;M016;EUR;71100,0;1,0;Actif;03/08/2026
+087701;France;Marchés;Analyste;F;30 à 39 ans;M056;EUR;53200,0;1,0;Actif;19/06/2026
+065149;Japon;Fonctions support;VP;H;40 à 49 ans;M093;JPY;16170000,0;1,0;Actif;28/07/2026
+090507;France;Marchés;Associé;H;30 à 39 ans;M061;EUR;77900,0;1,0;Actif;19/08/2026
+092293;France;Fonctions support;Associé;H;30 à 39 ans;M044;EUR;70400,0;1,0;Actif;24/01/2026
+067266;France;Financements;VP;F;40 à 49 ans;M018;EUR;111200,0;1,0;Actif;09/03/2026
+092995;France;Fonctions support;Analyste;F;Moins de 30 ans;M041;EUR;46000,0;1,0;Actif;05/04/2026
+050618;France;Financements;VP;H;30 à 39 ans;M013;EUR;104900,0;1,0;Actif;16/01/2026
+007795;Royaume-Uni;Risques et conformité;Directeur;H;50 ans et plus;M132;GBP;135900,0;1,0;Actif;10/02/2026
+085985;États-Unis;Marchés;Analyste;F;50 ans et plus;M172;USD;79040,0;0,8;Actif;28/09/2026
+045106;Japon;Fonctions support;Directeur;F;40 à 49 ans;M093;JPY;19530000,0;1,0;Actif;02/08/2026
+048400;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M140;SGD;118700,0;1,0;Actif;03/05/2026
+017528;France;Financements;Directeur;H;40 à 49 ans;M003;EUR;134280,0;0,9;Actif;11/06/2026
+043938;États-Unis;Risques et conformité;Analyste;F;Moins de 30 ans;M175;USD;84800,0;1,0;Actif;06/08/2026
+057675;Royaume-Uni;Fonctions support;MD;H;50 ans et plus;M117;GBP;209100,0;1,0;Actif;19/08/2026
+015885;Royaume-Uni;Risques et conformité;Analyste;H;Moins de 30 ans;M128;GBP;50300,0;1,0;Actif;27/06/2026
+002968;États-Unis;Financements;VP;H;30 à 39 ans;M157;USD;182400,0;1,0;Actif;07/11/2026
+088425;Singapour;Risques et conformité;VP;F;40 à 49 ans;M152;SGD;165800,0;1,0;Actif;17/06/2026
+090619;France;Financements;VP;F;40 à 49 ans;M012;EUR;95600,0;1,0;Actif;03/07/2026
+082282;États-Unis;Financements;Directeur;F;50 ans et plus;M153;USD;249000,0;1,0;Actif;11/04/2026
+094193;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M119;GBP;116600,0;1,0;Actif;13/07/2026
+039964;France;Fonctions support;VP;H;30 à 39 ans;M040;EUR;87600,0;1,0;Actif;07/06/2026
+029511;Japon;Fonctions support;Associé;H;30 à 39 ans;M093;JPY;10730000,0;1,0;Actif;29/10/2026
+050423;France;Marchés;Associé;H;50 ans et plus;M053;EUR;730000,0;1,0;Actif;25/10/2026
+029401;France;Marchés;Directeur;H;30 à 39 ans;M061;EUR;167900,0;1,0;Actif;26/10/2026
+031371;États-Unis;Risques et conformité;Associé;H;30 à 39 ans;M175;USD;117300,0;1,0;Actif;12/03/2026
+035893;France;Risques et conformité;VP;F;40 à 49 ans;M066;EUR;95900,0;1,0;Actif;25/09/2026
+004682;France;Marchés;Associé;H;30 à 39 ans;M049;EUR;79100,0;1,0;Actif;30/07/2026
+062441;France;Marchés;VP;H;30 à 39 ans;M054;EUR;97800,0;1,0;Actif;01/10/2026
+021153;France;Fonctions support;Associé;F;30 à 39 ans;M030;EUR;57100,0;1,0;Actif;14/11/2026
+076670;France;Fonctions support;Directeur;F;30 à 39 ans;M034;EUR;129300,0;1,0;Actif;12/04/2026
+047709;Japon;Financements;MD;H;50 ans et plus;M087;JPY;29270000,0;1,0;Actif;30/10/2026
+069287;France;Fonctions support;Associé;F;30 à 39 ans;M029;EUR;61900,0;1,0;Actif;21/07/2026
+030014;Singapour;Financements;VP;F;30 à 39 ans;M135;SGD;171600,0;1,0;Actif;15/05/2026
+095892;Japon;Financements;Directeur;H;50 ans et plus;M089;JPY;23490000,0;1,0;Actif;28/04/2026
+055736;France;Marchés;Directeur;F;40 à 49 ans;M051;EUR;144900,0;1,0;Actif;10/08/2026
+057785;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M120;GBP;51800,0;1,0;Actif;09/09/2026
+083289;Royaume-Uni;Fonctions support;Associé;F;Moins de 30 ans;M112;GBP;67400,0;1,0;Actif;13/03/2026
+088902;États-Unis;Risques et conformité;Associé;F;50 ans et plus;M173;USD;128800,0;1,0;Actif;15/04/2026
+098141;Royaume-Uni;Fonctions support;Analyste;F;Moins de 30 ans;M117;GBP;35600,0;1,0;Actif;17/01/2026
+027951;France;Fonctions support;Analyste;F;Moins de 30 ans;M036;EUR;50600,0;1,0;Actif;03/09/2026
+043268;Singapour;Marchés;MD;F;50 ans et plus;M149;SGD;362300,0;1,0;Actif;04/06/2026
+075366;France;Marchés;Analyste;H;Moins de 30 ans;M049;EUR;57500,0;1,0;Actif;24/01/2026
+097017;Singapour;Fonctions support;Analyste;H;Moins de 30 ans;M142;SGD;75600,0;1,0;Actif;07/11/2026
+010236;États-Unis;Marchés;Directeur;H;40 à 49 ans;M167;USD;281100,0;1,0;Actif;24/08/2026
+041985;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M140;SGD;104100,0;1,0;Actif;09/06/2026
+085835;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M098;JPY;7330000,0;1,0;Actif;25/02/2026
+049030;France;Risques et conformité;Directeur;H;50 ans et plus;M077;EUR;150800,0;1,0;Actif;22/01/2026
+054386;France;Financements;Associé;F;30 à 39 ans;M017;EUR;67800,0;1,0;Actif;24/03/2026
+024227;France;Financements;Analyste;H;Moins de 30 ans;M013;EUR;55600,0;1,0;Actif;08/11/2026
+083831;Royaume-Uni;Marchés;Associé;F;30 à 39 ans;M122;GBP;88700,0;1,0;Actif;09/07/2026
+004334;États-Unis;Fonctions support;Associé;F;Moins de 30 ans;M160;USD;125500,0;1,0;Actif;23/10/2026
+049501;France;Risques et conformité;VP;F;30 à 39 ans;M073;EUR;94600,0;1,0;Actif;19/11/2026
+024087;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M100;JPY;7210000,0;1,0;Actif;21/05/2026
+067675;Japon;Marchés;VP;F;40 à 49 ans;M097;JPY;19660000,0;1,0;Actif;14/06/2026
+093727;France;Financements;Directeur;H;30 à 39 ans;M018;EUR;138100,0;1,0;Actif;20/07/2026
+086931;France;Financements;VP;F;40 à 49 ans;M023;EUR;104200,0;1,0;Actif;07/08/2026
+060804;Singapour;Financements;Analyste;F;Moins de 30 ans;M134;SGD;80000,0;1,0;Actif;01/08/2026
+006444;France;Fonctions support;VP;H;30 à 39 ans;M029;EUR;85200,0;1,0;Actif;03/03/2026
+097628;France;Marchés;Associé;F;30 à 39 ans;M060;EUR;56790,0;0,9;Actif;04/04/2026
+055596;France;Financements;Associé;H;50 ans et plus;M002;EUR;71100,0;1,0;Actif;05/03/2026
+029898;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M110;GBP;60000,0;1,0;Actif;07/09/2026
+044299;France;Fonctions support;VP;F;30 à 39 ans;M029;EUR;90000,0;1,0;Actif;06/04/2026
+062275;France;Risques et conformité;MD;H;50 ans et plus;M080;EUR;217500,0;1,0;Actif;05/06/2026
+090020;France;Marchés;VP;H;30 à 39 ans;M051;EUR;98000,0;1,0;Actif;12/02/2026
+001240;France;Risques et conformité;VP;F;40 à 49 ans;M071;EUR;81900,0;1,0;Actif;08/10/2026
+099645;Royaume-Uni;Risques et conformité;Associé;F;30 à 39 ans;M127;GBP;65600,0;1,0;Actif;11/06/2026
+053888;Singapour;Fonctions support;Analyste;F;40 à 49 ans;M140;SGD;57100,0;1,0;Actif;18/09/2026
+026305;Japon;Financements;Associé;F;Moins de 30 ans;M089;JPY;11890000,0;1,0;Actif;08/05/2026
+072980;Royaume-Uni;Fonctions support;Directeur;F;40 à 49 ans;M117;GBP;118500,0;1,0;Actif;04/06/2026
+080746;France;Fonctions support;Directeur;H;40 à 49 ans;M035;EUR;134600,0;1,0;Actif;22/05/2026
+030562;France;Fonctions support;Associé;F;30 à 39 ans;M042;EUR;64100,0;1,0;Actif;05/08/2026
+007788;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M112;GBP;58500,0;1,0;Actif;27/03/2026
+011047;France;Risques et conformité;Associé;H;30 à 39 ans;M075;EUR;70300,0;1,0;Actif;23/08/2026
+028759;France;Financements;Associé;H;30 à 39 ans;M018;EUR;79400,0;1,0;Actif;07/01/2026
+039703;France;Marchés;Associé;H;30 à 39 ans;M062;EUR;70500,0;1,0;Actif;09/09/2026
+079139;Royaume-Uni;Fonctions support;MD;H;50 ans et plus;M116;GBP;213300,0;1,0;Actif;29/10/2026
+045079;France;Marchés;Associé;F;Moins de 30 ans;M049;EUR;56400,0;0,8;Actif;09/09/2026
+014611;Royaume-Uni;Marchés;VP;F;30 à 39 ans;M120;GBP;116800,0;1,0;Actif;10/08/2026
+039899;France;Fonctions support;Associé;H;30 à 39 ans;M035;EUR;54200,0;1,0;Actif;01/01/2026
+083808;France;Financements;VP;H;40 à 49 ans;M008;EUR;114800,0;1,0;Actif;13/09/2026
+009413;France;Risques et conformité;VP;F;50 ans et plus;M066;EUR;100700,0;1,0;Actif;10/06/2026
+061264;Singapour;Marchés;Associé;H;40 à 49 ans;M147;SGD;138600,0;1,0;Actif;19/04/2026
+072143;États-Unis;Fonctions support;MD;H;40 à 49 ans;M166;USD;253100,0;1,0;Sorti;03/09/2026
+014969;Singapour;Financements;MD;H;50 ans et plus;M137;SGD;369600,0;1,0;Actif;29/07/2026
+092320;États-Unis;Marchés;VP;H;30 à 39 ans;M168;USD;181300,0;1,0;Actif;19/10/2026
+084315;France;Marchés;VP;H;30 à 39 ans;M054;EUR;110700,0;1,0;Actif;20/03/2026
+069419;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M122;GBP;54200,0;1,0;Actif;09/10/2026
+027183;France;Risques et conformité;Associé;H;30 à 39 ans;M074;EUR;63400,0;1,0;Actif;13/11/2026
+038272;Singapour;Financements;Associé;F;Moins de 30 ans;M135;SGD;123200,0;1,0;Actif;01/06/2026
+065642;Japon;Marchés;Associé;H;Moins de 30 ans;M094;JPY;13450000,0;1,0;Actif;21/07/2026
+039631;Singapour;Marchés;Associé;F;30 à 39 ans;M146;SGD;139200,0;1,0;Actif;12/10/2026
+083606;France;Fonctions support;Directeur;F;40 à 49 ans;M041;EUR;110720,0;0,8;Actif;03/08/2026
+018257;France;Risques et conformité;Associé;H;30 à 39 ans;M084;EUR;66100,0;1,0;Actif;11/07/2026
+043288;Royaume-Uni;Financements;Analyste;H;30 à 39 ans;M103;GBP;48600,0;1,0;Actif;19/09/2026
+082252;Singapour;Fonctions support;VP;F;30 à 39 ans;M144;SGD;138300,0;1,0;Actif;08/01/2026
+049872;États-Unis;Marchés;Directeur;H;40 à 49 ans;M169;USD;231300,0;1,0;Actif;06/02/2026
+043463;France;Fonctions support;Directeur;F;50 ans et plus;M039;EUR;109600,0;1,0;Actif;16/08/2026
+035086;Royaume-Uni;Fonctions support;Directeur;H;50 ans et plus;M113;GBP;118400,0;1,0;Actif;25/09/2026
+011153;France;Fonctions support;VP;F;30 à 39 ans;M024;EUR;87300,0;1,0;Actif;03/08/2026
+011395;France;Marchés;Associé;H;Moins de 30 ans;M062;EUR;70000,0;1,0;Actif;20/10/2026
+075989;France;Marchés;VP;H;40 à 49 ans;M048;EUR;106400,0;1,0;Actif;26/03/2026
+077542;France;Financements;Directeur;H;50 ans et plus;M010;EUR;122800,0;1,0;Actif;26/11/2026
+033395;France;Financements;VP;F;30 à 39 ans;M005;EUR;97400,0;1,0;Actif;01/09/2026
+057284;France;Fonctions support;Analyste;F;Moins de 30 ans;M031;EUR;38800,0;1,0;Actif;27/09/2026
+052130;France;Fonctions support;VP;F;30 à 39 ans;M042;EUR;84700,0;1,0;Actif;24/06/2026
+009237;Singapour;Marchés;Associé;H;30 à 39 ans;M148;SGD;129600,0;1,0;Actif;29/10/2026
+072173;France;Financements;VP;H;30 à 39 ans;M003;EUR;103900,0;1,0;Actif;23/07/2026
+037748;France;Fonctions support;VP;F;Moins de 30 ans;M042;EUR;79100,0;1,0;Actif;22/11/2026
+054691;France;Fonctions support;Associé;H;30 à 39 ans;M037;EUR;57900,0;1,0;Actif;30/05/2026
+088321;France;Fonctions support;Analyste;H;Moins de 30 ans;M036;EUR;45600,0;1,0;Actif;31/08/2026
+041647;Singapour;Fonctions support;Directeur;H;50 ans et plus;M144;SGD;202300,0;1,0;Actif;10/06/2026
+017884;Royaume-Uni;Financements;Associé;F;Moins de 30 ans;M107;GBP;76400,0;1,0;Actif;18/03/2026
+053426;France;Fonctions support;VP;H;40 à 49 ans;M026;EUR;83300,0;1,0;Actif;05/04/2026
+094783;France;Risques et conformité;Associé;H;Moins de 30 ans;M074;EUR;55100,0;1,0;Actif;24/08/2026
+078833;Singapour;Marchés;Associé;F;Moins de 30 ans;M147;SGD;131000,0;1,0;Actif;13/08/2026
+046996;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M129;GBP;98800,0;1,0;Actif;18/02/2026
+061282;Singapour;Financements;Directeur;H;40 à 49 ans;M139;SGD;229900,0;1,0;Actif;24/06/2026
+024727;Singapour;Fonctions support;MD;H;50 ans et plus;M145;SGD;310300,0;1,0;Actif;27/08/2026
+091163;France;Marchés;Analyste;H;Moins de 30 ans;M049;EUR;64200,0;1,0;Actif;08/04/2026
+052264;France;Financements;VP;F;30 à 39 ans;M010;EUR;106600,0;1,0;Actif;11/04/2026
+022525;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M092;JPY;6960000,0;1,0;Actif;18/05/2026
+047080;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M125;GBP;41760,0;0,8;Actif;17/11/2026
+048650;France;Fonctions support;VP;F;30 à 39 ans;M027;EUR;74300,0;1,0;Actif;15/06/2026
+005505;États-Unis;Risques et conformité;Directeur;F;40 à 49 ans;M176;USD;195200,0;1,0;Actif;26/09/2026
+085362;États-Unis;Marchés;Associé;F;Moins de 30 ans;M171;USD;128900,0;1,0;Actif;26/03/2026
+093175;Royaume-Uni;Marchés;Analyste;H;30 à 39 ans;M119;GBP;50200,0;1,0;Actif;06/04/2026
+068943;Singapour;Financements;Analyste;H;Moins de 30 ans;M136;SGD;83100,0;1,0;Actif;03/11/2026
+091478;France;Risques et conformité;Associé;F;30 à 39 ans;M085;EUR;51120,0;0,8;Actif;01/09/2026
+043317;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M108;GBP;81100,0;1,0;Actif;13/04/2026
+012307;France;Fonctions support;VP;H;30 à 39 ans;M030;EUR;88400,0;1,0;Actif;12/11/2026
+003896;France;Risques et conformité;MD;H;40 à 49 ans;M077;EUR;181100,0;1,0;Actif;13/03/2026
+098320;Singapour;Financements;MD;H;50 ans et plus;M135;SGD;353300,0;1,0;Actif;28/03/2026
+043939;France;Risques et conformité;VP;H;40 à 49 ans;M080;EUR;98000,0;1,0;Actif;02/11/2026
+046704;Singapour;Financements;VP;F;30 à 39 ans;M134;SGD;176800,0;1,0;Actif;26/01/2026
+098331;France;Financements;Associé;H;30 à 39 ans;M023;EUR;72300,0;1,0;Sorti;26/04/2026
+068264;États-Unis;Financements;Analyste;F;Moins de 30 ans;M158;USD;102900,0;1,0;Actif;05/11/2026
+025213;France;Risques et conformité;VP;F;30 à 39 ans;M079;EUR;93400,0;1,0;Actif;15/11/2026
+055120;France;Risques et conformité;Associé;H;30 à 39 ans;M069;EUR;64000,0;1,0;Actif;14/05/2026
+092157;France;Financements;VP;F;30 à 39 ans;M007;EUR;93300,0;1,0;Actif;15/02/2026
+079019;Singapour;Fonctions support;Associé;F;30 à 39 ans;M141;SGD;112600,0;1,0;Actif;10/01/2026
+074535;France;Fonctions support;Analyste;F;Moins de 30 ans;M043;EUR;41300,0;1,0;Actif;14/04/2026
+088915;France;Fonctions support;VP;H;30 à 39 ans;M029;EUR;90000,0;1,0;Actif;04/10/2026
+058139;France;Fonctions support;Associé;H;40 à 49 ans;M040;EUR;51500,0;1,0;Actif;01/05/2026
+023822;France;Financements;VP;H;50 ans et plus;M021;EUR;106400,0;1,0;Actif;20/09/2026
+062267;France;Financements;Directeur;H;40 à 49 ans;M001;EUR;130800,0;1,0;Actif;25/09/2026
+009732;France;Marchés;Associé;F;Moins de 30 ans;M052;EUR;69300,0;0,9;Actif;16/04/2026
+039044;Japon;Financements;Associé;F;Moins de 30 ans;M087;JPY;11890000,0;1,0;Actif;20/11/2026
+030007;Japon;Marchés;Analyste;F;Moins de 30 ans;M097;JPY;6642000,0;0,9;Actif;13/08/2026
+077233;France;Fonctions support;Analyste;H;50 ans et plus;M043;EUR;45400,0;1,0;Actif;17/07/2026
+074339;États-Unis;Fonctions support;VP;F;40 à 49 ans;M163;USD;161800,0;1,0;Actif;05/04/2026
+041684;France;Marchés;VP;H;40 à 49 ans;M050;EUR;102900,0;1,0;Actif;24/07/2026
+078891;Singapour;Marchés;Analyste;H;Moins de 30 ans;M149;SGD;76300,0;1,0;Actif;03/01/2026
+039453;France;Financements;MD;H;40 à 49 ans;M018;EUR;256700,0;1,0;Actif;17/11/2026
+029314;Singapour;Financements;Associé;H;50 ans et plus;M136;SGD;125700,0;1,0;Actif;16/04/2026
+054805;États-Unis;Fonctions support;VP;H;40 à 49 ans;M164;USD;173600,0;1,0;Actif;29/08/2026
+046033;États-Unis;Risques et conformité;MD;H;40 à 49 ans;M173;USD;336900,0;1,0;Actif;31/07/2026
+072751;Royaume-Uni;Fonctions support;Associé;H;Moins de 30 ans;M114;GBP;59000,0;1,0;Actif;20/01/2026
+009129;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M107;GBP;74900,0;1,0;Actif;15/07/2026
+017751;États-Unis;Risques et conformité;Analyste;H;30 à 39 ans;M176;USD;83000,0;1,0;Actif;17/10/2026
+010958;États-Unis;Marchés;Directeur;F;50 ans et plus;M168;USD;243700,0;1,0;Actif;20/02/2026
+003547;France;Risques et conformité;Directeur;H;50 ans et plus;M065;EUR;151500,0;1,0;Actif;21/04/2026
+049496;États-Unis;Fonctions support;VP;F;30 à 39 ans;M163;USD;129780,0;0,9;Actif;03/01/2026
+076203;France;Marchés;Associé;H;40 à 49 ans;M051;EUR;71900,0;1,0;Actif;22/05/2026
+062877;Singapour;Financements;Directeur;H;40 à 49 ans;M135;SGD;259700,0;1,0;Actif;28/09/2026
+073259;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M164;USD;76500,0;1,0;Actif;10/05/2026
+031849;Royaume-Uni;Financements;Analyste;H;Moins de 30 ans;M108;GBP;56000,0;1,0;Actif;03/10/2026
+036913;France;Financements;Directeur;H;40 à 49 ans;M011;EUR;161300,0;1,0;Actif;31/03/2026
+029228;Royaume-Uni;Risques et conformité;Associé;F;Moins de 30 ans;M133;GBP;80000,0;1,0;Sorti;26/08/2026
+082491;France;Risques et conformité;Directeur;H;50 ans et plus;M085;EUR;131600,0;1,0;Actif;21/01/2026
+030543;France;Marchés;VP;H;30 à 39 ans;M062;EUR;102100,0;1,0;Actif;31/01/2026
+044824;France;Risques et conformité;VP;H;Moins de 30 ans;M070;EUR;93300,0;1,0;Actif;09/03/2026
+027883;États-Unis;Marchés;VP;F;30 à 39 ans;M170;USD;167040,0;0,8;Actif;08/01/2026
+035339;Royaume-Uni;Fonctions support;Analyste;H;Moins de 30 ans;M116;GBP;45900,0;0,9;Actif;26/04/2026
+045213;États-Unis;Marchés;Analyste;H;Moins de 30 ans;M170;USD;912000,0;1,0;Actif;17/10/2026
+029457;France;Financements;Associé;H;30 à 39 ans;M005;EUR;67200,0;1,0;Actif;27/03/2026
+070949;États-Unis;Risques et conformité;Analyste;H;30 à 39 ans;M176;USD;90500,0;1,0;Actif;26/07/2026
+057485;France;Marchés;Associé;H;50 ans et plus;M063;EUR;75200,0;1,0;Actif;27/07/2026
+059377;France;Fonctions support;Analyste;F;Moins de 30 ans;M032;EUR;37840,0;0,8;Actif;11/09/2026
+018179;Singapour;Risques et conformité;Associé;F;Moins de 30 ans;M150;SGD;120800,0;1,0;Actif;26/11/2026
+091270;France;Risques et conformité;Analyste;F;Moins de 30 ans;M071;EUR;42000,0;1,0;Actif;22/10/2026
+087476;Singapour;Risques et conformité;Associé;H;50 ans et plus;M151;SGD;127900,0;1,0;Actif;14/09/2026
+067403;France;Financements;Analyste;H;Moins de 30 ans;M006;EUR;44800,0;1,0;Actif;14/02/2026
+005588;Singapour;Marchés;Associé;H;30 à 39 ans;M146;SGD;146900,0;1,0;Actif;21/03/2026
+082592;Japon;Marchés;Associé;F;30 à 39 ans;M095;JPY;12220000,0;1,0;Actif;24/08/2026
+078102;France;Risques et conformité;Analyste;F;30 à 39 ans;M073;EUR;52200,0;1,0;Actif;20/06/2026
+084910;France;Marchés;Associé;H;30 à 39 ans;M063;EUR;79400,0;1,0;Actif;27/02/2026
+053127;Royaume-Uni;Marchés;Associé;F;Moins de 30 ans;M121;GBP;79400,0;1,0;Actif;31/01/2026
+036933;Japon;Risques et conformité;VP;H;50 ans et plus;M099;JPY;14230000,0;1,0;Actif;03/08/2026
+044934;France;Marchés;MD;H;50 ans et plus;M063;EUR;215500,0;1,0;Actif;06/02/2026
+075100;France;Marchés;VP;H;30 à 39 ans;M054;EUR;122100,0;1,0;Actif;14/09/2026
+074893;France;Fonctions support;Associé;F;30 à 39 ans;M045;EUR;67200,0;1,0;Actif;01/04/2026
+090915;Royaume-Uni;Fonctions support;Associé;F;Moins de 30 ans;M114;GBP;65800,0;1,0;Actif;14/03/2026
+047846;France;Risques et conformité;Directeur;F;40 à 49 ans;M078;EUR;139600,0;1,0;Actif;12/05/2026
+009117;France;Financements;VP;H;30 à 39 ans;M022;EUR;10570,0;1,0;Actif;18/01/2026
+004525;France;Marchés;Associé;H;Moins de 30 ans;M059;EUR;76600,0;1,0;Actif;03/01/2026
+044626;France;Financements;VP;H;50 ans et plus;M018;EUR;84400,0;1,0;Actif;18/02/2026
+077069;France;Fonctions support;Analyste;F;40 à 49 ans;M036;EUR;43900,0;1,0;Actif;29/03/2026
+029938;France;Financements;Analyste;F;Moins de 30 ans;M017;EUR;50700,0;1,0;Actif;28/01/2026
+048803;France;Risques et conformité;VP;H;30 à 39 ans;M067;EUR;101900,0;1,0;Actif;18/04/2026
+031888;France;Marchés;VP;H;40 à 49 ans;M057;EUR;96100,0;1,0;Actif;22/09/2026
+098062;France;Fonctions support;VP;H;40 à 49 ans;M034;EUR;84400,0;1,0;Actif;21/09/2026
+036224;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M101;GBP;74100,0;1,0;Actif;09/11/2026
+090442;France;Financements;VP;F;50 ans et plus;M012;EUR;93600,0;1,0;Actif;23/04/2026
+086091;France;Financements;Directeur;H;40 à 49 ans;M012;EUR;145200,0;1,0;Actif;01/05/2026
+020632;Royaume-Uni;Fonctions support;VP;F;50 ans et plus;M111;GBP;91530,0;0,9;Actif;09/09/2026
+028613;France;Financements;VP;H;Moins de 30 ans;M005;EUR;100000,0;1,0;Actif;24/07/2026
+085077;États-Unis;Financements;Directeur;H;40 à 49 ans;M155;USD;232000,0;1,0;Actif;10/07/2026
+004716;Royaume-Uni;Fonctions support;Directeur;F;40 à 49 ans;M110;GBP;119200,0;1,0;Actif;04/04/2026
+021507;Japon;Marchés;MD;H;40 à 49 ans;M095;JPY;38330000,0;1,0;Actif;04/09/2026
+098783;France;Financements;VP;F;40 à 49 ans;M019;EUR;78160,0;0,8;Actif;25/08/2026
+055806;France;Financements;Associé;F;Moins de 30 ans;M015;EUR;68200,0;1,0;Actif;21/03/2026
+037604;France;Marchés;Directeur;F;50 ans et plus;M057;EUR;147700,0;1,0;Actif;04/11/2026
+008670;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M163;USD;78500,0;1,0;Actif;07/06/2026
+037206;États-Unis;Marchés;Analyste;F;Moins de 30 ans;M170;USD;87500,0;1,0;Actif;15/09/2026
+090453;Singapour;Fonctions support;MD;H;50 ans et plus;M141;SGD;336500,0;1,0;Actif;23/06/2026
+035610;États-Unis;Financements;VP;H;30 à 39 ans;M158;USD;185400,0;1,0;Actif;24/03/2026
+040627;Japon;Marchés;VP;F;40 à 49 ans;M094;JPY;17300000,0;1,0;Actif;01/06/2026
+050856;Singapour;Fonctions support;Analyste;H;Moins de 30 ans;M143;SGD;69900,0;1,0;Actif;13/03/2026
+043836;France;Marchés;Associé;H;30 à 39 ans;M055;EUR;75600,0;1,0;Actif;04/08/2026
+094780;États-Unis;Financements;Directeur;H;40 à 49 ans;M157;USD;249400,0;1,0;Actif;09/11/2026
+072816;Japon;Fonctions support;Directeur;F;30 à 39 ans;M091;JPY;21470000,0;1,0;Actif;25/04/2026
+077144;Singapour;Fonctions support;VP;H;30 à 39 ans;M140;SGD;156900,0;1,0;Actif;22/04/2026
+092720;Royaume-Uni;Fonctions support;Associé;F;Moins de 30 ans;M117;GBP;54630,0;0,9;Actif;11/03/2026
+050730;France;Fonctions support;Associé;H;30 à 39 ans;M047;EUR;57100,0;1,0;Sorti;24/06/2026
+082732;France;Risques et conformité;Associé;H;30 à 39 ans;M069;EUR;68900,0;1,0;Actif;06/02/2026
+009569;États-Unis;Fonctions support;Associé;H;30 à 39 ans;M165;USD;114700,0;1,0;Actif;08/01/2026
+058077;France;Risques et conformité;VP;H;30 à 39 ans;M074;EUR;79300,0;1,0;Actif;02/04/2026
+059214;France;Risques et conformité;Directeur;F;40 à 49 ans;M066;EUR;123700,0;1,0;Actif;29/06/2026
+099103;Royaume-Uni;Fonctions support;VP;F;40 à 49 ans;M112;GBP;89300,0;1,0;Actif;27/05/2026
+076533;France;Fonctions support;VP;F;30 à 39 ans;M043;EUR;91900,0;1,0;Actif;26/03/2026
+042732;Royaume-Uni;Fonctions support;Directeur;H;40 à 49 ans;M114;GBP;127900,0;1,0;Actif;11/03/2026
+025335;Royaume-Uni;Risques et conformité;Associé;H;30 à 39 ans;M130;GBP;70000,0;1,0;Actif;07/02/2026
+008190;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M110;GBP;64300,0;1,0;Actif;19/10/2026
+055226;France;Financements;VP;H;30 à 39 ans;M023;EUR;88000,0;1,0;Actif;16/10/2026
+064258;France;Fonctions support;VP;F;Moins de 30 ans;M033;EUR;86600,0;1,0;Actif;15/03/2026
+003211;France;Risques et conformité;VP;H;40 à 49 ans;M083;EUR;84500,0;1,0;Actif;13/09/2026
+039090;États-Unis;Financements;Directeur;H;50 ans et plus;M155;USD;268600,0;1,0;Actif;24/06/2026
+064553;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M116;GBP;81000,0;0,9;Actif;18/09/2026
+083044;Royaume-Uni;Fonctions support;Associé;H;30 à 39 ans;M110;GBP;60500,0;1,0;Actif;16/04/2026
+048306;Singapour;Marchés;Associé;H;40 à 49 ans;M146;SGD;125700,0;1,0;Actif;19/10/2026
+086306;France;Risques et conformité;VP;H;40 à 49 ans;M070;EUR;88900,0;1,0;Actif;20/07/2026
+052428;Japon;Marchés;Associé;F;30 à 39 ans;M097;JPY;11570000,0;1,0;Actif;05/04/2026
+049533;France;Financements;Associé;H;30 à 39 ans;M022;EUR;72000,0;1,0;Actif;17/05/2026
+059796;France;Marchés;MD;H;40 à 49 ans;M051;EUR;264500,0;1,0;Actif;23/01/2026
+018176;France;Marchés;Associé;F;Moins de 30 ans;M049;EUR;69800,0;1,0;Actif;05/09/2026
+066184;Royaume-Uni;Risques et conformité;Associé;H;Moins de 30 ans;M131;GBP;62600,0;1,0;Actif;14/08/2026
+080124;Singapour;Fonctions support;VP;H;40 à 49 ans;M144;SGD;151920,0;0,9;Actif;03/10/2026
+085809;Royaume-Uni;Fonctions support;Associé;F;40 à 49 ans;M111;GBP;61600,0;1,0;Actif;24/11/2026
+020956;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M122;GBP;105000,0;1,0;Actif;18/01/2026
+082994;États-Unis;Financements;Associé;H;30 à 39 ans;M159;USD;136300,0;1,0;Actif;04/08/2026
+092521;France;Marchés;VP;H;30 à 39 ans;M061;EUR;101000,0;1,0;Actif;25/03/2026
+083876;France;Financements;VP;F;30 à 39 ans;M007;EUR;106000,0;1,0;Actif;01/05/2026
+002200;France;Financements;VP;H;40 à 49 ans;M022;EUR;96000,0;1,0;Actif;15/08/2026
+009675;Singapour;Financements;Analyste;F;Moins de 30 ans;M139;SGD;84600,0;1,0;Actif;04/05/2026
+088121;États-Unis;Marchés;Associé;H;30 à 39 ans;M168;USD;149400,0;1,0;Actif;27/06/2026
+056148;France;Fonctions support;Analyste;H;Moins de 30 ans;M026;EUR;44300,0;1,0;Actif;22/03/2026
+077983;Japon;Risques et conformité;VP;H;30 à 39 ans;M098;JPY;15470000,0;1,0;Actif;06/08/2026
+091790;États-Unis;Fonctions support;Analyste;F;40 à 49 ans;M166;USD;80200,0;1,0;Actif;18/06/2026
+089376;France;Marchés;Associé;H;Moins de 30 ans;M058;EUR;77300,0;1,0;Actif;09/03/2026
+024426;France;Risques et conformité;MD;H;50 ans et plus;M086;EUR;179700,0;1,0;Sorti;02/01/2026
+021739;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M161;USD;85100,0;1,0;Actif;07/08/2026
+024703;Singapour;Marchés;Associé;H;Moins de 30 ans;M149;SGD;118000,0;1,0;Actif;25/11/2026
+016439;France;Marchés;VP;H;30 à 39 ans;M064;EUR;117300,0;1,0;Sorti;08/10/2026
+018038;France;Financements;VP;F;30 à 39 ans;M023;EUR;115600,0;1,0;Actif;10/07/2026
+016469;Singapour;Marchés;VP;H;30 à 39 ans;M146;SGD;178700,0;1,0;Actif;21/11/2026
+048529;États-Unis;Fonctions support;Associé;F;40 à 49 ans;M162;USD;104940,0;0,9;Actif;26/01/2026
+053501;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M127;GBP;47600,0;1,0;Actif;04/09/2026
+041587;France;Fonctions support;VP;F;50 ans et plus;M044;EUR;81800,0;1,0;Actif;24/02/2026
+013201;France;Marchés;MD;H;40 à 49 ans;M054;EUR;206000,0;1,0;Actif;12/02/2026
+074299;Japon;Financements;VP;H;30 à 39 ans;M088;JPY;17330000,0;1,0;Actif;26/04/2026
+085115;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M122;GBP;73600,0;1,0;Actif;09/04/2026
+067021;Royaume-Uni;Risques et conformité;Analyste;H;Moins de 30 ans;M131;GBP;45600,0;1,0;Actif;17/03/2026
+087940;Singapour;Financements;Directeur;H;50 ans et plus;M134;SGD;268000,0;1,0;Actif;12/01/2026
+032683;Singapour;Risques et conformité;VP;H;Moins de 30 ans;M151;SGD;164400,0;1,0;Actif;02/02/2026
+037391;Japon;Risques et conformité;Directeur;F;40 à 49 ans;M099;JPY;18370000,0;1,0;Actif;23/08/2026
+027843;États-Unis;Financements;Directeur;H;50 ans et plus;M155;USD;208100,0;1,0;Actif;04/04/2026
+033722;Royaume-Uni;Financements;VP;H;40 à 49 ans;M107;GBP;96400,0;1,0;Actif;28/10/2026
+073664;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M092;JPY;6980000,0;1,0;Actif;27/04/2026
+076793;États-Unis;Financements;Analyste;F;30 à 39 ans;M158;USD;91500,0;1,0;Actif;14/07/2026
+078506;France;Financements;Analyste;H;Moins de 30 ans;M013;EUR;54100,0;1,0;Actif;12/09/2026
+046598;États-Unis;Risques et conformité;Associé;H;Moins de 30 ans;M176;USD;125200,0;1,0;Actif;05/03/2026
+043365;France;Risques et conformité;MD;H;40 à 49 ans;M074;EUR;210700,0;1,0;Actif;08/11/2026
+075029;États-Unis;Marchés;MD;F;50 ans et plus;M170;USD;335500,0;1,0;Actif;28/02/2026
+061906;France;Financements;VP;H;30 à 39 ans;M015;EUR;104600,0;1,0;Actif;02/09/2026
+018148;France;Financements;Associé;F;30 à 39 ans;M002;EUR;49520,0;0,8;Actif;26/03/2026
+051809;France;Fonctions support;Directeur;H;40 à 49 ans;M027;EUR;113200,0;1,0;Actif;06/09/2026
+028478;États-Unis;Marchés;Associé;H;30 à 39 ans;M170;USD;132500,0;1,0;Actif;04/03/2026
+036276;France;Marchés;Analyste;H;Moins de 30 ans;M060;EUR;58900,0;1,0;Actif;23/09/2026
+017962;France;Financements;Associé;H;30 à 39 ans;M002;EUR;69800,0;1,0;Actif;23/11/2026
+016698;France;Risques et conformité;Analyste;H;Moins de 30 ans;M069;EUR;49800,0;1,0;Actif;18/03/2026
+019708;France;Financements;Analyste;H;Moins de 30 ans;M010;EUR;49100,0;1,0;Actif;02/08/2026
+073643;France;Financements;VP;H;30 à 39 ans;M018;EUR;102100,0;1,0;Actif;07/11/2026
+067684;Singapour;Marchés;Directeur;H;50 ans et plus;M148;SGD;281000,0;1,0;Actif;02/10/2026
+048937;France;Financements;Associé;H;30 à 39 ans;M018;EUR;73000,0;1,0;Actif;17/02/2026
+049376;France;Financements;VP;H;40 à 49 ans;M017;EUR;88100,0;1,0;Actif;23/06/2026
+072623;Royaume-Uni;Risques et conformité;Analyste;H;30 à 39 ans;M132;GBP;47400,0;1,0;Actif;09/08/2026
+025818;Singapour;Risques et conformité;Associé;F;30 à 39 ans;M152;SGD;105300,0;1,0;Actif;25/07/2026
+062356;France;Fonctions support;VP;F;Moins de 30 ans;M037;EUR;79000,0;1,0;Actif;22/01/2026
+015658;Singapour;Risques et conformité;Associé;F;30 à 39 ans;M150;SGD;114700,0;1,0;Actif;07/06/2026
+009712;France;Fonctions support;Analyste;H;Moins de 30 ans;M038;EUR;48900,0;1,0;Actif;15/07/2026
+079506;France;Marchés;Analyste;H;Moins de 30 ans;M064;EUR;62300,0;1,0;Actif;22/02/2026
+039593;Singapour;Fonctions support;VP;H;30 à 39 ans;M144;SGD;139400,0;1,0;Actif;07/09/2026
+084451;France;Fonctions support;Analyste;H;Moins de 30 ans;M042;EUR;49300,0;1,0;Actif;15/05/2026
+044491;Royaume-Uni;Risques et conformité;Directeur;H;50 ans et plus;M133;GBP;145000,0;1,0;Actif;21/03/2026
+092792;France;Fonctions support;MD;F;40 à 49 ans;M036;EUR;174900,0;1,0;Actif;25/01/2026
+027777;France;Fonctions support;Directeur;H;40 à 49 ans;M046;EUR;125100,0;1,0;Actif;28/02/2026
+036355;France;Risques et conformité;VP;F;40 à 49 ans;M077;EUR;71040,0;0,8;Actif;05/04/2026
+054649;France;Risques et conformité;VP;F;30 à 39 ans;M075;EUR;73680,0;0,8;Actif;23/03/2026
+077755;Royaume-Uni;Marchés;Directeur;H;30 à 39 ans;M125;GBP;136700,0;1,0;Actif;25/09/2026
+005682;France;Financements;VP;H;30 à 39 ans;M019;EUR;97300,0;1,0;Actif;18/09/2026
+037847;États-Unis;Marchés;Associé;F;Moins de 30 ans;M169;USD;119970,0;0,9;Actif;05/03/2026
+082018;États-Unis;Fonctions support;Analyste;H;30 à 39 ans;M160;USD;80800,0;1,0;Actif;20/01/2026
+026074;États-Unis;Financements;Directeur;F;40 à 49 ans;M153;USD;246300,0;1,0;Actif;26/02/2026
+022133;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M123;GBP;51400,0;1,0;Actif;05/08/2026
+027333;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M116;GBP;95200,0;1,0;Actif;27/04/2026
+088370;France;Financements;Analyste;H;Moins de 30 ans;M020;EUR;50500,0;1,0;Actif;06/11/2026
+096598;France;Financements;VP;H;40 à 49 ans;M014;EUR;90900,0;1,0;Actif;01/11/2026
+051265;France;Risques et conformité;Associé;F;30 à 39 ans;M076;EUR;68000,0;1,0;Actif;15/04/2026
+021652;Japon;Marchés;Associé;H;30 à 39 ans;M096;JPY;12110000,0;1,0;Actif;21/07/2026
+085044;France;Fonctions support;Directeur;F;40 à 49 ans;M036;EUR;126500,0;1,0;Actif;20/09/2026
+047471;Singapour;Financements;Associé;H;30 à 39 ans;M137;SGD;103520,0;0,8;Actif;18/10/2026
+053748;Royaume-Uni;Risques et conformité;MD;F;40 à 49 ans;M128;GBP;184960,0;0,8;Actif;13/03/2026
+068912;France;Risques et conformité;Associé;H;40 à 49 ans;M083;EUR;69800,0;1,0;Actif;30/08/2026
+018962;France;Marchés;Directeur;H;50 ans et plus;M048;EUR;157500,0;1,0;Actif;16/05/2026
+061658;France;Fonctions support;VP;F;40 à 49 ans;M032;EUR;81000,0;1,0;Actif;25/06/2026
+038414;Royaume-Uni;Marchés;Analyste;H;Moins de 30 ans;M125;GBP;54000,0;1,0;Actif;28/08/2026
+032862;France;Financements;Directeur;H;50 ans et plus;M021;EUR;132800,0;1,0;Actif;20/02/2026
+008487;France;Risques et conformité;Directeur;F;30 à 39 ans;M084;EUR;140200,0;1,0;Actif;09/08/2026
+012667;Royaume-Uni;Financements;VP;H;30 à 39 ans;M104;GBP;105900,0;1,0;Actif;20/03/2026
+030116;France;Risques et conformité;Directeur;F;30 à 39 ans;M071;EUR;135400,0;1,0;Actif;17/01/2026
+099067;Royaume-Uni;Marchés;Associé;H;30 à 39 ans;M119;GBP;74200,0;1,0;Actif;03/10/2026
+096083;États-Unis;Marchés;Analyste;H;Moins de 30 ans;M171;USD;95000,0;1,0;Actif;07/03/2026
+019291;États-Unis;Financements;MD;H;50 ans et plus;M158;USD;395000,0;1,0;Actif;20/04/2026
+044760;États-Unis;Financements;Associé;H;30 à 39 ans;M155;USD;146900,0;1,0;Actif;05/07/2026
+052020;Japon;Marchés;Associé;H;30 à 39 ans;M097;JPY;12610000,0;1,0;Actif;17/07/2026
+019334;France;Risques et conformité;Analyste;H;Moins de 30 ans;M073;EUR;51700,0;1,0;Actif;05/11/2026
+004413;États-Unis;Financements;Analyste;H;Moins de 30 ans;M157;USD;88400,0;1,0;Actif;24/09/2026
+010246;France;Financements;Analyste;H;Moins de 30 ans;M021;EUR;59600,0;1,0;Actif;26/05/2026
+038987;États-Unis;Risques et conformité;Analyste;H;50 ans et plus;M175;USD;82600,0;1,0;Actif;01/07/2026
+098644;France;Financements;Analyste;F;30 à 39 ans;M005;EUR;50600,0;1,0;Actif;03/04/2026
+036114;France;Risques et conformité;Analyste;F;Moins de 30 ans;M083;EUR;48700,0;1,0;Actif;16/09/2026
+091992;France;Marchés;VP;H;50 ans et plus;M055;EUR;118900,0;1,0;Actif;19/10/2026
+081389;France;Marchés;MD;H;50 ans et plus;M056;EUR;247800,0;1,0;Actif;25/05/2026
+063396;France;Risques et conformité;Analyste;F;Moins de 30 ans;M071;EUR;42400,0;1,0;Actif;26/04/2026
+006143;France;Marchés;VP;F;30 à 39 ans;M050;EUR;88020,0;0,9;Actif;10/08/2026
+099637;Singapour;Risques et conformité;Directeur;H;30 à 39 ans;M151;SGD;219400,0;1,0;Actif;15/10/2026
+099881;Singapour;Financements;Associé;H;30 à 39 ans;M137;SGD;127000,0;1,0;Actif;18/02/2026
+063781;France;Marchés;Analyste;H;Moins de 30 ans;M063;EUR;53900,0;1,0;Actif;27/04/2026
+080414;France;Marchés;Associé;F;Moins de 30 ans;M052;EUR;69100,0;1,0;Actif;07/08/2026
+041771;France;Financements;Associé;H;30 à 39 ans;M009;EUR;80800,0;1,0;Actif;30/04/2026
+041405;France;Marchés;Directeur;H;40 à 49 ans;M056;EUR;144100,0;1,0;Actif;26/05/2026
+065703;États-Unis;Marchés;Analyste;H;Moins de 30 ans;M169;USD;105000,0;1,0;Actif;31/01/2026
+043523;Japon;Risques et conformité;VP;H;40 à 49 ans;M098;JPY;15530000,0;1,0;Actif;14/06/2026
+068451;Singapour;Risques et conformité;VP;H;40 à 49 ans;M151;SGD;136300,0;1,0;Actif;04/05/2026
+004248;France;Risques et conformité;Analyste;H;Moins de 30 ans;M074;EUR;49800,0;1,0;Actif;30/10/2026
+082925;États-Unis;Financements;Analyste;H;Moins de 30 ans;M154;USD;108400,0;1,0;Actif;26/08/2026
+006525;Singapour;Marchés;Analyste;H;30 à 39 ans;M147;EUR;84000,0;1,0;Actif;04/07/2026
+028991;France;Financements;MD;H;50 ans et plus;M013;EUR;189200,0;1,0;Actif;27/09/2026
+009415;France;Risques et conformité;Associé;F;Moins de 30 ans;M071;EUR;63800,0;1,0;Actif;10/09/2026
+079890;France;Marchés;VP;F;50 ans et plus;M056;EUR;113100,0;1,0;Actif;10/10/2026
+060343;France;Risques et conformité;Directeur;H;40 à 49 ans;M072;EUR;136000,0;1,0;Actif;20/05/2026
+081176;Singapour;Fonctions support;Associé;F;Moins de 30 ans;M141;SGD;100700,0;1,0;Actif;11/11/2026
+036077;Royaume-Uni;Fonctions support;Analyste;F;30 à 39 ans;M114;GBP;43200,0;1,0;Actif;08/07/2026
+021195;Singapour;Financements;Associé;H;30 à 39 ans;M139;SGD;115900,0;1,0;Actif;14/11/2026
+011295;Royaume-Uni;Financements;VP;H;40 à 49 ans;M109;GBP;110600,0;1,0;Sorti;23/08/2026
+063181;Singapour;Marchés;Analyste;H;Moins de 30 ans;M148;SGD;91500,0;1,0;Actif;29/03/2026
+037203;Singapour;Risques et conformité;MD;H;50 ans et plus;M150;SGD;337000,0;1,0;Actif;02/07/2026
+022493;France;Fonctions support;Analyste;F;Moins de 30 ans;M025;EUR;42600,0;1,0;Actif;14/02/2026
+052023;Singapour;Fonctions support;VP;F;30 à 39 ans;M144;SGD;152800,0;1,0;Actif;15/01/2026
+010491;France;Fonctions support;Associé;F;30 à 39 ans;M033;EUR;49280,0;0,8;Actif;20/07/2026
+091653;Royaume-Uni;Fonctions support;MD;H;50 ans et plus;M116;GBP;186900,0;1,0;Actif;16/07/2026
+004613;Singapour;Fonctions support;VP;H;50 ans et plus;M143;SGD;160300,0;1,0;Actif;04/02/2026
+038436;France;Marchés;Directeur;H;30 à 39 ans;M055;EUR;161400,0;1,0;Actif;09/02/2026
+051032;États-Unis;Risques et conformité;Analyste;F;Moins de 30 ans;M175;USD;73100,0;1,0;Actif;12/06/2026
+071271;Royaume-Uni;Risques et conformité;Associé;F;50 ans et plus;M129;GBP;63300,0;1,0;Actif;19/03/2026
+003044;France;Risques et conformité;VP;F;30 à 39 ans;M084;EUR;86700,0;1,0;Actif;13/10/2026
+092345;Singapour;Fonctions support;Analyste;H;30 à 39 ans;M143;SGD;58900,0;1,0;Actif;14/03/2026
+081840;France;Marchés;VP;H;30 à 39 ans;M053;EUR;111000,0;1,0;Actif;18/10/2026
+030544;France;Financements;Associé;F;30 à 39 ans;M002;EUR;72000,0;1,0;Actif;20/11/2026
+038664;États-Unis;Financements;Associé;H;Moins de 30 ans;M155;USD;125300,0;1,0;Actif;28/04/2026
+058311;Singapour;Fonctions support;VP;F;40 à 49 ans;M141;SGD;119120,0;0,8;Actif;18/05/2026
+081275;États-Unis;Risques et conformité;Directeur;F;40 à 49 ans;M175;USD;222700,0;1,0;Actif;24/09/2026
+092392;France;Fonctions support;VP;H;30 à 39 ans;M027;EUR;72500,0;1,0;Actif;24/08/2026
+096734;France;Fonctions support;Associé;F;30 à 39 ans;M046;EUR;55500,0;1,0;Actif;10/08/2026
+076171;États-Unis;Fonctions support;Associé;H;Moins de 30 ans;M161;USD;110000,0;1,0;Actif;26/07/2026
+089007;Royaume-Uni;Marchés;Directeur;F;30 à 39 ans;M122;GBP;135700,0;1,0;Actif;22/10/2026
+071713;Royaume-Uni;Financements;Analyste;F;30 à 39 ans;M107;GBP;50600,0;1,0;Actif;27/07/2026
+024475;Royaume-Uni;Risques et conformité;VP;F;30 à 39 ans;M129;GBP;93690,0;0,9;Actif;17/08/2026
+052636;Singapour;Marchés;Analyste;H;30 à 39 ans;M147;SGD;77600,0;1,0;Actif;03/11/2026
+031461;France;Fonctions support;Associé;F;30 à 39 ans;M026;EUR;53640,0;0,9;Actif;01/07/2026
+045383;Japon;Risques et conformité;Associé;H;50 ans et plus;M099;JPY;11460000,0;1,0;Actif;30/07/2026
+001415;France;Financements;Analyste;F;Moins de 30 ans;M020;EUR;59600,0;1,0;Actif;25/01/2026
+009057;Singapour;Financements;Associé;F;30 à 39 ans;M136;SGD;120200,0;1,0;Actif;11/10/2026
+009062;France;Fonctions support;Analyste;H;Moins de 30 ans;M046;EUR;43900,0;1,0;Actif;02/11/2026
+092896;France;Fonctions support;Associé;F;Moins de 30 ans;M035;EUR;60300,0;1,0;Actif;31/08/2026
+055191;Singapour;Financements;Analyste;H;30 à 39 ans;M134;SGD;89800,0;1,0;Actif;24/06/2026
+070806;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M125;GBP;125500,0;1,0;Actif;06/08/2026
+003993;France;Risques et conformité;VP;F;40 à 49 ans;M068;EUR;94900,0;1,0;Actif;13/03/2026
+016544;France;Risques et conformité;Analyste;F;Moins de 30 ans;M067;EUR;48800,0;1,0;Actif;25/01/2026
+046789;France;Marchés;VP;H;40 à 49 ans;M054;EUR;101300,0;1,0;Actif;21/06/2026
+050639;France;Risques et conformité;Associé;H;30 à 39 ans;M065;EUR;58300,0;1,0;Actif;24/05/2026
+079601;États-Unis;Marchés;Analyste;F;Moins de 30 ans;M171;USD;96800,0;1,0;Actif;01/09/2026
+012128;Japon;Financements;VP;H;30 à 39 ans;M088;JPY;16970000,0;1,0;Actif;28/06/2026
+011316;États-Unis;Fonctions support;Directeur;F;40 à 49 ans;M166;USD;199000,0;1,0;Actif;21/01/2026
+064407;France;Risques et conformité;VP;F;30 à 39 ans;M084;EUR;89700,0;1,0;Actif;13/04/2026
+072754;France;Marchés;MD;H;40 à 49 ans;M056;EUR;207300,0;1,0;Actif;11/09/2026
+022918;Japon;Fonctions support;Analyste;F;Moins de 30 ans;M093;JPY;6084000,0;0,9;Actif;21/08/2026
+095347;Singapour;Marchés;Associé;H;Moins de 30 ans;M147;SGD;145200,0;1,0;Actif;01/04/2026
+024041;France;Financements;Analyste;H;Moins de 30 ans;M014;EUR;56500,0;1,0;Actif;25/11/2026
+078321;Royaume-Uni;Financements;VP;H;30 à 39 ans;M101;GBP;98600,0;1,0;Actif;07/11/2026
+010466;Japon;Risques et conformité;Associé;H;30 à 39 ans;M099;JPY;10330000,0;1,0;Actif;07/07/2026
+043348;États-Unis;Financements;Directeur;F;40 à 49 ans;M155;USD;176880,0;0,8;Actif;24/08/2026
+082857;France;Risques et conformité;MD;H;40 à 49 ans;M083;EUR;220200,0;1,0;Actif;13/01/2026
+002617;France;Financements;VP;F;30 à 39 ans;M018;EUR;89600,0;1,0;Actif;14/11/2026
+020851;France;Fonctions support;VP;H;50 ans et plus;M028;EUR;76800,0;1,0;Actif;03/03/2026
+042657;France;Risques et conformité;Analyste;H;Moins de 30 ans;M076;EUR;53900,0;1,0;Actif;25/03/2026
+038293;Royaume-Uni;Marchés;Analyste;H;30 à 39 ans;M125;GBP;58500,0;1,0;Actif;26/02/2026
+088396;France;Fonctions support;Directeur;F;50 ans et plus;M040;EUR;109700,0;1,0;Actif;03/05/2026
+001431;France;Financements;Directeur;F;40 à 49 ans;M012;EUR;126900,0;1,0;Actif;01/07/2026
+047456;Singapour;Marchés;VP;F;40 à 49 ans;M148;SGD;198600,0;1,0;Actif;14/11/2026
+092563;France;Risques et conformité;VP;F;30 à 39 ans;M079;EUR;77800,0;1,0;Actif;12/08/2026
+016097;France;Financements;VP;F;40 à 49 ans;M006;EUR;86200,0;1,0;Actif;08/08/2026
+081858;Singapour;Fonctions support;Analyste;F;Moins de 30 ans;M143;SGD;58900,0;1,0;Actif;10/08/2026
+019890;France;Fonctions support;Associé;F;30 à 39 ans;M046;EUR;52600,0;1,0;Actif;07/08/2026
+012195;Royaume-Uni;Fonctions support;VP;F;30 à 39 ans;M111;GBP;85500,0;0,9;Actif;31/01/2026
+038472;France;Risques et conformité;Associé;H;50 ans et plus;M074;EUR;66300,0;1,0;Actif;29/04/2026
+004168;Singapour;Fonctions support;VP;F;30 à 39 ans;M144;SGD;150700,0;1,0;Actif;05/07/2026
+020857;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M123;GBP;82300,0;1,0;Actif;05/02/2026
+064472;Royaume-Uni;Financements;Directeur;H;50 ans et plus;M103;GBP;165500,0;1,0;Actif;08/04/2026
+021372;Royaume-Uni;Risques et conformité;VP;H;30 à 39 ans;M129;GBP;110500,0;1,0;Actif;05/09/2026
+079255;France;Fonctions support;Directeur;H;50 ans et plus;M035;EUR;122400,0;1,0;Actif;14/10/2026
+050981;France;Fonctions support;Associé;H;30 à 39 ans;M042;EUR;65400,0;1,0;Actif;18/09/2026
+082269;Japon;Marchés;Directeur;H;40 à 49 ans;M096;JPY;23410000,0;1,0;Actif;26/09/2026
+048349;France;Fonctions support;Associé;H;30 à 39 ans;M042;EUR;57800,0;1,0;Actif;18/10/2026
+016453;France;Fonctions support;Directeur;H;40 à 49 ans;M029;EUR;128900,0;1,0;Actif;07/03/2026
+021214;France;Financements;Directeur;H;50 ans et plus;M004;EUR;142600,0;1,0;Actif;29/01/2026
+095760;France;Financements;MD;H;50 ans et plus;M014;EUR;206500,0;1,0;Actif;24/03/2026
+043816;France;Financements;VP;F;40 à 49 ans;M008;EUR;91800,0;1,0;Actif;21/06/2026
+091298;France;Marchés;Analyste;H;Moins de 30 ans;M060;EUR;51000,0;1,0;Actif;07/04/2026
+069979;Royaume-Uni;Financements;VP;H;40 à 49 ans;M103;GBP;115400,0;1,0;Actif;20/09/2026
+028324;États-Unis;Financements;VP;H;40 à 49 ans;M157;USD;182600,0;1,0;Actif;30/10/2026
+010461;Royaume-Uni;Risques et conformité;VP;H;40 à 49 ans;M128;GBP;94000,0;1,0;Actif;14/02/2026
+036742;Royaume-Uni;Marchés;Associé;H;Moins de 30 ans;M120;GBP;79100,0;1,0;Actif;08/04/2026
+055050;États-Unis;Marchés;Associé;F;40 à 49 ans;M170;USD;140500,0;1,0;Actif;28/08/2026
+089870;Singapour;Fonctions support;VP;F;40 à 49 ans;M142;SGD;141930,0;0,9;Actif;20/09/2026
+027134;Royaume-Uni;Financements;VP;H;40 à 49 ans;M103;GBP;111000,0;1,0;Actif;10/05/2026
+081981;États-Unis;Fonctions support;Associé;F;Moins de 30 ans;M164;USD;118100,0;1,0;Actif;09/08/2026
+055886;France;Financements;Associé;H;30 à 39 ans;M021;EUR;75400,0;1,0;Actif;14/11/2026
+081665;France;Risques et conformité;VP;H;30 à 39 ans;M071;EUR;90800,0;1,0;Actif;07/03/2026
+072388;France;Risques et conformité;Associé;H;Moins de 30 ans;M078;EUR;56400,0;1,0;Actif;18/05/2026
+004176;Japon;Marchés;Associé;F;30 à 39 ans;M095;JPY;12610000,0;1,0;Actif;07/08/2026
+042358;France;Marchés;Analyste;H;30 à 39 ans;M063;EUR;54400,0;1,0;Actif;28/03/2026
+060970;Japon;Marchés;Directeur;H;40 à 49 ans;M094;JPY;25590000,0;1,0;Actif;23/06/2026
+030259;France;Risques et conformité;MD;H;50 ans et plus;M081;EUR;179700,0;1,0;Actif;14/06/2026
+091177;France;Risques et conformité;Associé;H;30 à 39 ans;M080;EUR;69400,0;1,0;Actif;05/11/2026
+039355;France;Financements;Directeur;F;50 ans et plus;M002;EUR;140300,0;1,0;Actif;03/04/2026
+054660;Royaume-Uni;Risques et conformité;VP;F;30 à 39 ans;M128;GBP;101200,0;1,0;Actif;05/09/2026
+031867;États-Unis;Risques et conformité;Directeur;H;30 à 39 ans;M173;USD;215100,0;1,0;Actif;09/09/2026
+009768;France;Marchés;Analyste;H;Moins de 30 ans;M061;EUR;64800,0;1,0;Actif;07/10/2026
+051778;France;Marchés;Analyste;H;40 à 49 ans;M050;EUR;59500,0;1,0;Actif;03/03/2026
+072862;Royaume-Uni;Marchés;VP;H;40 à 49 ans;M123;GBP;109900,0;1,0;Actif;19/07/2026
+059124;France;Fonctions support;Associé;F;Moins de 30 ans;M038;EUR;60500,0;1,0;Actif;17/08/2026
+076754;France;Marchés;Analyste;F;30 à 39 ans;M055;EUR;50600,0;1,0;Actif;12/05/2026
+097745;États-Unis;Risques et conformité;VP;H;50 ans et plus;M174;USD;198600,0;1,0;Actif;19/10/2026
+009819;Royaume-Uni;Risques et conformité;Analyste;H;Moins de 30 ans;M130;GBP;52100,0;1,0;Actif;06/04/2026
+006445;France;Marchés;MD;H;40 à 49 ans;M051;EUR;246500,0;1,0;Actif;02/10/2026
+047736;États-Unis;Financements;Associé;F;30 à 39 ans;M156;USD;113280,0;0,8;Actif;25/09/2026
+015682;États-Unis;Marchés;Associé;H;40 à 49 ans;M172;USD;155400,0;1,0;Actif;07/08/2026
+031667;France;Risques et conformité;Associé;F;30 à 39 ans;M082;EUR;65500,0;1,0;Actif;04/11/2026
+028682;France;Risques et conformité;VP;F;30 à 39 ans;M067;EUR;85200,0;1,0;Actif;20/03/2026
+015691;États-Unis;Marchés;Directeur;H;40 à 49 ans;M170;USD;250700,0;1,0;Actif;10/07/2026
+067049;Japon;Fonctions support;Directeur;H;40 à 49 ans;M092;JPY;20930000,0;1,0;Actif;05/09/2026
+068308;France;Risques et conformité;Analyste;F;Moins de 30 ans;M085;EUR;49500,0;1,0;Actif;13/09/2026
+082647;France;Financements;Analyste;F;Moins de 30 ans;M011;EUR;52600,0;1,0;Actif;28/10/2026
+022962;France;Marchés;Associé;F;Moins de 30 ans;M049;EUR;71100,0;1,0;Actif;08/02/2026
+094151;Royaume-Uni;Risques et conformité;Analyste;H;Moins de 30 ans;M128;GBP;45800,0;1,0;Actif;07/02/2026
+007138;France;Financements;VP;F;30 à 39 ans;M001;EUR;90500,0;1,0;Actif;27/02/2026
+047025;Singapour;Financements;Associé;H;Moins de 30 ans;M139;SGD;120600,0;1,0;Sorti;01/01/2026
+048352;France;Fonctions support;Associé;H;30 à 39 ans;M041;EUR;58600,0;1,0;Actif;14/09/2026
+039086;France;Fonctions support;MD;H;50 ans et plus;M027;EUR;164400,0;1,0;Actif;08/03/2026
+035368;États-Unis;Risques et conformité;Associé;H;30 à 39 ans;M173;USD;135900,0;1,0;Actif;20/08/2026
+057992;France;Marchés;Directeur;H;50 ans et plus;M064;EUR;138500,0;1,0;Sorti;04/11/2026
+035286;France;Marchés;MD;H;40 à 49 ans;M062;EUR;218100,0;1,0;Actif;20/09/2026
+068497;France;Fonctions support;Associé;F;Moins de 30 ans;M043;EUR;63100,0;1,0;Actif;08/03/2026
+068198;Japon;Marchés;Analyste;H;Moins de 30 ans;M094;JPY;9140000,0;1,0;Actif;28/01/2026
+091254;France;Financements;Directeur;F;40 à 49 ans;M008;EUR;117900,0;1,0;Actif;17/07/2026
+057837;Singapour;Fonctions support;VP;F;40 à 49 ans;M140;SGD;139500,0;1,0;Actif;30/08/2026
+080495;France;Risques et conformité;Analyste;H;Moins de 30 ans;M069;EUR;48100,0;1,0;Actif;01/08/2026
+040462;Royaume-Uni;Risques et conformité;Associé;F;40 à 49 ans;M128;GBP;77900,0;1,0;Actif;13/01/2026
+051241;France;Fonctions support;Directeur;H;40 à 49 ans;M031;EUR;124800,0;1,0;Actif;05/01/2026
+076462;France;Fonctions support;VP;F;40 à 49 ans;M035;EUR;81300,0;1,0;Actif;12/08/2026
+029143;Royaume-Uni;Financements;Directeur;F;40 à 49 ans;M107;GBP;158900,0;1,0;Actif;18/04/2026
+063488;France;Marchés;Analyste;H;Moins de 30 ans;M048;EUR;53700,0;1,0;Actif;05/02/2026
+039950;France;Fonctions support;VP;F;50 ans et plus;M040;EUR;85100,0;1,0;Actif;19/07/2026
+048030;France;Risques et conformité;Directeur;F;30 à 39 ans;M067;EUR;127500,0;1,0;Actif;08/05/2026
+056659;Royaume-Uni;Marchés;VP;H;30 à 39 ans;M122;GBP;114100,0;1,0;Actif;30/04/2026
+033100;Royaume-Uni;Fonctions support;VP;F;50 ans et plus;M111;GBP;87800,0;1,0;Actif;23/06/2026
+061071;États-Unis;Financements;VP;F;40 à 49 ans;M157;USD;206900,0;1,0;Actif;15/10/2026
+034034;France;Marchés;Analyste;F;Moins de 30 ans;M057;EUR;52400,0;1,0;Actif;25/04/2026
+065396;France;Fonctions support;VP;H;50 ans et plus;M047;EUR;82100,0;1,0;Actif;16/05/2026
+024889;France;Risques et conformité;Associé;F;Moins de 30 ans;M066;EUR;65000,0;1,0;Actif;29/09/2026
+061894;France;Risques et conformité;Directeur;F;30 à 39 ans;M068;EUR;112700,0;1,0;Actif;03/01/2026
+059850;France;Financements;Associé;H;30 à 39 ans;M009;EUR;82000,0;1,0;Actif;26/05/2026
+056816;France;Risques et conformité;MD;H;40 à 49 ans;M070;EUR;189600,0;1,0;Actif;13/03/2026
+013979;Singapour;Fonctions support;Analyste;F;Moins de 30 ans;M143;SGD;72600,0;1,0;Actif;03/09/2026
+093840;France;Fonctions support;Analyste;H;Moins de 30 ans;M026;EUR;44400,0;1,0;Actif;05/05/2026
+065035;France;Risques et conformité;Directeur;H;30 à 39 ans;M065;EUR;141900,0;1,0;Actif;24/04/2026
+005825;France;Risques et conformité;Associé;H;40 à 49 ans;M086;EUR;66000,0;1,0;Actif;06/11/2026
+075265;France;Marchés;Analyste;F;Moins de 30 ans;M048;EUR;59900,0;1,0;Actif;15/01/2026
+030889;France;Financements;Analyste;F;Moins de 30 ans;M019;EUR;60100,0;1,0;Actif;22/03/2026
+079856;Japon;Marchés;Analyste;H;Moins de 30 ans;M096;JPY;8780000,0;1,0;Actif;13/03/2026
+012580;Royaume-Uni;Financements;Associé;H;30 à 39 ans;M102;GBP;83900,0;1,0;Actif;06/10/2026
+041638;France;Financements;Associé;F;30 à 39 ans;M018;EUR;68300,0;1,0;Actif;10/05/2026
+043687;France;Financements;Associé;H;30 à 39 ans;M018;EUR;67900,0;1,0;Actif;26/11/2026
+031947;Japon;Marchés;Associé;F;30 à 39 ans;M094;JPY;10350000,0;1,0;Actif;23/04/2026
+072238;France;Fonctions support;MD;F;40 à 49 ans;M031;EUR;172300,0;1,0;Actif;20/11/2026
+060315;États-Unis;Risques et conformité;Associé;H;Moins de 30 ans;M174;EUR;101300,0;1,0;Actif;07/05/2026
+090677;France;Risques et conformité;Analyste;F;Moins de 30 ans;M075;EUR;41800,0;1,0;Actif;15/12/2024
+064401;Royaume-Uni;Financements;Directeur;H;40 à 49 ans;M107;GBP;159000,0;1,0;Actif;08/05/2026
+078478;France;Financements;Associé;F;30 à 39 ans;M017;EUR;72300,0;1,0;Actif;24/02/2026
+084615;France;Financements;Associé;F;Moins de 30 ans;M001;EUR;72800,0;1,0;Actif;18/04/2026
+072872;France;Risques et conformité;VP;H;30 à 39 ans;M086;EUR;92900,0;1,0;Sorti;25/05/2026
+033033;France;Fonctions support;VP;F;30 à 39 ans;M047;EUR;83200,0;1,0;Actif;26/11/2026
+046558;France;Fonctions support;Analyste;H;Moins de 30 ans;M041;EUR;40000,0;1,0;Actif;20/02/2026
+070867;États-Unis;Marchés;Associé;F;30 à 39 ans;M167;USD;109680,0;0,8;Actif;10/02/2026
+075892;France;Marchés;Associé;H;Moins de 30 ans;M052;EUR;69500,0;1,0;Actif;16/03/2026
+019638;France;Fonctions support;Directeur;H;40 à 49 ans;M025;EUR;124700,0;1,0;Actif;06/09/2026
+023271;Japon;Marchés;VP;H;40 à 49 ans;M096;JPY;19260000,0;1,0;Actif;28/06/2026
+007408;France;Risques et conformité;Associé;F;Moins de 30 ans;M072;EUR;60120,0;0,9;Actif;24/02/2026
+013250;Royaume-Uni;Marchés;Analyste;F;Moins de 30 ans;M121;GBP;40800,0;0,8;Actif;13/11/2026
+063186;Royaume-Uni;Risques et conformité;Analyste;F;Moins de 30 ans;M130;GBP;44600,0;1,0;Actif;04/07/2026
+060450;France;Financements;Associé;F;40 à 49 ans;M004;EUR;78200,0;1,0;Actif;23/07/2026
+025373;France;Risques et conformité;Associé;H;30 à 39 ans;M072;EUR;67500,0;1,0;Actif;17/11/2026
+092653;France;Fonctions support;VP;F;40 à 49 ans;M034;EUR;88900,0;1,0;Actif;15/04/2026
+020684;France;Risques et conformité;VP;H;40 à 49 ans;M081;EUR;90600,0;1,0;Actif;12/06/2026
+080082;France;Financements;MD;H;50 ans et plus;M017;EUR;219300,0;1,0;Actif;24/07/2026
+072439;France;Financements;VP;H;30 à 39 ans;M017;EUR;87760,0;0,8;Actif;02/10/2026
+039761;France;Marchés;Analyste;H;Moins de 30 ans;M056;EUR;52900,0;1,0;Actif;29/10/2026
+088963;Royaume-Uni;Marchés;Directeur;H;40 à 49 ans;M125;GBP;161300,0;1,0;Actif;02/05/2026
+055379;Singapour;Financements;Analyste;H;Moins de 30 ans;M134;SGD;81300,0;1,0;Actif;20/01/2026
+088858;France;Risques et conformité;Analyste;F;Moins de 30 ans;M086;EUR;48100,0;1,0;Sorti;08/09/2026
+063278;États-Unis;Fonctions support;Analyste;F;Moins de 30 ans;M164;USD;65880,0;0,9;Actif;21/03/2026
+054579;France;Financements;Associé;F;Moins de 30 ans;M020;EUR;62730,0;0,9;Actif;12/04/2026
+010429;France;Marchés;Associé;H;30 à 39 ans;M048;EUR;78500,0;1,0;Actif;01/08/2026
+016585;Royaume-Uni;Risques et conformité;Directeur;H;40 à 49 ans;M130;GBP;153100,0;1,0;Actif;11/07/2026
+058486;France;Fonctions support;Analyste;F;Moins de 30 ans;M046;EUR;41100,0;1,0;Actif;15/10/2026
+069883;États-Unis;Financements;Associé;H;30 à 39 ans;M159;USD;129300,0;1,0;Sorti;27/01/2026
+025127;France;Risques et conformité;VP;F;Moins de 30 ans;M078;EUR;87200,0;1,0;Actif;07/01/2026
+034297;Royaume-Uni;Risques et conformité;Directeur;H;40 à 49 ans;M131;GBP;133300,0;1,0;Actif;01/07/2026
+093128;États-Unis;Financements;Directeur;H;40 à 49 ans;M158;USD;263700,0;1,0;Actif;24/07/2026
+055147;France;Financements;Associé;F;30 à 39 ans;M014;EUR;72800,0;1,0;Actif;12/02/2026
+094416;France;Marchés;VP;H;30 à 39 ans;M050;EUR;95300,0;1,0;Actif;11/11/2026
+023171;Singapour;Fonctions support;Analyste;H;30 à 39 ans;M141;SGD;59900,0;1,0;Actif;06/09/2026
+040116;France;Marchés;Associé;H;Moins de 30 ans;M060;EUR;73700,0;1,0;Actif;10/08/2026
+019725;France;Risques et conformité;VP;F;40 à 49 ans;M082;EUR;92500,0;1,0;Actif;09/03/2026
+047232;France;Fonctions support;Directeur;F;40 à 49 ans;M039;EUR;106600,0;1,0;Actif;08/05/2026
+074167;États-Unis;Financements;VP;H;40 à 49 ans;M156;USD;184000,0;1,0;Actif;22/05/2026
+008518;Japon;Risques et conformité;Directeur;F;40 à 49 ans;M099;JPY;20450000,0;1,0;Actif;08/04/2026
+043411;États-Unis;Marchés;Directeur;F;40 à 49 ans;M167;USD;231400,0;1,0;Actif;16/06/2026
+002272;Japon;Risques et conformité;Analyste;H;Moins de 30 ans;M099;JPY;7520000,0;1,0;Actif;24/01/2026
+075810;France;Marchés;Associé;H;40 à 49 ans;M063;EUR;78100,0;1,0;Actif;15/06/2026
+082469;Royaume-Uni;Risques et conformité;Associé;F;Moins de 30 ans;M129;EUR;67600,0;1,0;Actif;19/10/2026
+066203;France;Risques et conformité;VP;F;30 à 39 ans;M076;EUR;77200,0;1,0;Actif;20/07/2026
+064311;France;Fonctions support;Analyste;H;Moins de 30 ans;M030;EUR;47300,0;1,0;Actif;13/04/2026
+001628;France;Risques et conformité;Analyste;F;Moins de 30 ans;M072;EUR;49600,0;1,0;Actif;01/06/2026
+019968;États-Unis;Financements;Associé;H;40 à 49 ans;M153;USD;116600,0;1,0;Actif;23/06/2026
+058537;États-Unis;Marchés;Directeur;H;40 à 49 ans;M170;USD;263300,0;1,0;Actif;22/03/2026
+020494;Royaume-Uni;Fonctions support;VP;H;50 ans et plus;M117;GBP;93900,0;1,0;Actif;25/01/2026
+096188;France;Fonctions support;Associé;H;30 à 39 ans;M031;EUR;55500,0;1,0;Actif;28/01/2026
+003208;France;Risques et conformité;Analyste;F;Moins de 30 ans;M085;EUR;48500,0;1,0;Actif;05/08/2026
+035768;France;Risques et conformité;VP;H;30 à 39 ans;M084;EUR;87500,0;1,0;Actif;13/06/2026
+081277;Royaume-Uni;Fonctions support;Associé;F;30 à 39 ans;M115;GBP;61200,0;1,0;Actif;06/05/2026
+015323;États-Unis;Fonctions support;Associé;H;30 à 39 ans;M162;USD;133600,0;1,0;Actif;26/03/2026
+071915;France;Financements;VP;F;30 à 39 ans;M021;EUR;107200,0;1,0;Actif;28/05/2026
+042228;France;Fonctions support;Analyste;F;30 à 39 ans;M044;EUR;48500,0;1,0;Actif;19/08/2026
+019564;Royaume-Uni;Marchés;Associé;F;30 à 39 ans;M124;GBP;67800,0;1,0;Actif;12/02/2026
+097899;France;Fonctions support;Directeur;H;40 à 49 ans;M028;EUR;120200,0;1,0;Actif;06/05/2026
+002865;France;Marchés;Associé;F;30 à 39 ans;M056;EUR;73200,0;1,0;Actif;13/01/2026
+070121;Royaume-Uni;Fonctions support;VP;H;30 à 39 ans;M116;GBP;82900,0;1,0;Actif;14/07/2026
+020346;France;Marchés;VP;H;30 à 39 ans;M064;EUR;119000,0;1,0;Actif;06/07/2026
+024858;France;Fonctions support;Associé;F;40 à 49 ans;M041;EUR;69800,0;1,0;Actif;30/10/2026

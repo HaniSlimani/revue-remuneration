@@ -1,0 +1,65 @@
+table fait_anomalies
+	lineageTag: 8f718c8f-ec0c-541e-a44f-cae01d043c55
+
+	measure Anomalies = COUNTROWS(fait_anomalies)
+		formatString: #,0
+		lineageTag: 7bbfb6a0-2294-5de9-867e-665e3d098251
+
+	measure 'Anomalies bloquantes' = CALCULATE([Anomalies], fait_anomalies[gravite] = "bloquante")
+		formatString: #,0
+		lineageTag: 49404080-09b0-55da-93fd-2733853db1e3
+
+	column matricule
+		dataType: string
+		lineageTag: 0c888702-0b58-52a3-9443-d5890d21402f
+		summarizeBy: none
+		sourceColumn: matricule
+
+	column pays
+		dataType: string
+		lineageTag: 9085727f-573e-5d6a-9b15-5f52f8ac86fa
+		summarizeBy: none
+		sourceColumn: pays
+
+	column manager
+		dataType: string
+		lineageTag: 7c8c6bf7-193b-55d5-a757-e6ec0b8e55d8
+		summarizeBy: none
+		sourceColumn: manager
+
+	column anomalie
+		dataType: string
+		lineageTag: d2460e25-e4c7-5737-ae78-973877dc8a1c
+		summarizeBy: none
+		sourceColumn: anomalie
+
+	column gravite
+		dataType: string
+		lineageTag: 388c1700-3527-5f0a-af79-da44ed1054a0
+		summarizeBy: none
+		sourceColumn: gravite
+
+	column a_traiter_par
+		dataType: string
+		lineageTag: 0c288ad6-6b03-5b54-9c95-3d68ce884b0f
+		summarizeBy: none
+		sourceColumn: a_traiter_par
+
+	column detail
+		dataType: string
+		lineageTag: f996a4d7-c3b2-5a34-baa0-12a200e51bf9
+		summarizeBy: none
+		sourceColumn: detail
+
+	partition fait_anomalies = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DossierExports & "\fait_anomalies.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"matricule", type text}, {"pays", type text}, {"manager", type text}, {"anomalie", type text}, {"gravite", type text}, {"a_traiter_par", type text}, {"detail", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_ResultType = Table
+

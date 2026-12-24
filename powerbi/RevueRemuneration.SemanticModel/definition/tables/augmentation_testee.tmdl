@@ -1,0 +1,22 @@
+table augmentation_testee
+	lineageTag: ade57197-138d-57b8-8908-2706b97f619c
+
+	column augmentation
+		dataType: double
+		formatString: 0.0%
+		lineageTag: e4414b9a-a288-556b-928e-20a30ab3cc16
+		summarizeBy: none
+		sourceColumn: augmentation
+
+	partition augmentation_testee = m
+		mode: import
+		source =
+				let
+				    Valeurs = List.Transform(List.Numbers(0.01, 11, 0.005), each Number.Round(_, 3)),
+				    Tableau = Table.FromList(Valeurs, Splitter.SplitByNothing(), {"augmentation"}),
+				    Types = Table.TransformColumnTypes(Tableau, {{"augmentation", type number}})
+				in
+				    Types
+
+	annotation PBI_ResultType = Table
+

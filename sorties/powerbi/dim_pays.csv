@@ -1,0 +1,7 @@
+pays,ordre_pays,ville,devise,taux_precedent,taux_campagne,inflation,budget_marche,ppa
+France,1,Paris,EUR,1.0,1.0,0.022,0.032,0.64
+Royaume-Uni,2,Londres,GBP,0.8726,0.83718,0.028,0.035,0.66
+États-Unis,3,New York,USD,1.175,1.0695,0.028,0.035,1.0
+Singapour,4,Singapour,SGD,1.5105,1.3894,0.022,0.04,0.79
+Japon,5,Tokyo,JPY,184.09,173.21,0.026,0.033,94.14
+Inconnu,6,,,,,,,

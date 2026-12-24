@@ -1,0 +1,5 @@
+expression DossierExports = "C:\revue-remuneration\sorties\powerbi" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 6d5a8de8-27e9-5b5f-a783-ad0bba79cd23
+
+	annotation PBI_ResultType = Text
+

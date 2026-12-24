@@ -1,0 +1,28 @@
+{
+  "name": "Revue",
+  "dataColors": [
+    "#1F4E79",
+    "#E67E22",
+    "#7F8C8D",
+    "#2E86AB",
+    "#C0392B",
+    "#27AE60",
+    "#8E44AD",
+    "#F1C40F"
+  ],
+  "foreground": "#1F2937",
+  "background": "#FFFFFF",
+  "tableAccent": "#1F4E79",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#1F2937"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#374151"
+    }
+  }
+}
